@@ -1,0 +1,13 @@
+{
+  "checked_on_local_date": "2026-11-24",
+  "method": "Codex web open of primary pages; source passages inspected; no programmatic bibliographic resolver and no manuscript upload",
+  "references": [
+    {"id":1,"url":"https://redis.io/docs/latest/develop/use-cases/cache-aside/","observed":"Title Redis cache-aside; official documentation describes Redis caching of database reads and TTL-bounded staleness; read/fill/invalidation background only","status":"primary_page_read"},
+    {"id":2,"url":"https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala","observed":"Scaling Memcache at Facebook; 13 authors matched official BibTeX; NSDI 13, 2013, pp.385-398; abstract describes Memcached-based distributed key-value caching","status":"official_metadata_and_abstract_read","doi":"none listed on official proceedings page"},
+    {"id":3,"url":"https://engineering.fb.com/2022/06/08/core-infra/cache-made-consistent/","observed":"June 8 2022; source-of-truth distinction and cache fill/invalidation interleaving example inspected","status":"primary_page_read"},
+    {"id":4,"url":"https://rees46.com/en/datasets","observed":"Official publisher table: Cosmetics, Behavior events, Oct2019-Feb2020, link to Kaggle; exact local counts come from audit, not this page","status":"primary_page_read","linked_dataset":"https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop","linked_dataset_access":"No readable body returned by web tool; not claimed full-text verified; publisher table independently confirms provenance/timeframe"},
+    {"id":5,"url":"https://www.sqlite.org/eqp.html","observed":"Official title EXPLAIN QUERY PLAN; describes high-level strategy and index-use reporting","status":"primary_page_read"}
+  ],
+  "retraction_search":"not run; no clean retraction certificate claimed",
+  "scholarly_literature_scope":"Bounded technical background, not systematic review or novelty search"
+}

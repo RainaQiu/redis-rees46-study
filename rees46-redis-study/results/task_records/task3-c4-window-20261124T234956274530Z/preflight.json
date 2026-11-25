@@ -1,0 +1,123 @@
+{
+  "passed": true,
+  "protected_inputs": {
+    "src/validate.py": {
+      "sha256": "e8e3bebc16621b82cefa0a784b0ec3335fa0e6f77c4ede65cc167070bf31ebae",
+      "size_bytes": 17521,
+      "mtime_ns": 1795561085376150100
+    },
+    "configs/experiment.yaml": {
+      "sha256": "cfca5f13684f4f3be49add4d5a8eef366d4cd8235d64e5c7e943492bda86d1a2",
+      "size_bytes": 1127,
+      "mtime_ns": 1794877921866104800
+    },
+    "tests/test_benchmark.py": {
+      "sha256": "2ef3fd3faeb53037956d11ff73034fbd73cbcc84dec35bbbcbcd61785f360d60",
+      "size_bytes": 13383,
+      "mtime_ns": 1795561020093621000
+    },
+    "results/benchmark_raw.csv": {
+      "sha256": "cc545a75a256ef15ee2309386f501633a307e8fa05b0971a6a224b65e9ea0707",
+      "size_bytes": 16416091,
+      "mtime_ns": 1794930716909491600
+    },
+    "results/benchmark_summary.csv": {
+      "sha256": "c83cc42685d023272886db96dce2de94a3f65ea90edf7e53c265b64f8e63df8c",
+      "size_bytes": 40365,
+      "mtime_ns": 1794930716909491600
+    },
+    "configs/query_workload.csv": {
+      "sha256": "7669bce6c202cf10aa7ad4f38499d33fc380fa5dff369143e60819ba4d694f2d",
+      "size_bytes": 96443,
+      "mtime_ns": 1794926467588417200
+    },
+    "configs/query_workload_c3b_full_coverage.csv": {
+      "sha256": "bd43d35cae5d92b7899887e453939f7217992c946fc5a2c3dca32e60ebb038b8",
+      "size_bytes": 96591,
+      "mtime_ns": 1795561197368162900
+    },
+    "results/c3b/formal/benchmark_raw.csv": {
+      "sha256": "c75b811cc4f7a33b2d51a1f2934c3cb744015ecfce2e47c1cab18631837a56cb",
+      "size_bytes": 24630594,
+      "mtime_ns": 1795563938359794600
+    },
+    "results/c3b/formal/benchmark_summary.csv": {
+      "sha256": "1cddce8b07f5cdbc81812cd0443673f102f1d6cc3eabe3709424cbd578c30a73",
+      "size_bytes": 64435,
+      "mtime_ns": 1795563938359794600
+    },
+    "results/c3b/formal/c3b_review.json": {
+      "sha256": "63e619df5a7c9d61e1d9135b532a276b9856f55b791add702922885102f6510b",
+      "size_bytes": 42501,
+      "mtime_ns": 1795563964495694400
+    },
+    "data/rees46_L.db": {
+      "sha256": "26e00aef1f846abf4a05406a9d2b7e1a8e7ddbe439a3681b043317d8f5a7f89a",
+      "size_bytes": 4398653440,
+      "mtime_ns": 1794929768068338500
+    }
+  },
+  "implementation": {
+    "src/benchmark.py": {
+      "sha256": "d66760baa650e7b19dceb648119309a6689b288e752fb509aa86d9f2265148ec",
+      "size_bytes": 30067,
+      "mtime_ns": 1795564402067558400
+    },
+    "src/window_benchmark.py": {
+      "sha256": "e6d8f3cd53ad8cecfd14f02cc93e636149d97133a7a2e3ce75b9d9e65606d137",
+      "size_bytes": 15449,
+      "mtime_ns": 1795564402142366000
+    },
+    "tests/test_window_benchmark.py": {
+      "sha256": "60fc72a559c48b862f2b30c7044cbe2def0182d47aa06e7d4c17dddb9b1b30b6",
+      "size_bytes": 11712,
+      "mtime_ns": 1795564283732541400
+    }
+  },
+  "candidate_common_brands": 204,
+  "selected_brands": [
+    "litaline",
+    "cettua",
+    "koelf",
+    "trind",
+    "dermal",
+    "concept",
+    "irisk",
+    "kinetics",
+    "lakme",
+    "airnails",
+    "beautix",
+    "bioaqua",
+    "rorec",
+    "bluesky",
+    "rosi",
+    "sophin",
+    "polarus",
+    "matreshka",
+    "barex",
+    "masura",
+    "nagaraku",
+    "aura",
+    "happyfons",
+    "keune",
+    "coocla",
+    "nitrimax",
+    "marathon",
+    "zeitun",
+    "kiss",
+    "matrix"
+  ],
+  "seed": 46046,
+  "L_integrity_provenance": "Same SHA-256/size/mtime as Task2 integrity_check=ok database",
+  "build_metadata": {
+    "complete": "true",
+    "expected_rows": "20692840",
+    "negative_price_rows": "131",
+    "scale": "L",
+    "seed": "46046",
+    "selected_rows": "20692840",
+    "target_rows": "20692840"
+  },
+  "tests_passed": 32,
+  "redis_pong": true
+}

@@ -1,0 +1,133 @@
+test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database)
+Catches invalid/duplicate/empty restrictions silently entering the timing loop. ... 
+  test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database) (query_types=())
+Catches invalid/duplicate/empty restrictions silently entering the timing loop. ... ERROR
+  test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database) (query_types=('q3',))
+Catches invalid/duplicate/empty restrictions silently entering the timing loop. ... ERROR
+  test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database) (query_types=('q2', 'q2'))
+Catches invalid/duplicate/empty restrictions silently entering the timing loop. ... ERROR
+test_both_windows_are_validated_before_any_timing (tests.test_window_benchmark.WindowBenchmarkTests.test_both_windows_are_validated_before_any_timing)
+Catches timing 7 days before discovering a broken 90-day Preagg result. ... FAIL
+test_common_brands_are_nonempty_in_both_windows_and_seeded (tests.test_window_benchmark.WindowBenchmarkTests.test_common_brands_are_nonempty_in_both_windows_and_seeded)
+Catches selecting long-only, end-exclusive, unknown or nondeterministic brands. ... FAIL
+test_insufficient_common_brands_stop_instead_of_supplementing (tests.test_window_benchmark.WindowBenchmarkTests.test_insufficient_common_brands_stop_instead_of_supplementing)
+Catches relaxing the requirement that all 30 brands exist in both windows. ... FAIL
+test_study_refuses_any_existing_output_before_writing_other_window (tests.test_window_benchmark.WindowBenchmarkTests.test_study_refuses_any_existing_output_before_writing_other_window)
+Catches a 90-day conflict after starting or overwriting the 7-day study. ... FAIL
+test_study_runs_only_q2_nine_summaries_each_and_cleans_redis (tests.test_window_benchmark.WindowBenchmarkTests.test_study_runs_only_q2_nine_summaries_each_and_cleans_redis)
+Catches running Q1, missing repeats, warm-cache timing, or leaking owned keys. ... FAIL
+test_workload_refuses_overwrite_and_out_of_coverage_dates (tests.test_window_benchmark.WindowBenchmarkTests.test_workload_refuses_overwrite_and_out_of_coverage_dates)
+Catches overwriting evidence or treating missing dates as full coverage. ... FAIL
+test_workloads_have_exact_dates_same_brand_order_and_traffic (tests.test_window_benchmark.WindowBenchmarkTests.test_workloads_have_exact_dates_same_brand_order_and_traffic)
+Catches date offsets and different Hot/Tail assignments across windows. ... FAIL
+
+======================================================================
+ERROR: test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database) (query_types=())
+Catches invalid/duplicate/empty restrictions silently entering the timing loop.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 198, in test_round_runner_rejects_invalid_query_types_before_opening_database
+    benchmark._run_round(Path("missing.db"), [], None, "L", "invalid", 300, 0,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         query_types=query_types)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: _run_round() got an unexpected keyword argument 'query_types'
+
+======================================================================
+ERROR: test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database) (query_types=('q3',))
+Catches invalid/duplicate/empty restrictions silently entering the timing loop.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 198, in test_round_runner_rejects_invalid_query_types_before_opening_database
+    benchmark._run_round(Path("missing.db"), [], None, "L", "invalid", 300, 0,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         query_types=query_types)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: _run_round() got an unexpected keyword argument 'query_types'
+
+======================================================================
+ERROR: test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database) (query_types=('q2', 'q2'))
+Catches invalid/duplicate/empty restrictions silently entering the timing loop.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 198, in test_round_runner_rejects_invalid_query_types_before_opening_database
+    benchmark._run_round(Path("missing.db"), [], None, "L", "invalid", 300, 0,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         query_types=query_types)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: _run_round() got an unexpected keyword argument 'query_types'
+
+======================================================================
+FAIL: test_both_windows_are_validated_before_any_timing (tests.test_window_benchmark.WindowBenchmarkTests.test_both_windows_are_validated_before_any_timing)
+Catches timing 7 days before discovering a broken 90-day Preagg result.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+======================================================================
+FAIL: test_common_brands_are_nonempty_in_both_windows_and_seeded (tests.test_window_benchmark.WindowBenchmarkTests.test_common_brands_are_nonempty_in_both_windows_and_seeded)
+Catches selecting long-only, end-exclusive, unknown or nondeterministic brands.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+======================================================================
+FAIL: test_insufficient_common_brands_stop_instead_of_supplementing (tests.test_window_benchmark.WindowBenchmarkTests.test_insufficient_common_brands_stop_instead_of_supplementing)
+Catches relaxing the requirement that all 30 brands exist in both windows.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+======================================================================
+FAIL: test_study_refuses_any_existing_output_before_writing_other_window (tests.test_window_benchmark.WindowBenchmarkTests.test_study_refuses_any_existing_output_before_writing_other_window)
+Catches a 90-day conflict after starting or overwriting the 7-day study.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+======================================================================
+FAIL: test_study_runs_only_q2_nine_summaries_each_and_cleans_redis (tests.test_window_benchmark.WindowBenchmarkTests.test_study_runs_only_q2_nine_summaries_each_and_cleans_redis)
+Catches running Q1, missing repeats, warm-cache timing, or leaking owned keys.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+======================================================================
+FAIL: test_workload_refuses_overwrite_and_out_of_coverage_dates (tests.test_window_benchmark.WindowBenchmarkTests.test_workload_refuses_overwrite_and_out_of_coverage_dates)
+Catches overwriting evidence or treating missing dates as full coverage.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+======================================================================
+FAIL: test_workloads_have_exact_dates_same_brand_order_and_traffic (tests.test_window_benchmark.WindowBenchmarkTests.test_workloads_have_exact_dates_same_brand_order_and_traffic)
+Catches date offsets and different Hot/Tail assignments across windows.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_window_benchmark.py", line 57, in setUp
+    self.assertIsNotNone(window_benchmark, "C4 window_benchmark module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : C4 window_benchmark module is not implemented
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+FAILED (failures=7, errors=3)

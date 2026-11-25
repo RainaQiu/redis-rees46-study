@@ -1,0 +1,165 @@
+{
+  "scale": "L",
+  "seed": 46046,
+  "requested_key_count": 30,
+  "selected_key_count": 30,
+  "window_days": 30,
+  "k": 20,
+  "preferred_selection": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\validation_key_selection_M.json",
+  "preferred_keys_selected": 30,
+  "rule": "Start with non-unknown brand/event_date rows having purchases in daily_brand_metrics; sort, seeded-shuffle, then greedily maximize new brand and start-date coverage before filling remaining distinct 30-day keys.",
+  "unique_brands": 30,
+  "unique_start_dates": 30,
+  "keys": [
+    {
+      "brand": "thuya",
+      "start_date": "2019-11-26",
+      "end_date": "2019-12-26"
+    },
+    {
+      "brand": "bpw.style",
+      "start_date": "2019-12-17",
+      "end_date": "2020-01-16"
+    },
+    {
+      "brand": "oniq",
+      "start_date": "2020-01-27",
+      "end_date": "2020-02-26"
+    },
+    {
+      "brand": "levissime",
+      "start_date": "2019-12-09",
+      "end_date": "2020-01-08"
+    },
+    {
+      "brand": "severina",
+      "start_date": "2020-02-12",
+      "end_date": "2020-03-13"
+    },
+    {
+      "brand": "kinetics",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-14"
+    },
+    {
+      "brand": "freedecor",
+      "start_date": "2019-10-30",
+      "end_date": "2019-11-29"
+    },
+    {
+      "brand": "concept",
+      "start_date": "2020-02-17",
+      "end_date": "2020-03-18"
+    },
+    {
+      "brand": "max",
+      "start_date": "2019-10-07",
+      "end_date": "2019-11-06"
+    },
+    {
+      "brand": "cnd",
+      "start_date": "2019-10-24",
+      "end_date": "2019-11-23"
+    },
+    {
+      "brand": "shik",
+      "start_date": "2019-12-23",
+      "end_date": "2020-01-22"
+    },
+    {
+      "brand": "ecocraft",
+      "start_date": "2020-01-13",
+      "end_date": "2020-02-12"
+    },
+    {
+      "brand": "uskusi",
+      "start_date": "2019-11-27",
+      "end_date": "2019-12-27"
+    },
+    {
+      "brand": "eunyul",
+      "start_date": "2019-11-29",
+      "end_date": "2019-12-29"
+    },
+    {
+      "brand": "kapous",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-05"
+    },
+    {
+      "brand": "limoni",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-02"
+    },
+    {
+      "brand": "kaaral",
+      "start_date": "2019-12-05",
+      "end_date": "2020-01-04"
+    },
+    {
+      "brand": "kiss",
+      "start_date": "2020-01-29",
+      "end_date": "2020-02-28"
+    },
+    {
+      "brand": "polarus",
+      "start_date": "2020-02-11",
+      "end_date": "2020-03-12"
+    },
+    {
+      "brand": "missha",
+      "start_date": "2019-10-12",
+      "end_date": "2019-11-11"
+    },
+    {
+      "brand": "runail",
+      "start_date": "2019-10-19",
+      "end_date": "2019-11-18"
+    },
+    {
+      "brand": "yoko",
+      "start_date": "2019-12-25",
+      "end_date": "2020-01-24"
+    },
+    {
+      "brand": "benovy",
+      "start_date": "2019-12-10",
+      "end_date": "2020-01-09"
+    },
+    {
+      "brand": "irisk",
+      "start_date": "2020-01-07",
+      "end_date": "2020-02-06"
+    },
+    {
+      "brand": "ecolab",
+      "start_date": "2020-01-28",
+      "end_date": "2020-02-27"
+    },
+    {
+      "brand": "igrobeauty",
+      "start_date": "2020-01-20",
+      "end_date": "2020-02-19"
+    },
+    {
+      "brand": "art-visage",
+      "start_date": "2020-02-20",
+      "end_date": "2020-03-21"
+    },
+    {
+      "brand": "ingarden",
+      "start_date": "2019-10-16",
+      "end_date": "2019-11-15"
+    },
+    {
+      "brand": "roubloff",
+      "start_date": "2019-11-13",
+      "end_date": "2019-12-13"
+    },
+    {
+      "brand": "zinger",
+      "start_date": "2019-12-29",
+      "end_date": "2020-01-28"
+    }
+  ]
+}

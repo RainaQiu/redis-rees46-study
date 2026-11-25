@@ -1,0 +1,29 @@
+test_cache_change_pairs_same_repeat_before_taking_median (tests.test_analyze_results.AnalyzeResultsTests.test_cache_change_pairs_same_repeat_before_taking_median)
+Catches ratio-of-medians (-10%) instead of paired median (+100%). ... ok
+test_claims_describe_exact_units_sources_selectors_and_operations (tests.test_analyze_results.AnalyzeResultsTests.test_claims_describe_exact_units_sources_selectors_and_operations)
+Catches wrong TTL-rate units and ambiguous original/corrected percentile lineage. ... ok
+test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering)
+Catches hiding failed warmup evidence while excluding it from percentile values. ... ok
+test_freshness_denominator_is_affected_keys_not_sum_of_repeated_total (tests.test_analyze_results.AnalyzeResultsTests.test_freshness_denominator_is_affected_keys_not_sum_of_repeated_total)
+Catches using4 rather than2 as denominator and summing repeated total timing. ... ok
+test_generates_three_parseable_svg_figures_and_refuses_repeat_export (tests.test_analyze_results.AnalyzeResultsTests.test_generates_three_parseable_svg_figures_and_refuses_repeat_export)
+Catches missing requested figure artifacts, broken SVG, or export overwrites. ... ok
+test_interpretation_follows_changed_data_instead_of_fixed_expected_directions (tests.test_analyze_results.AnalyzeResultsTests.test_interpretation_follows_changed_data_instead_of_fixed_expected_directions)
+Catches hardcoded only-L/Q2 benefit or assumed7slow/90fast conclusions. ... ok
+test_invalid_freshness_status_or_expired_ttl_is_rejected (tests.test_analyze_results.AnalyzeResultsTests.test_invalid_freshness_status_or_expired_ttl_is_rejected)
+Catches treating invalid TTL runs as successful freshness evidence. ... ok
+test_nonzero_errors_or_mismatches_refuse_official_figures (tests.test_analyze_results.AnalyzeResultsTests.test_nonzero_errors_or_mismatches_refuse_official_figures)
+Catches generating official plots from failed timed or warmup requests. ... ok
+test_output_conflict_stops_before_reading_inputs_or_creating_companion (tests.test_analyze_results.AnalyzeResultsTests.test_output_conflict_stops_before_reading_inputs_or_creating_companion)
+Catches overwriting analysis evidence or partially creating figure outputs. ... ok
+test_pairing_rejects_missing_or_duplicate_repeat_paths (tests.test_analyze_results.AnalyzeResultsTests.test_pairing_rejects_missing_or_duplicate_repeat_paths)
+Catches silently dropping unmatched rounds or using ambiguous repeat pairs. ... ok
+test_round_p95_uses_median_min_max_and_separate_p50 (tests.test_analyze_results.AnalyzeResultsTests.test_round_p95_uses_median_min_max_and_separate_p50)
+Catches pooling percentiles or replacing round-level medians with means. ... ok
+test_warmup_rows_are_excluded_and_percentiles_not_hit_miss_weighted (tests.test_analyze_results.AnalyzeResultsTests.test_warmup_rows_are_excluded_and_percentiles_not_hit_miss_weighted)
+Catches warmup contamination and deriving P95 from weighted components. ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.839s
+
+OK

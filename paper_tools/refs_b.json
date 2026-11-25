@@ -1,0 +1,101 @@
+{
+  "checked_date": "2026-11-25",
+  "scope": "Original IEEE first draft references 11-19; primary publisher/venue/author pages and abstracts inspected. No experiment execution and no external model calls.",
+  "references": [
+    {
+      "original_id": 11,
+      "ieee": "H. Nicholson, P. Chrysogelos, and A. Ailamaki, “HPCache: Memory-efficient OLAP through proportional caching revisited,” The VLDB Journal, vol. 33, pp. 1775–1791, 2024, doi: 10.1007/s00778-023-00828-7.",
+      "primary_url": "https://link.springer.com/article/10.1007/s00778-023-00828-7",
+      "status": "verified primary metadata and abstract; published online 22 Dec 2023, volume year 2024",
+      "supports": "Access frequency and cache hit rate do not by themselves characterize query acceleration; HPCache prioritizes input caching by speedup potential, and different queries derive different benefits.",
+      "does_not_support": "Exact SQLite versus Redis client communication overhead, local latency measurements, or the studied result-cache implementation. HPCache caches analytic inputs/columns, not identical complete query results.",
+      "placement": "Introduction paragraph on why hit rate alone is insufficient; Related Work contrast between input caching and result caching."
+    },
+    {
+      "original_id": 12,
+      "ieee": "J. Gjengset, M. Schwarzkopf, J. Behrens, L. T. Araújo, M. Ek, E. Kohler, M. F. Kaashoek, and R. Morris, “Noria: Dynamic, partially-stateful data-flow for high-performance web applications,” in Proc. 13th USENIX Symp. Operating Systems Design and Implementation (OSDI 18), 2018, pp. 213–231.",
+      "primary_url": "https://www.usenix.org/conference/osdi18/presentation/gjengset",
+      "status": "official USENIX abstract and BibTeX verified",
+      "supports": "Precomputing query results and incrementally applying writes; sharing computation/state across related parameterized queries; partial state can be evicted and reconstructed on demand.",
+      "does_not_support": "A general quantitative claim that Redis cache-aside accelerates already pre-aggregated SQLite queries.",
+      "placement": "Related Work on precomputation, query reuse and materialized state."
+    },
+    {
+      "original_id": 13,
+      "ieee": "Y. Ahmad, O. Kennedy, C. Koch, and M. Nikolic, “DBToaster: Higher-order delta processing for dynamic, frequently fresh views,” Proc. VLDB Endow., vol. 5, no. 10, pp. 968–979, 2012, doi: 10.14778/2336664.2336670.",
+      "primary_url": "https://www.vldb.org/pvldb/vol5/p968_yanifahmad_vldb2012.pdf",
+      "secondary_primary_metadata": "https://www.research.ed.ac.uk/en/publications/dbtoaster-higher-order-delta-processing-for-dynamic-frequently-fr-2/",
+      "status": "official venue PDF first-page authors/abstract and university metadata verified",
+      "supports": "Maintaining materialized queries and higher-order deltas trades additional state for lower maintenance cost and fresh query results under updates.",
+      "does_not_support": "That the study implements DBToaster or has its update throughput/complexity guarantees.",
+      "placement": "Related Work on materialized-view maintenance and the need to maintain aggregates when source data changes."
+    },
+    {
+      "original_id": 14,
+      "ieee": "A. Kara, M. Nikolic, D. Olteanu, and H. Zhang, “F-IVM: Analytics over relational databases under updates,” The VLDB Journal, vol. 33, pp. 903–929, 2024, doi: 10.1007/s00778-023-00817-w.",
+      "primary_url": "https://link.springer.com/article/10.1007/s00778-023-00817-w",
+      "status": "publisher metadata and abstract verified; online 14 Nov 2023, volume year 2024",
+      "supports": "Factorized computation and higher-order incremental view maintenance support analytics over changing relational data, including grouped aggregates and joins.",
+      "does_not_support": "The local study's measured performance or use of factorization/F-IVM algorithms.",
+      "placement": "Related Work alongside DBToaster: analytical precomputation also needs update maintenance."
+    },
+    {
+      "original_id": 15,
+      "ieee": "G. Hasslinger, M. Okhovatzadeh, K. Ntougias, F. Hasslinger, and O. Hohlfeld, “An overview of analysis methods and evaluation results for caching strategies,” Computer Networks, vol. 228, Art. no. 109583, 2023, doi: 10.1016/j.comnet.2023.109583.",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S1389128623000282",
+      "author_preprint": "https://arxiv.org/abs/2308.02875",
+      "status": "publisher indexed metadata and abstract verified; DOI open itself failed but publisher article search result includes full bibliographic fields and abstract",
+      "supports": "Caching evaluation considers request models, TTL-based analysis, cache hit/value ratio, and tradeoffs between caching benefit, updating cost and storage overhead.",
+      "does_not_support": "A theorem that any positive TTL produces a particular stale-read fraction; the observed 20/20 result is the local experiment.",
+      "placement": "Introduction motivation for evaluating more than hit rate; Related Work on expiration and caching cost."
+    },
+    {
+      "original_id": 16,
+      "ieee": "Meta Engineering, “Cache made consistent,” Jun. 8, 2022. [Online]. Available: https://engineering.fb.com/2022/06/08/core-infra/cache-made-consistent/.",
+      "primary_url": "https://engineering.fb.com/2022/06/08/core-infra/cache-made-consistent/",
+      "status": "primary engineering article date and relevant passages read",
+      "supports": "Cache invalidation is distinct from TTL-only expiration; a delayed fill can reintroduce stale values after an invalidation, requiring protocol design and monitoring.",
+      "does_not_support": "A proof that deleting keys solves every concurrent cache consistency problem or establishes atomicity with a database commit.",
+      "placement": "Related Work freshness subsection."
+    },
+    {
+      "original_id": 17,
+      "ieee": "H. Zhang, S. Mu, S. Angel, and V. Liu, “CausalMesh: A causal cache for stateful serverless computing,” Proc. VLDB Endow., vol. 17, no. 13, pp. 4599–4613, 2024, doi: 10.14778/3704965.3704969.",
+      "primary_url": "https://www.vldb.org/pvldb/vol17/p4599-zhang.pdf",
+      "author_version": "https://www.cis.upenn.edu/~sga001/papers/causalmesh-vldb25.pdf",
+      "author_metadata": "https://www.vincen.tl/publications.html",
+      "status": "official venue PDF and author BibTeX metadata verified. Original SIGMOD Record 54(1):48–57, 2025 DOI 10.1145/3733620.3733631 is a real research-highlight version, not fabricated. Recommend citing the original full PVLDB article instead of treating both versions as independent studies.",
+      "supports": "Causally consistent caching across serverless functions and roaming clients; consistency requires coordination/version/order mechanisms beyond ordinary expiration.",
+      "does_not_support": "SQLite/Redis latency results or claims that this study implements causal consistency. Do not substitute the later formally verified 2025 arXiv extension with its different author list.",
+      "placement": "Related Work context for cache consistency protocols."
+    },
+    {
+      "original_id": 18,
+      "ieee": "S. An, Y. Cao, J. Li, and Y. Li, “Caching with monotonicity and consistency,” ACM Trans. Database Syst., early access, 2026, doi: 10.1145/3845609.",
+      "primary_url": "https://doi.org/10.1145/3845609",
+      "publisher_url": "https://dl.acm.org/doi/10.1145/3845609",
+      "author_metadata": "https://homepages.inf.ed.ac.uk/ycao/pub-topic.html",
+      "status": "Real ACM just-accepted article. Official DOI-indexed primary search result shows all four authors, journal, accepted 25 Aug 2026 and full abstract. Direct page open returned 403, so full text was not read and volume/issue/pages are not invented. Current date Nov2026 permits citing it as early access.",
+      "supports": "Monotonic consistent caching addresses transactional consistency and observed-write monotonicity; consistency-aware policies and a pluggable implementation have been studied.",
+      "does_not_support": "The simple study's post-refresh DEL provides MCC guarantees, or the published HBase/Redis performance carries over to SQLite.",
+      "placement": "Related Work consistency paragraph, using one factual sentence on the research direction."
+    },
+    {
+      "original_id": 19,
+      "ieee": "S. Gilbert and N. Lynch, “Brewer’s conjecture and the feasibility of consistent, available, partition-tolerant web services,” ACM SIGACT News, vol. 33, no. 2, pp. 51–59, 2002, doi: 10.1145/564585.564601.",
+      "primary_url": "https://www.comp.nus.edu.sg/~gilbert/pubs/BrewersConjecture-SigAct.pdf",
+      "publisher_url": "https://dl.acm.org/doi/10.1145/564585.564601",
+      "status": "Author-hosted original abstract read; publisher open 403; DOI metadata is consistent with author-hosted paper and official references",
+      "supports": "Consistency, availability and partition tolerance cannot all be guaranteed in the asynchronous network model.",
+      "does_not_support": "A local serial freshness result is a test of CAP; TTL staleness and CAP consistency are not interchangeable.",
+      "placement": "Optional final background sentence only; low relevance compared with CausalMesh/MCC if space is tight."
+    }
+  ],
+  "optional_classic": {
+    "ieee": "C. G. Gray and D. R. Cheriton, “Leases: An efficient fault-tolerant mechanism for distributed file cache consistency,” in Proc. 12th ACM Symp. Operating Systems Principles (SOSP), 1989, pp. 202–210, doi: 10.1145/74850.74870.",
+    "primary_text_url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15712-s12/www/papers/gray89.pdf",
+    "coverage": "Author-written original abstract and opening section available; conference metadata independently agrees. Optional only, no need to inflate citation count.",
+    "supports": "Time-bounded leases coordinate writes with holders and make consistency/performance tradeoffs under failures.",
+    "does_not_support": "A Redis TTL is equivalent to a consistency lease. Do not cite leases as proof that expiration alone guarantees freshness."
+  }
+}

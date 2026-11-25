@@ -1,0 +1,49 @@
+{
+  "task": 5,
+  "run_id": "d2-freshness-v1",
+  "record_run_id": "task5-d2-freshness-20261125T002054657865Z",
+  "gate_5_passed": true,
+  "stop_triggered": false,
+  "rows": 20,
+  "affected_key_count": 20,
+  "t0_first_misses": 20,
+  "t0_second_hits": 20,
+  "t2_ttl_min": 3580,
+  "t2_ttl_max": 3580,
+  "t3_ttl_min": 3580,
+  "stale_before": 20,
+  "deleted_keys": 20,
+  "repopulation_misses": 20,
+  "stale_after": 0,
+  "post_invalidation_correctness": 1.0,
+  "namespace_leftovers": 0,
+  "sentinel_preserved_through_independent_audit": true,
+  "sentinel_verified_at_utc": "2026-11-25T01:56:20.497057+00:00",
+  "owned_sentinel_final_cleanup_deleted": 1,
+  "working_integrity_check": "ok",
+  "working_tables_exactly_equal_original_M": {
+    "events_raw": 4998564,
+    "daily_brand_metrics": 15346,
+    "daily_brand_product_metrics": 247625
+  },
+  "all20_raw_truths_independently_recomputed": true,
+  "protected_inputs_unchanged": true,
+  "invalidation_time_ms": 32.2527,
+  "outputs": {
+    "data/refresh_M.db": {
+      "sha256": "a5a58e082630a26b712100091df77c88cf0de2b88efd678d5e5508aa02e4c15c",
+      "size_bytes": 1064349696,
+      "mtime_ns": 1795571595171517600
+    },
+    "results/freshness_results.csv": {
+      "sha256": "a0a3c823e7e6f04887fb14201b110b7b6d4d620a5307dbb631a5d547c33ba704",
+      "size_bytes": 111975,
+      "mtime_ns": 1795571656527311600
+    },
+    "results/freshness_summary.json": {
+      "sha256": "b5cb4141fcac183a0857a79a53715e3eea08d8cb7054a11ecc0f934d540d6755",
+      "size_bytes": 3581,
+      "mtime_ns": 1795571656528822300
+    }
+  }
+}

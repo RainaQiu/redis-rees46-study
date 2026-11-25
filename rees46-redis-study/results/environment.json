@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-16",
+  "workspace_root": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment",
+  "source_directory": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\dataset",
+  "source_files": [
+    {"name": "2019-Oct.csv", "bytes": 482542278},
+    {"name": "2019-Nov.csv", "bytes": 545839412},
+    {"name": "2019-Dec.csv", "bytes": 415302972},
+    {"name": "2020-Jan.csv", "bytes": 501792804},
+    {"name": "2020-Feb.csv", "bytes": 488799986}
+  ],
+  "disk": {"drive": "D:", "free_bytes": 225913589760, "free_gb_rounded": 210.4},
+  "python": {"version": "3.14.3", "pandas": "3.0.2", "PyYAML": "6.0.3"},
+  "sqlite": {"version": "3.50.4"},
+  "redis_py": {"installed": true, "version": "5.2.1"},
+  "redis_server": {"version": "7 (Docker image tag redis:7)", "deployment": "Docker container redis-nosql-course, port 6379 published", "ping": "PONG"},
+  "experiment_status": "A1-A3, B1-B6, and C1-C3 complete. The formal matrix finished all 54 groups with 54,000 timed requests, 1,080 warm-up requests, zero request errors, and zero cross-path response mismatches."
+}

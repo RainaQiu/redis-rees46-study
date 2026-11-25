@@ -1,0 +1,8 @@
+# Preserve exact bytes of recorded CSV/JSON/log evidence and its SHA-256 hashes.
+* -text
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+

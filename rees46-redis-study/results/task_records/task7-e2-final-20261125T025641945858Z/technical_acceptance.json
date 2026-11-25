@@ -1,0 +1,131 @@
+{
+  "task": 7,
+  "record_run_id": "task7-e2-final-20261125T025641945858Z",
+  "checks": {
+    "formal_counts_and_errors": true,
+    "analysis_outputs_nonempty": true,
+    "all_prior_code_DB_results_unchanged": true,
+    "database_integrity_and_aggregate_totals": true,
+    "redis_namespaces_empty": true
+  },
+  "test_exit_code": 0,
+  "tests_passed": 58,
+  "formal_counts": {
+    "results": {
+      "summary": 54,
+      "raw": 55080,
+      "timed": 54000,
+      "warmup": 1080,
+      "errors": 0,
+      "mismatches": 0
+    },
+    "results/c3b/formal": {
+      "summary": 90,
+      "raw": 91800,
+      "timed": 90000,
+      "warmup": 1800,
+      "errors": 0,
+      "mismatches": 0
+    },
+    "results/c4/window_7": {
+      "summary": 9,
+      "raw": 9180,
+      "timed": 9000,
+      "warmup": 180,
+      "errors": 0,
+      "mismatches": 0
+    },
+    "results/c4/window_90": {
+      "summary": 9,
+      "raw": 9180,
+      "timed": 9000,
+      "warmup": 180,
+      "errors": 0,
+      "mismatches": 0
+    }
+  },
+  "freshness": {
+    "unique_keys": 20,
+    "stale_before": 20,
+    "stale_after": 0,
+    "ttl_positive": true
+  },
+  "databases": {
+    "rees46_S": {
+      "integrity_check": "ok",
+      "total_rows": 499293,
+      "purchase_count": 30978,
+      "value_cents": 15194112,
+      "table_rows": {
+        "daily_brand_metrics": 6257,
+        "daily_brand_product_metrics": 29856
+      },
+      "size_bytes": 107524096
+    },
+    "rees46_M": {
+      "integrity_check": "ok",
+      "total_rows": 4998564,
+      "purchase_count": 310975,
+      "value_cents": 153920206,
+      "table_rows": {
+        "daily_brand_metrics": 15346,
+        "daily_brand_product_metrics": 247625
+      },
+      "size_bytes": 1063518208
+    },
+    "rees46_L": {
+      "integrity_check": "ok",
+      "total_rows": 20692840,
+      "purchase_count": 1287007,
+      "value_cents": 634800487,
+      "table_rows": {
+        "daily_brand_metrics": 21863,
+        "daily_brand_product_metrics": 737673
+      },
+      "size_bytes": 4398653440
+    },
+    "refresh_M": {
+      "integrity_check": "ok",
+      "total_rows": 4998564,
+      "purchase_count": 310975,
+      "value_cents": 153920206,
+      "table_rows": {
+        "daily_brand_metrics": 15346,
+        "daily_brand_product_metrics": 247625
+      },
+      "size_bytes": 1064349696
+    },
+    "refresh_M_T0": {
+      "integrity_check": "ok",
+      "total_rows": 4967526,
+      "purchase_count": 279937,
+      "value_cents": 138534851,
+      "table_rows": {
+        "daily_brand_metrics": 14853,
+        "daily_brand_product_metrics": 226510
+      },
+      "size_bytes": 1063518208
+    },
+    "refresh_M_heldout": {
+      "integrity_check": "ok",
+      "total_rows": 31038,
+      "purchase_count": 31038,
+      "value_cents": 15385355,
+      "table_rows": {},
+      "size_bytes": 6873088
+    }
+  },
+  "redis": {
+    "ping": "PONG",
+    "server_version": "7.4.12",
+    "patterns_checked": 165,
+    "leftovers": 0
+  },
+  "environment": {
+    "python": "3.14.3",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "free_bytes": 208875819008
+  },
+  "technical_acceptance_passed": true
+}

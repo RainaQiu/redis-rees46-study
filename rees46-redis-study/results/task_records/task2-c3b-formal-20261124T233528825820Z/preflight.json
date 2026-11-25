@@ -1,0 +1,135 @@
+{
+  "task": 2,
+  "record_run_id": "task2-c3b-formal-20261124T233528825820Z",
+  "benchmark_run_id": "c3b-full-coverage-v1",
+  "checked_at_utc": "2026-11-24T23:40:12.514829+00:00",
+  "passed": true,
+  "inputs": {
+    "results/benchmark_raw.csv": {
+      "sha256": "cc545a75a256ef15ee2309386f501633a307e8fa05b0971a6a224b65e9ea0707",
+      "size_bytes": 16416091,
+      "mtime_ns": 1794930716909491600
+    },
+    "results/benchmark_summary.csv": {
+      "sha256": "c83cc42685d023272886db96dce2de94a3f65ea90edf7e53c265b64f8e63df8c",
+      "size_bytes": 40365,
+      "mtime_ns": 1794930716909491600
+    },
+    "configs/query_workload.csv": {
+      "sha256": "7669bce6c202cf10aa7ad4f38499d33fc380fa5dff369143e60819ba4d694f2d",
+      "size_bytes": 96443,
+      "mtime_ns": 1794926467588417200
+    },
+    "configs/query_workload_c3b_full_coverage.csv": {
+      "sha256": "bd43d35cae5d92b7899887e453939f7217992c946fc5a2c3dca32e60ebb038b8",
+      "size_bytes": 96591,
+      "mtime_ns": 1795561197368162900
+    },
+    "results/c3b/validation/validation_key_selection_c3b.json": {
+      "sha256": "ab17eda4630851cba1d331c429cc68fdb45169b64cedc1b29b2c4672061fb2cb",
+      "size_bytes": 3937,
+      "mtime_ns": 1795561185164690400
+    },
+    "src/benchmark.py": {
+      "sha256": "2b99766a3ed19ac7117c2a9b4dac76faa6d1514e5ac5968bed59193321ba0073",
+      "size_bytes": 29756,
+      "mtime_ns": 1795561085378799800
+    },
+    "src/validate.py": {
+      "sha256": "e8e3bebc16621b82cefa0a784b0ec3335fa0e6f77c4ede65cc167070bf31ebae",
+      "size_bytes": 17521,
+      "mtime_ns": 1795561085376150100
+    },
+    "configs/experiment.yaml": {
+      "sha256": "cfca5f13684f4f3be49add4d5a8eef366d4cd8235d64e5c7e943492bda86d1a2",
+      "size_bytes": 1127,
+      "mtime_ns": 1794877921866104800
+    },
+    "tests/test_benchmark.py": {
+      "sha256": "2ef3fd3faeb53037956d11ff73034fbd73cbcc84dec35bbbcbcd61785f360d60",
+      "size_bytes": 13383,
+      "mtime_ns": 1795561020093621000
+    },
+    "tests/test_validate.py": {
+      "sha256": "17557c848d068b6adc99c51daf9dda4d06d6890a64f849c62e70fed36f728925",
+      "size_bytes": 11906,
+      "mtime_ns": 1795561020078309200
+    }
+  },
+  "databases": {
+    "S": {
+      "path": "data\\rees46_S.db",
+      "fingerprint": {
+        "sha256": "e19b9c92e30386fa161e493c97d9fd0f75e0777caf65151d5a54ac3b75f5f23d",
+        "size_bytes": 107524096,
+        "mtime_ns": 1794882315571900300
+      },
+      "integrity_check": [
+        "ok"
+      ],
+      "metadata": {
+        "complete": "true",
+        "expected_rows": "20692840",
+        "negative_price_rows": "2",
+        "scale": "S",
+        "seed": "46046",
+        "selected_rows": "499293",
+        "target_rows": "500000"
+      },
+      "journal_mode": "wal"
+    },
+    "M": {
+      "path": "data\\rees46_M.db",
+      "fingerprint": {
+        "sha256": "3a4b22da22a328e8ec97be0157547582bb7c16b0d2efcb585b4175228c649a71",
+        "size_bytes": 1063518208,
+        "mtime_ns": 1794927952426497000
+      },
+      "integrity_check": [
+        "ok"
+      ],
+      "metadata": {
+        "complete": "true",
+        "expected_rows": "20692840",
+        "negative_price_rows": "33",
+        "scale": "M",
+        "seed": "46046",
+        "selected_rows": "4998564",
+        "target_rows": "5000000"
+      },
+      "journal_mode": "wal"
+    },
+    "L": {
+      "path": "data\\rees46_L.db",
+      "fingerprint": {
+        "sha256": "26e00aef1f846abf4a05406a9d2b7e1a8e7ddbe439a3681b043317d8f5a7f89a",
+        "size_bytes": 4398653440,
+        "mtime_ns": 1794929768068338500
+      },
+      "integrity_check": [
+        "ok"
+      ],
+      "metadata": {
+        "complete": "true",
+        "expected_rows": "20692840",
+        "negative_price_rows": "131",
+        "scale": "L",
+        "seed": "46046",
+        "selected_rows": "20692840",
+        "target_rows": "20692840"
+      },
+      "journal_mode": "wal"
+    }
+  },
+  "redis_pong": true,
+  "redis_version": "7.4.12",
+  "run_namespace_preexisting_keys": 0,
+  "new_formal_directory_absent": true,
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "log": "tests.log"
+  },
+  "disk_free_bytes": 211051655168,
+  "actual_workload_max_end_date_exclusive": "2020-02-27"
+}

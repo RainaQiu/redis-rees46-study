@@ -1,0 +1,89 @@
+{
+  "status": "built",
+  "scale": "L",
+  "database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_L.db",
+  "database_size_bytes": 3329466368,
+  "database_size_gb": 3.1008,
+  "expected_population_rows": 20692840,
+  "target_rows": 20692840,
+  "selected_rows": 20692840,
+  "purchase_rows": 1287007,
+  "purchase_share": 0.06219576433201049,
+  "negative_price_rows_retained": 131,
+  "malformed_rows": 0,
+  "duplicate_source_keys": 0,
+  "seed": 46046,
+  "monthly": [
+    {
+      "source_file": "2019-Oct.csv",
+      "source_rows": 4102283,
+      "selected_rows": 4102283,
+      "purchase_rows": 245624,
+      "negative_price_rows": 20,
+      "source_row_share": 0.19824649492288154,
+      "selected_row_share": 0.19824649492288154,
+      "purchase_row_share": 0.19084900082128536
+    },
+    {
+      "source_file": "2019-Nov.csv",
+      "source_rows": 4635837,
+      "selected_rows": 4635837,
+      "purchase_rows": 322417,
+      "negative_price_rows": 17,
+      "source_row_share": 0.22403096916614637,
+      "selected_row_share": 0.22403096916614637,
+      "purchase_row_share": 0.2505168969554944
+    },
+    {
+      "source_file": "2019-Dec.csv",
+      "source_rows": 3533286,
+      "selected_rows": 3533286,
+      "purchase_rows": 213176,
+      "negative_price_rows": 18,
+      "source_row_share": 0.17074920600555554,
+      "selected_row_share": 0.17074920600555554,
+      "purchase_row_share": 0.1656370167372827
+    },
+    {
+      "source_file": "2020-Jan.csv",
+      "source_rows": 4264752,
+      "selected_rows": 4264752,
+      "purchase_rows": 263797,
+      "negative_price_rows": 39,
+      "source_row_share": 0.2060979546548468,
+      "selected_row_share": 0.2060979546548468,
+      "purchase_row_share": 0.20496935914101477
+    },
+    {
+      "source_file": "2020-Feb.csv",
+      "source_rows": 4156682,
+      "selected_rows": 4156682,
+      "purchase_rows": 241993,
+      "negative_price_rows": 37,
+      "source_row_share": 0.20087537525056975,
+      "selected_row_share": 0.20087537525056975,
+      "purchase_row_share": 0.18802772634492276
+    }
+  ],
+  "sqlite_pragmas": {
+    "journal_mode": "WAL",
+    "synchronous": "NORMAL",
+    "cache_size_kib": 131072,
+    "temp_store": "MEMORY",
+    "busy_timeout_ms": 5000,
+    "raw_index": [
+      "event_type",
+      "brand",
+      "event_date"
+    ],
+    "daily_brand_index": [
+      "brand",
+      "event_date"
+    ],
+    "daily_brand_product_index": [
+      "brand",
+      "event_date",
+      "product_id"
+    ]
+  }
+}

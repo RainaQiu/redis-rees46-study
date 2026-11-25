@@ -1,0 +1,108 @@
+{
+  "run_id": "d2-freshness-v1",
+  "namespace": "d2-freshness-v1",
+  "protocol": "controlled serial T0-T4; not concurrent consistency",
+  "ttl_seconds": 3600,
+  "affected_key_count": 20,
+  "status": "passed",
+  "passed": true,
+  "deleted_keys_total": 20,
+  "repopulation_miss_count_total": 20,
+  "invalidation_time_ms": 32.2527,
+  "timeline": [
+    {
+      "phase": "T0a",
+      "started_at_utc": "2026-11-25T01:52:57.862574+00:00",
+      "finished_at_utc": "2026-11-25T01:52:58.009681+00:00"
+    },
+    {
+      "phase": "T0b",
+      "started_at_utc": "2026-11-25T01:52:58.009887+00:00",
+      "finished_at_utc": "2026-11-25T01:52:58.062263+00:00"
+    },
+    {
+      "phase": "T2",
+      "started_at_utc": "2026-11-25T01:53:17.943887+00:00",
+      "finished_at_utc": "2026-11-25T01:53:17.993686+00:00"
+    },
+    {
+      "phase": "T4a",
+      "started_at_utc": "2026-11-25T01:53:18.057014+00:00",
+      "finished_at_utc": "2026-11-25T01:53:18.181241+00:00"
+    },
+    {
+      "phase": "T4b",
+      "started_at_utc": "2026-11-25T01:53:18.181557+00:00",
+      "finished_at_utc": "2026-11-25T01:53:18.232156+00:00"
+    }
+  ],
+  "sentinel_key": "rees46:d2-sentinel:d2-freshness-v1",
+  "sentinel_expected_value": "d2-owned-sentinel:d2-freshness-v1:d7f20a78f3a04d0b87c05d697d51b174",
+  "sentinel_owned_by_run": true,
+  "sentinel_preserved_after_cleanup": true,
+  "refresh": {
+    "committed": true,
+    "committed_at_utc": "2026-11-25T01:53:17.901174+00:00",
+    "inserted_events": 31038,
+    "before_total_rows": 4967526,
+    "after_total_rows": 4998564,
+    "purchase_event_count": 310975,
+    "purchase_value_cents": 153920206,
+    "table_totals": {
+      "events_raw": [
+        310975,
+        153920206
+      ],
+      "daily_brand_metrics": [
+        310975,
+        153920206
+      ],
+      "daily_brand_product_metrics": [
+        310975,
+        153920206
+      ]
+    },
+    "refresh_time_ms": 19835.602
+  },
+  "sentinel_preserved_after_invalidation": true,
+  "cleanup_deleted_keys": 20,
+  "namespace_leftovers": 0,
+  "t0_first_misses": 20,
+  "t0_second_hits": 20,
+  "stale_before": 20,
+  "stale_after": 0,
+  "t4_second_hits": 20,
+  "working_integrity_check": "ok",
+  "working_purchase_totals": [
+    310975,
+    153920206
+  ],
+  "truth_purchase_totals": [
+    310975,
+    153920206
+  ],
+  "protected_inputs": {
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_T0.db": {
+      "sha256": "aebb8848a1598e220ca947e01f0061f312a799fe7b54facfbe3b00f6cb1cf08e",
+      "size_bytes": 1063518208,
+      "mtime_ns": 1795565704304206800
+    },
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_heldout.db": {
+      "sha256": "70701cbc425623f22c69d69c63063bcae59274fb1d275e699c8994f0a00fb541",
+      "size_bytes": 6873088,
+      "mtime_ns": 1795565681162788300
+    },
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_key_selection.json": {
+      "sha256": "2d804cfef93f7afc31184b6ef8f06795a714a96e4626c2c0d2fb4f43086e425c",
+      "size_bytes": 245089,
+      "mtime_ns": 1795565707362775600
+    },
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_M.db": {
+      "sha256": "3a4b22da22a328e8ec97be0157547582bb7c16b0d2efcb585b4175228c649a71",
+      "size_bytes": 1063518208,
+      "mtime_ns": 1794927952426497000
+    }
+  },
+  "protected_inputs_unchanged": true,
+  "gate_5_passed": true
+}

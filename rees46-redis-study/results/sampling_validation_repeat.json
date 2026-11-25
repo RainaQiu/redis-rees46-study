@@ -1,0 +1,36 @@
+{
+  "rows_checked": 5000,
+  "S": 119,
+  "M": 1227,
+  "L": 5000,
+  "nested_violations": 0,
+  "repeatability_violations": 0,
+  "per_file": {
+    "2019-Oct.csv": {
+      "rows_checked": 1000,
+      "S_selected": 20,
+      "M_selected": 243
+    },
+    "2019-Nov.csv": {
+      "rows_checked": 1000,
+      "S_selected": 26,
+      "M_selected": 234
+    },
+    "2019-Dec.csv": {
+      "rows_checked": 1000,
+      "S_selected": 21,
+      "M_selected": 225
+    },
+    "2020-Jan.csv": {
+      "rows_checked": 1000,
+      "S_selected": 22,
+      "M_selected": 263
+    },
+    "2020-Feb.csv": {
+      "rows_checked": 1000,
+      "S_selected": 30,
+      "M_selected": 262
+    }
+  },
+  "all_five_months_covered": true
+}

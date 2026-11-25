@@ -1,0 +1,74 @@
+{
+  "status": "built",
+  "scale": "S",
+  "database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_S.db",
+  "database_size_bytes": 80613376,
+  "database_size_gb": 0.0751,
+  "expected_population_rows": 20692840,
+  "target_rows": 500000,
+  "selected_rows": 499293,
+  "purchase_rows": 30978,
+  "purchase_share": 0.062043729833985255,
+  "negative_price_rows_retained": 2,
+  "malformed_rows": 0,
+  "duplicate_source_keys": 0,
+  "seed": 46046,
+  "monthly": [
+    {
+      "source_file": "2019-Oct.csv",
+      "source_rows": 4102283,
+      "selected_rows": 98860,
+      "purchase_rows": 5819,
+      "negative_price_rows": 0
+    },
+    {
+      "source_file": "2019-Nov.csv",
+      "source_rows": 4635837,
+      "selected_rows": 112067,
+      "purchase_rows": 7849,
+      "negative_price_rows": 0
+    },
+    {
+      "source_file": "2019-Dec.csv",
+      "source_rows": 3533286,
+      "selected_rows": 85069,
+      "purchase_rows": 5195,
+      "negative_price_rows": 0
+    },
+    {
+      "source_file": "2020-Jan.csv",
+      "source_rows": 4264752,
+      "selected_rows": 102697,
+      "purchase_rows": 6281,
+      "negative_price_rows": 0
+    },
+    {
+      "source_file": "2020-Feb.csv",
+      "source_rows": 4156682,
+      "selected_rows": 100600,
+      "purchase_rows": 5834,
+      "negative_price_rows": 2
+    }
+  ],
+  "sqlite_pragmas": {
+    "journal_mode": "WAL",
+    "synchronous": "NORMAL",
+    "cache_size_kib": 131072,
+    "temp_store": "MEMORY",
+    "busy_timeout_ms": 5000,
+    "raw_index": [
+      "event_type",
+      "brand",
+      "event_date"
+    ],
+    "daily_brand_index": [
+      "brand",
+      "event_date"
+    ],
+    "daily_brand_product_index": [
+      "brand",
+      "event_date",
+      "product_id"
+    ]
+  }
+}

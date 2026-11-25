@@ -1,0 +1,65 @@
+{
+  "source_database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_M.db",
+  "t0_database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_T0.db",
+  "heldout_database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_heldout.db",
+  "seed": 46046,
+  "heldout_fraction": 0.1,
+  "heldout_fraction_actual": 0.09980866629150253,
+  "t1_total_rows": 4998564,
+  "t0_total_rows": 4967526,
+  "t1_purchase_count": 310975,
+  "t0_purchase_count": 279937,
+  "heldout_purchase_count": 31038,
+  "t1_purchase_value_cents": 153920206,
+  "t0_purchase_value_cents": 138534851,
+  "heldout_purchase_value_cents": 15385355,
+  "t0_nonpurchase_count": 4687589,
+  "t1_nonpurchase_count": 4687589,
+  "source_identity_intersection": 0,
+  "heldout_missing_from_source": 0,
+  "heldout_payload_differences_from_source": 0,
+  "t0_integrity_check": "ok",
+  "heldout_integrity_check": "ok",
+  "aggregates": {
+    "database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_T0.db",
+    "integrity_check": "ok",
+    "raw_purchase_event_count": 279937,
+    "raw_purchase_value_cents": 138534851,
+    "daily_brand_event_count": 279937,
+    "daily_brand_value_cents": 138534851,
+    "daily_brand_product_event_count": 279937,
+    "daily_brand_product_value_cents": 138534851,
+    "daily_brand_rows": 14853,
+    "daily_brand_product_rows": 226510,
+    "indexes": [
+      "idx_daily_brand_product_query",
+      "idx_daily_brand_query",
+      "idx_events_raw_query"
+    ],
+    "database_size_bytes": 1063518208
+  },
+  "disk_free_bytes_before": 211019309056,
+  "source_fingerprint_unchanged": {
+    "sha256": "3a4b22da22a328e8ec97be0157547582bb7c16b0d2efcb585b4175228c649a71",
+    "size_bytes": 1063518208,
+    "mtime_ns": 1794927952426497000
+  },
+  "t0_fingerprint": {
+    "sha256": "aebb8848a1598e220ca947e01f0061f312a799fe7b54facfbe3b00f6cb1cf08e",
+    "size_bytes": 1063518208,
+    "mtime_ns": 1795565704304206800
+  },
+  "heldout_fingerprint": {
+    "sha256": "70701cbc425623f22c69d69c63063bcae59274fb1d275e699c8994f0a00fb541",
+    "size_bytes": 6873088,
+    "mtime_ns": 1795565681162788300
+  },
+  "gate_4_passed": true,
+  "selected_key_count": 20,
+  "q1_count": 10,
+  "q2_count": 10,
+  "mapping_rows": 863,
+  "heldout_id_rows": 31038,
+  "selection_output": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_key_selection.json",
+  "mapping_output": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_key_event_mapping.csv"
+}

@@ -1,0 +1,19 @@
+{
+  "readme_commands_checked": 24,
+  "all_CLI_flags_valid": true,
+  "reference_ids_in_order": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "citation_orphans": 0,
+  "manuscript_images": 3,
+  "images_exist": true,
+  "main_and_paired_tables_match_analysis": true,
+  "UCI_and_defensive_placeholders_absent": true,
+  "known_scientific_estimator_distinction_preserved": true,
+  "body_character_count": 8604,
+  "draft_line_count": 200
+}

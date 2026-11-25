@@ -1,0 +1,62 @@
+{
+  "recorded_at_utc": "2026-11-25T20:23:59.779484+00:00",
+  "purpose": "Local raw inputs and rebuilt databases intentionally excluded from Git",
+  "artifacts": [
+    {
+      "path": "dataset/2019-Dec.csv",
+      "bytes": 415302972,
+      "sha256": "ebf98f504e238109efa406d26a26a90e0d467faa938bf96b68e3fea663d2008e"
+    },
+    {
+      "path": "dataset/2019-Nov.csv",
+      "bytes": 545839412,
+      "sha256": "25b03eea9020a64f97659a4cbce9d801ca81872910ce72348bfa607817539755"
+    },
+    {
+      "path": "dataset/2019-Oct.csv",
+      "bytes": 482542278,
+      "sha256": "d87b1124a003151592e722996c6295aba2d286626c5db624c49d749877478c23"
+    },
+    {
+      "path": "dataset/2020-Feb.csv",
+      "bytes": 488799986,
+      "sha256": "605c76fd75b01b9b60d1ae5f412d2a774158fdd18e0a95377b3c547a556f1c1b"
+    },
+    {
+      "path": "dataset/2020-Jan.csv",
+      "bytes": 501792804,
+      "sha256": "c6d8d6bdcf0b6bccb61a14447afdca08e95683f34f279befb1ac580ddc214853"
+    },
+    {
+      "path": "rees46-redis-study/data/rees46_L.db",
+      "bytes": 4398653440,
+      "sha256": "26e00aef1f846abf4a05406a9d2b7e1a8e7ddbe439a3681b043317d8f5a7f89a"
+    },
+    {
+      "path": "rees46-redis-study/data/rees46_M.db",
+      "bytes": 1063518208,
+      "sha256": "3a4b22da22a328e8ec97be0157547582bb7c16b0d2efcb585b4175228c649a71"
+    },
+    {
+      "path": "rees46-redis-study/data/rees46_S.db",
+      "bytes": 107524096,
+      "sha256": "e19b9c92e30386fa161e493c97d9fd0f75e0777caf65151d5a54ac3b75f5f23d"
+    },
+    {
+      "path": "rees46-redis-study/data/refresh_M.db",
+      "bytes": 1064349696,
+      "sha256": "a5a58e082630a26b712100091df77c88cf0de2b88efd678d5e5508aa02e4c15c"
+    },
+    {
+      "path": "rees46-redis-study/data/refresh_M_heldout.db",
+      "bytes": 6873088,
+      "sha256": "70701cbc425623f22c69d69c63063bcae59274fb1d275e699c8994f0a00fb541"
+    },
+    {
+      "path": "rees46-redis-study/data/refresh_M_T0.db",
+      "bytes": 1063518208,
+      "sha256": "aebb8848a1598e220ca947e01f0061f312a799fe7b54facfbe3b00f6cb1cf08e"
+    }
+  ],
+  "total_bytes": 10138714188
+}

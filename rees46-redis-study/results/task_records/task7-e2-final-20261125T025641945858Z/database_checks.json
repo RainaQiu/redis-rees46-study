@@ -1,0 +1,65 @@
+{
+  "rees46_S": {
+    "integrity_check": "ok",
+    "total_rows": 499293,
+    "purchase_count": 30978,
+    "value_cents": 15194112,
+    "table_rows": {
+      "daily_brand_metrics": 6257,
+      "daily_brand_product_metrics": 29856
+    },
+    "size_bytes": 107524096
+  },
+  "rees46_M": {
+    "integrity_check": "ok",
+    "total_rows": 4998564,
+    "purchase_count": 310975,
+    "value_cents": 153920206,
+    "table_rows": {
+      "daily_brand_metrics": 15346,
+      "daily_brand_product_metrics": 247625
+    },
+    "size_bytes": 1063518208
+  },
+  "rees46_L": {
+    "integrity_check": "ok",
+    "total_rows": 20692840,
+    "purchase_count": 1287007,
+    "value_cents": 634800487,
+    "table_rows": {
+      "daily_brand_metrics": 21863,
+      "daily_brand_product_metrics": 737673
+    },
+    "size_bytes": 4398653440
+  },
+  "refresh_M": {
+    "integrity_check": "ok",
+    "total_rows": 4998564,
+    "purchase_count": 310975,
+    "value_cents": 153920206,
+    "table_rows": {
+      "daily_brand_metrics": 15346,
+      "daily_brand_product_metrics": 247625
+    },
+    "size_bytes": 1064349696
+  },
+  "refresh_M_T0": {
+    "integrity_check": "ok",
+    "total_rows": 4967526,
+    "purchase_count": 279937,
+    "value_cents": 138534851,
+    "table_rows": {
+      "daily_brand_metrics": 14853,
+      "daily_brand_product_metrics": 226510
+    },
+    "size_bytes": 1063518208
+  },
+  "refresh_M_heldout": {
+    "integrity_check": "ok",
+    "total_rows": 31038,
+    "purchase_count": 31038,
+    "value_cents": 15385355,
+    "table_rows": {},
+    "size_bytes": 6873088
+  }
+}

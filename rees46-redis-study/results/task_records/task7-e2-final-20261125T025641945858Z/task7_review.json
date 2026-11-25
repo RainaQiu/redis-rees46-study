@@ -1,0 +1,66 @@
+{
+  "task": 7,
+  "record_run_id": "task7-e2-final-20261125T025641945858Z",
+  "gate_7_passed": true,
+  "all_gates_0_through_7_passed": true,
+  "stop_triggered": false,
+  "tests_passed": 58,
+  "formal_counts": {
+    "results": {
+      "summary": 54,
+      "raw": 55080,
+      "timed": 54000,
+      "warmup": 1080,
+      "errors": 0,
+      "mismatches": 0
+    },
+    "results/c3b/formal": {
+      "summary": 90,
+      "raw": 91800,
+      "timed": 90000,
+      "warmup": 1800,
+      "errors": 0,
+      "mismatches": 0
+    },
+    "results/c4/window_7": {
+      "summary": 9,
+      "raw": 9180,
+      "timed": 9000,
+      "warmup": 180,
+      "errors": 0,
+      "mismatches": 0
+    },
+    "results/c4/window_90": {
+      "summary": 9,
+      "raw": 9180,
+      "timed": 9000,
+      "warmup": 180,
+      "errors": 0,
+      "mismatches": 0
+    }
+  },
+  "freshness_rows": 20,
+  "databases_integrity_ok": [
+    "rees46_S",
+    "rees46_M",
+    "rees46_L",
+    "refresh_M",
+    "refresh_M_T0",
+    "refresh_M_heldout"
+  ],
+  "redis_known_patterns_checked": 165,
+  "redis_namespace_leftovers": 0,
+  "README_commands_checked": 24,
+  "citations_checked": 5,
+  "citations_orphans": 0,
+  "manuscript_handoff_after_all_gates": true,
+  "paper_contains_UCI_results": false,
+  "guardrails_separate": true,
+  "prior_evidence_changed": [],
+  "new_experiments_run": false,
+  "manuscript": "D:\\Course_MISM\\Nosql\\Project\\Redis_Cache_Aside_Cosmetics_First_Draft_CN_v3.md",
+  "manuscript_sha256": "dd0adf3c122c8c52be29380ed4e5066af9662bb80857914654fd7de5387be38e",
+  "guardrails": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\Redis_REES46_Research_Guardrails_CN.md",
+  "next_task": "none in the authorized addendum",
+  "completed_at_utc": "2026-11-25T03:07:42.736376+00:00"
+}

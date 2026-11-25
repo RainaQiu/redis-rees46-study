@@ -1,0 +1,6 @@
+{
+  "error": "AssertionError at stale_before parser: CSV stores numeric 1/0, checker initially accepted only true/false",
+  "experiment_outputs_modified": false,
+  "fix": "accept numeric CSV flags with int()",
+  "failed_before_database_checks": true
+}

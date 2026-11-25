@@ -1,0 +1,23 @@
+{
+  "allowlist": [
+    "SQL",
+    "JSON",
+    "UTC",
+    "CSV",
+    "SHA",
+    "WAL",
+    "RQ1",
+    "RQ2",
+    "RQ3",
+    "REES46",
+    "QUERY",
+    "PLAN",
+    "SQLite",
+    "MiB",
+    "NORMAL",
+    "PyYAML",
+    "IV",
+    "README"
+  ],
+  "rationale": "SQL/JSON/UTC/CSV are standard notation; product names, research-question labels, code command/configuration tokens, units, section numeral and README filename retain literal form. TTL is defined in abstract and body, not allowed away."
+}

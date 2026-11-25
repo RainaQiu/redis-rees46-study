@@ -1,0 +1,106 @@
+{
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\Redis_REES46_Experiment_Plan_Addendum_CN.md": {
+    "sha256": "4c701eee7614c313b43989c9066f117d27b96e28b0f3271492e2deeb08100101",
+    "size_bytes": 42482
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_T0.db": {
+    "sha256": "aebb8848a1598e220ca947e01f0061f312a799fe7b54facfbe3b00f6cb1cf08e",
+    "size_bytes": 1063518208
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\refresh_M_heldout.db": {
+    "sha256": "70701cbc425623f22c69d69c63063bcae59274fb1d275e699c8994f0a00fb541",
+    "size_bytes": 6873088
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_prepare_summary.json": {
+    "sha256": "5ad53721071165c3cd92307ed44cba3854acf508a7dbbc5405b0bdada1d7b884",
+    "size_bytes": 2735
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_key_selection.json": {
+    "sha256": "2d804cfef93f7afc31184b6ef8f06795a714a96e4626c2c0d2fb4f43086e425c",
+    "size_bytes": 245089
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_heldout_event_ids.csv": {
+    "sha256": "fba7b94ae667521696c69b37a7d529625634ee335b4f9ad99b45f6039826df2e",
+    "size_bytes": 1672634
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\freshness_key_event_mapping.csv": {
+    "sha256": "09100cd68561711f9ac536c447633f0284b8d9c42142d15c71d20f599c535b0d",
+    "size_bytes": 77498
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\accept_attempt1_failure.log": {
+    "sha256": "c68af0e00748f97ee5f17373baad8f80b639109cc1e7809e137458eb1ca1af59",
+    "size_bytes": 311
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\accept_task4.py": {
+    "sha256": "db0115f8367c79d995403d7a2432fb85e4b9bdd239736362b9516e71be554761",
+    "size_bytes": 16940
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\before_manifest.json": {
+    "sha256": "2c30b7c38f3551734957a53f02be03083eb44cd1b5b808f9afe30519ebddd5cd",
+    "size_bytes": 5013
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\execute_task4.py": {
+    "sha256": "cae72dc25624766c8f1d777f9d0fe3500e0f94dd1075f77c1036a5d12c85926c",
+    "size_bytes": 5459
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\execution.json": {
+    "sha256": "29fb8c61474f9167729504d405c8161f0bde61dd73eef264448b9c05799f7fd0",
+    "size_bytes": 1468
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\final_verification.json": {
+    "sha256": "2eb50724aab6b72adbb05e14fcbe94d48eb58b3acd6e7e9558b12283b2586f07",
+    "size_bytes": 507
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\independent_review.txt": {
+    "sha256": "579d9c06fca03f07f0d44dc4d345679bd4a3d57ca001fc9947865f1258fb43d7",
+    "size_bytes": 995
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\preflight.json": {
+    "sha256": "f88cd4e70d40caacbe9a987daea878f5c931af22d0b41d71f43bd1fd25d4d5ef",
+    "size_bytes": 6558
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\prepare.log": {
+    "sha256": "0ca3eb58b6af04e63aa9850e4cb6e5b7fc469a2bf30f122aa23c6daad4c67801",
+    "size_bytes": 407
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\progress.md": {
+    "sha256": "24ae99f749056ec0725bd7aec54caa55610fb36289f7f0570587e8b30677895c",
+    "size_bytes": 2071
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\task4_completion.md": {
+    "sha256": "418e6dba0b463c4ad0891fe2c6d11e0e312d3a8d13032c547b88534c5e16ba6a",
+    "size_bytes": 4044
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\task4_review.json": {
+    "sha256": "26c480567f179ad70362c12e22c62a8d3521ee23a3e9d620bb3381814aa7d918",
+    "size_bytes": 10368
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\tests_full_green.log": {
+    "sha256": "c3a2af04d117e37ddea73bf2e479dcfeaea623fc711476e8de5cef090d99178f",
+    "size_bytes": 10932
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\tests_red.log": {
+    "sha256": "5dc1a52851e61ef597dd3baa5c1c647cc9323c2ac51bbf2b01540c9d3f4d2c55",
+    "size_bytes": 7948
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\tests_targeted_green.log": {
+    "sha256": "1a4f8c07deebb3efabe81bfc1ed7a4b1c5423bd267e5f8dc297b94e19597693b",
+    "size_bytes": 2388
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\after\\src\\prepare_freshness.py": {
+    "sha256": "4c7960bc77b559c13cb1def76664306283ef507dcddb3a94c6a3d6b9c8171721",
+    "size_bytes": 21555
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\after\\tests\\test_prepare_freshness.py": {
+    "sha256": "1dbe37e0979678b38594ac8c89776c0f077f5d51b482bbda4c265d2f4eb1af7c",
+    "size_bytes": 10710
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\src\\prepare_freshness.py": {
+    "sha256": "4c7960bc77b559c13cb1def76664306283ef507dcddb3a94c6a3d6b9c8171721",
+    "size_bytes": 21555
+  },
+  "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\tests\\test_prepare_freshness.py": {
+    "sha256": "1dbe37e0979678b38594ac8c89776c0f077f5d51b482bbda4c265d2f4eb1af7c",
+    "size_bytes": 10710
+  }
+}

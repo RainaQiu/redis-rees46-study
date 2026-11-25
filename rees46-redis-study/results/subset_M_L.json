@@ -1,0 +1,13 @@
+{
+  "smaller_scale": "M",
+  "larger_scale": "L",
+  "smaller_database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_M.db",
+  "larger_database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_L.db",
+  "method": "complete source_file/source_row_number anti-join",
+  "smaller_rows": 4998564,
+  "larger_rows": 20692840,
+  "checked_source_keys": 4998564,
+  "missing_source_keys": 0,
+  "is_subset": true,
+  "missing_examples": []
+}

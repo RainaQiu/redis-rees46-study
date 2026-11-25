@@ -1,0 +1,41 @@
+{
+  "seed": 46046,
+  "brands": [
+    "litaline",
+    "cettua",
+    "koelf",
+    "trind",
+    "dermal",
+    "concept",
+    "irisk",
+    "kinetics",
+    "lakme",
+    "airnails",
+    "beautix",
+    "bioaqua",
+    "rorec",
+    "bluesky",
+    "rosi",
+    "sophin",
+    "polarus",
+    "matreshka",
+    "barex",
+    "masura",
+    "nagaraku",
+    "aura",
+    "happyfons",
+    "keune",
+    "coocla",
+    "nitrimax",
+    "marathon",
+    "zeitun",
+    "kiss",
+    "matrix"
+  ],
+  "window_days": [
+    7,
+    90
+  ],
+  "end_date_exclusive": "2020-03-01",
+  "rule": "Exclude __unknown__; intersect purchase brands in all windows; sort; seeded shuffle; take first count."
+}

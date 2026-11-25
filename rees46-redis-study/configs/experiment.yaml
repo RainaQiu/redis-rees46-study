@@ -1,0 +1,44 @@
+dataset:
+  expected_rows: 20692840
+  source_directory: ../dataset
+  source_files:
+    - 2019-Oct.csv
+    - 2019-Nov.csv
+    - 2019-Dec.csv
+    - 2020-Jan.csv
+    - 2020-Feb.csv
+sampling:
+  method: sha256_threshold
+  seed: 46046
+  identity: [source_file_basename, source_row_number_1_based]
+  sizes:
+    S:
+      target_rows: 500000
+      probability: 0.02416294718366353
+    M:
+      target_rows: 5000000
+      probability: 0.24162947183663527
+    L:
+      target_rows: 20692840
+      probability: 1.0
+  nested: true
+  repeatable: true
+data_rules:
+  event_time_timezone: UTC
+  date_column: event_date
+  brand: strip_and_lower; blank_to___unknown__
+  price: decimal_exact_to_integer_cents; no_silent_rounding
+  negative_prices: retain_in_raw_and_report
+  primary_analysis_event_type: purchase
+sqlite:
+  journal_mode: WAL
+  synchronous: NORMAL
+  cache_size_kib: 131072
+  temp_store: MEMORY
+  busy_timeout_ms: 5000
+  raw_index: [event_type, brand, event_date]
+  daily_brand_index: [brand, event_date]
+  daily_brand_product_index: [brand, event_date, product_id]
+redis:
+  performance_ttl_seconds: 300
+  freshness_ttl_seconds: 3600

@@ -1,0 +1,4 @@
+Read-only readiness verdict: ready for exact authorized D2 command. No Critical/Important findings.
+Minor deferred: expiry after bulk TTL snapshot but before GET is classified unexpected_t2_state, or before DEL invalid_deleted_count, instead of invalid_ttl_expired. Both stop and cannot pass; only failure diagnosis/classification differs. Current tests cover expiry before T2 TTL snapshot.
+Verified atomic raw+both-upserts+metadata transaction/rollback, fresh service each phase, explicit controlled-key cleanup, output/sidecar/namespace refusal, real SQLite/Redis tests. Recorded targeted7/7 and full46/46 green; reviewer performed no execution/DB/Redis calls or mutations.
+Declined: concurrent clients/writers excluded by controlled serial scope; full dataset equality/hashes reserved for independent acceptance; temporary owned sentinel retained intentionally for audit then exact cleanup; Task6 and broad/generalized redesign out of scope.

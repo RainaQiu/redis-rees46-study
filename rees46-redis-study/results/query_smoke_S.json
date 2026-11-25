@@ -1,0 +1,229 @@
+{
+  "parameters": {
+    "brand_input": "runail",
+    "brand_normalized": "runail",
+    "start_date": "2019-12-01",
+    "end_date_exclusive": "2020-01-01",
+    "k": 20
+  },
+  "q1": {
+    "raw": {
+      "purchase_event_count": 468,
+      "purchase_value_cents": 132927
+    },
+    "preagg": {
+      "purchase_event_count": 468,
+      "purchase_value_cents": 132927
+    },
+    "values_equal": true,
+    "serialized_equal": true
+  },
+  "q2": {
+    "raw": [
+      {
+        "product_id": 5856186,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 7540
+      },
+      {
+        "product_id": 5746011,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 6984
+      },
+      {
+        "product_id": 5728072,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 5858
+      },
+      {
+        "product_id": 5024,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 2732
+      },
+      {
+        "product_id": 5749720,
+        "purchase_event_count": 6,
+        "purchase_value_cents": 2664
+      },
+      {
+        "product_id": 5856191,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 2444
+      },
+      {
+        "product_id": 5774349,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 2396
+      },
+      {
+        "product_id": 5405,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 2365
+      },
+      {
+        "product_id": 5807101,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 2064
+      },
+      {
+        "product_id": 5170,
+        "purchase_event_count": 5,
+        "purchase_value_cents": 2025
+      },
+      {
+        "product_id": 5022,
+        "purchase_event_count": 4,
+        "purchase_value_cents": 1936
+      },
+      {
+        "product_id": 5857007,
+        "purchase_event_count": 6,
+        "purchase_value_cents": 1902
+      },
+      {
+        "product_id": 6941,
+        "purchase_event_count": 4,
+        "purchase_value_cents": 1884
+      },
+      {
+        "product_id": 5723529,
+        "purchase_event_count": 5,
+        "purchase_value_cents": 1470
+      },
+      {
+        "product_id": 5386,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 1366
+      },
+      {
+        "product_id": 5814529,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 1254
+      },
+      {
+        "product_id": 4497,
+        "purchase_event_count": 4,
+        "purchase_value_cents": 1244
+      },
+      {
+        "product_id": 5774340,
+        "purchase_event_count": 3,
+        "purchase_value_cents": 1239
+      },
+      {
+        "product_id": 5699801,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 1222
+      },
+      {
+        "product_id": 5041,
+        "purchase_event_count": 3,
+        "purchase_value_cents": 1215
+      }
+    ],
+    "preagg": [
+      {
+        "product_id": 5856186,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 7540
+      },
+      {
+        "product_id": 5746011,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 6984
+      },
+      {
+        "product_id": 5728072,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 5858
+      },
+      {
+        "product_id": 5024,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 2732
+      },
+      {
+        "product_id": 5749720,
+        "purchase_event_count": 6,
+        "purchase_value_cents": 2664
+      },
+      {
+        "product_id": 5856191,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 2444
+      },
+      {
+        "product_id": 5774349,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 2396
+      },
+      {
+        "product_id": 5405,
+        "purchase_event_count": 1,
+        "purchase_value_cents": 2365
+      },
+      {
+        "product_id": 5807101,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 2064
+      },
+      {
+        "product_id": 5170,
+        "purchase_event_count": 5,
+        "purchase_value_cents": 2025
+      },
+      {
+        "product_id": 5022,
+        "purchase_event_count": 4,
+        "purchase_value_cents": 1936
+      },
+      {
+        "product_id": 5857007,
+        "purchase_event_count": 6,
+        "purchase_value_cents": 1902
+      },
+      {
+        "product_id": 6941,
+        "purchase_event_count": 4,
+        "purchase_value_cents": 1884
+      },
+      {
+        "product_id": 5723529,
+        "purchase_event_count": 5,
+        "purchase_value_cents": 1470
+      },
+      {
+        "product_id": 5386,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 1366
+      },
+      {
+        "product_id": 5814529,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 1254
+      },
+      {
+        "product_id": 4497,
+        "purchase_event_count": 4,
+        "purchase_value_cents": 1244
+      },
+      {
+        "product_id": 5774340,
+        "purchase_event_count": 3,
+        "purchase_value_cents": 1239
+      },
+      {
+        "product_id": 5699801,
+        "purchase_event_count": 2,
+        "purchase_value_cents": 1222
+      },
+      {
+        "product_id": 5041,
+        "purchase_event_count": 3,
+        "purchase_value_cents": 1215
+      }
+    ],
+    "values_equal": true,
+    "serialized_equal": true
+  }
+}

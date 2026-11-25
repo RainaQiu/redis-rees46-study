@@ -1,0 +1,89 @@
+test_cli_refuses_existing_result_before_copying_working_database (tests.test_freshness.FreshnessTests.test_cli_refuses_existing_result_before_copying_working_database)
+Catches starting a run when its CSV or summary would overwrite evidence. ... FAIL
+test_copy_refuses_existing_working_database_and_orphan_sidecar (tests.test_freshness.FreshnessTests.test_copy_refuses_existing_working_database_and_orphan_sidecar)
+Catches replacing an earlier working copy or an unknown WAL/SHM state. ... FAIL
+test_expired_ttl_stops_before_invalidation_and_preserves_invalid_evidence (tests.test_freshness.FreshnessTests.test_expired_ttl_stops_before_invalidation_and_preserves_invalid_evidence)
+Catches treating an expiry/repopulation as successful precise invalidation. ... FAIL
+test_occupied_namespace_is_not_deleted_or_refreshed (tests.test_freshness.FreshnessTests.test_occupied_namespace_is_not_deleted_or_refreshed)
+Catches clearing keys from an occupied namespace without proven ownership. ... FAIL
+test_protocol_records_miss_hit_stale_valid_ttl_exact_del_and_fresh_repopulation (tests.test_freshness.FreshnessTests.test_protocol_records_miss_hit_stale_valid_ttl_exact_del_and_fresh_repopulation)
+Catches TTL-only returning fresh data or wrong DEL/backend/refill behavior. ... FAIL
+test_refresh_failure_rolls_back_raw_brand_aggregate_and_state (tests.test_freshness.FreshnessTests.test_refresh_failure_rolls_back_raw_brand_aggregate_and_state)
+Catches a partial refresh when the product aggregation update fails. ... FAIL
+test_refresh_single_transaction_merges_raw_and_both_aggregate_grains (tests.test_freshness.FreshnessTests.test_refresh_single_transaction_merges_raw_and_both_aggregate_grains)
+Catches dropping events, missing new aggregate groups, or committing piecemeal. ... FAIL
+
+======================================================================
+FAIL: test_cli_refuses_existing_result_before_copying_working_database (tests.test_freshness.FreshnessTests.test_cli_refuses_existing_result_before_copying_working_database)
+Catches starting a run when its CSV or summary would overwrite evidence.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+======================================================================
+FAIL: test_copy_refuses_existing_working_database_and_orphan_sidecar (tests.test_freshness.FreshnessTests.test_copy_refuses_existing_working_database_and_orphan_sidecar)
+Catches replacing an earlier working copy or an unknown WAL/SHM state.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+======================================================================
+FAIL: test_expired_ttl_stops_before_invalidation_and_preserves_invalid_evidence (tests.test_freshness.FreshnessTests.test_expired_ttl_stops_before_invalidation_and_preserves_invalid_evidence)
+Catches treating an expiry/repopulation as successful precise invalidation.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+======================================================================
+FAIL: test_occupied_namespace_is_not_deleted_or_refreshed (tests.test_freshness.FreshnessTests.test_occupied_namespace_is_not_deleted_or_refreshed)
+Catches clearing keys from an occupied namespace without proven ownership.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+======================================================================
+FAIL: test_protocol_records_miss_hit_stale_valid_ttl_exact_del_and_fresh_repopulation (tests.test_freshness.FreshnessTests.test_protocol_records_miss_hit_stale_valid_ttl_exact_del_and_fresh_repopulation)
+Catches TTL-only returning fresh data or wrong DEL/backend/refill behavior.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+======================================================================
+FAIL: test_refresh_failure_rolls_back_raw_brand_aggregate_and_state (tests.test_freshness.FreshnessTests.test_refresh_failure_rolls_back_raw_brand_aggregate_and_state)
+Catches a partial refresh when the product aggregation update fails.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+======================================================================
+FAIL: test_refresh_single_transaction_merges_raw_and_both_aggregate_grains (tests.test_freshness.FreshnessTests.test_refresh_single_transaction_merges_raw_and_both_aggregate_grains)
+Catches dropping events, missing new aggregate groups, or committing piecemeal.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_freshness.py", line 46, in setUp
+    self.assertIsNotNone(freshness, "D2 freshness module is not implemented")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : D2 freshness module is not implemented
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+FAILED (failures=7)

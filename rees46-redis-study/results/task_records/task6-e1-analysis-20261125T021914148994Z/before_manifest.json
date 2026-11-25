@@ -1,0 +1,207 @@
+{
+  "configs/experiment.yaml": {
+    "sha256": "cfca5f13684f4f3be49add4d5a8eef366d4cd8235d64e5c7e943492bda86d1a2",
+    "size_bytes": 1127,
+    "mtime_ns": 1794877921866104800
+  },
+  "configs/query_workload.csv": {
+    "sha256": "7669bce6c202cf10aa7ad4f38499d33fc380fa5dff369143e60819ba4d694f2d",
+    "size_bytes": 96443,
+    "mtime_ns": 1794926467588417200
+  },
+  "configs/query_workload_c3b_full_coverage.csv": {
+    "sha256": "bd43d35cae5d92b7899887e453939f7217992c946fc5a2c3dca32e60ebb038b8",
+    "size_bytes": 96591,
+    "mtime_ns": 1795561197368162900
+  },
+  "data/rees46_M.db": {
+    "sha256": "3a4b22da22a328e8ec97be0157547582bb7c16b0d2efcb585b4175228c649a71",
+    "size_bytes": 1063518208,
+    "mtime_ns": 1794927952426497000
+  },
+  "data/refresh_M.db": {
+    "sha256": "a5a58e082630a26b712100091df77c88cf0de2b88efd678d5e5508aa02e4c15c",
+    "size_bytes": 1064349696,
+    "mtime_ns": 1795571595171517600
+  },
+  "data/refresh_M_T0.db": {
+    "sha256": "aebb8848a1598e220ca947e01f0061f312a799fe7b54facfbe3b00f6cb1cf08e",
+    "size_bytes": 1063518208,
+    "mtime_ns": 1795565704304206800
+  },
+  "data/refresh_M_heldout.db": {
+    "sha256": "70701cbc425623f22c69d69c63063bcae59274fb1d275e699c8994f0a00fb541",
+    "size_bytes": 6873088,
+    "mtime_ns": 1795565681162788300
+  },
+  "requirements.txt": {
+    "sha256": "b69f4ff5be33d509ccf91b487ea2d145345f03b10b12b525ab78ef31f55fd52d",
+    "size_bytes": 41,
+    "mtime_ns": 1794885583578450800
+  },
+  "results/benchmark_raw.csv": {
+    "sha256": "cc545a75a256ef15ee2309386f501633a307e8fa05b0971a6a224b65e9ea0707",
+    "size_bytes": 16416091,
+    "mtime_ns": 1794930716909491600
+  },
+  "results/benchmark_summary.csv": {
+    "sha256": "c83cc42685d023272886db96dce2de94a3f65ea90edf7e53c265b64f8e63df8c",
+    "size_bytes": 40365,
+    "mtime_ns": 1794930716909491600
+  },
+  "results/freshness_heldout_event_ids.csv": {
+    "sha256": "fba7b94ae667521696c69b37a7d529625634ee335b4f9ad99b45f6039826df2e",
+    "size_bytes": 1672634,
+    "mtime_ns": 1795565707350668200
+  },
+  "results/freshness_key_event_mapping.csv": {
+    "sha256": "09100cd68561711f9ac536c447633f0284b8d9c42142d15c71d20f599c535b0d",
+    "size_bytes": 77498,
+    "mtime_ns": 1795565707355362400
+  },
+  "results/freshness_key_selection.json": {
+    "sha256": "2d804cfef93f7afc31184b6ef8f06795a714a96e4626c2c0d2fb4f43086e425c",
+    "size_bytes": 245089,
+    "mtime_ns": 1795565707362775600
+  },
+  "results/freshness_prepare_summary.json": {
+    "sha256": "5ad53721071165c3cd92307ed44cba3854acf508a7dbbc5405b0bdada1d7b884",
+    "size_bytes": 2735,
+    "mtime_ns": 1795565707362775600
+  },
+  "results/freshness_results.csv": {
+    "sha256": "a0a3c823e7e6f04887fb14201b110b7b6d4d620a5307dbb631a5d547c33ba704",
+    "size_bytes": 111975,
+    "mtime_ns": 1795571656527311600
+  },
+  "results/freshness_summary.json": {
+    "sha256": "b5cb4141fcac183a0857a79a53715e3eea08d8cb7054a11ecc0f934d540d6755",
+    "size_bytes": 3581,
+    "mtime_ns": 1795571656528822300
+  },
+  "results\\c3b\\formal\\benchmark_raw.csv": {
+    "sha256": "c75b811cc4f7a33b2d51a1f2934c3cb744015ecfce2e47c1cab18631837a56cb",
+    "size_bytes": 24630594,
+    "mtime_ns": 1795563938359794600
+  },
+  "results\\c3b\\formal\\benchmark_summary.csv": {
+    "sha256": "1cddce8b07f5cdbc81812cd0443673f102f1d6cc3eabe3709424cbd578c30a73",
+    "size_bytes": 64435,
+    "mtime_ns": 1795563938359794600
+  },
+  "results\\c3b\\formal\\c3b_review.json": {
+    "sha256": "63e619df5a7c9d61e1d9135b532a276b9856f55b791add702922885102f6510b",
+    "size_bytes": 42501,
+    "mtime_ns": 1795563964495694400
+  },
+  "results\\c4\\c4_review.json": {
+    "sha256": "184e62c006cd5a67bed37c69680042105c568225dda18f3b19656a42bc5a70e9",
+    "size_bytes": 5780,
+    "mtime_ns": 1795564755822829500
+  },
+  "results\\c4\\common_brands.json": {
+    "sha256": "45b568f4fb6aa13b8ab5e36ea1cbabf4c0c30f11e67f086323e6999a60df101f",
+    "size_bytes": 701,
+    "mtime_ns": 1795564690076095100
+  },
+  "results\\c4\\study_summary.json": {
+    "sha256": "57ead1df40f8ac04838824cdf8e73417c7ee767183b0fb0ea709373b972778a4",
+    "size_bytes": 1339,
+    "mtime_ns": 1795564727474363200
+  },
+  "results\\c4\\window_7\\benchmark_raw.csv": {
+    "sha256": "6f971ef07b8ff12a60d4a1de6508dd09951482a561c53f0697c55b0e57c72605",
+    "size_bytes": 2791196,
+    "mtime_ns": 1795564696322333800
+  },
+  "results\\c4\\window_7\\benchmark_summary.csv": {
+    "sha256": "07d659a7601a2a93d669cf266159fab1d14d4e3ec80d6b1ea43856434ad95aa5",
+    "size_bytes": 7273,
+    "mtime_ns": 1795564696322333800
+  },
+  "results\\c4\\window_7\\query_workload.csv": {
+    "sha256": "c33063f3df8220c62161113f4a902fdc390f984b4e6700e3ed5ca635aaff0c51",
+    "size_bytes": 95790,
+    "mtime_ns": 1795564690193763200
+  },
+  "results\\c4\\window_7\\validation_results.csv": {
+    "sha256": "30f6f191555b4325d3a6282b15cfb5f03dfb67291ae18f1b59c7bdd7aaa547e0",
+    "size_bytes": 109484,
+    "mtime_ns": 1795564690528058900
+  },
+  "results\\c4\\window_90\\benchmark_raw.csv": {
+    "sha256": "fc8f7227ae3350b15caf75cb84c9b99df14dde838a5e3f4eba5982c020175918",
+    "size_bytes": 2812823,
+    "mtime_ns": 1795564727468866600
+  },
+  "results\\c4\\window_90\\benchmark_summary.csv": {
+    "sha256": "a08be4215b55d97acf2d44108c6cabbfcf6dbea0c147e61386d21b13564dab77",
+    "size_bytes": 7276,
+    "mtime_ns": 1795564727468866600
+  },
+  "results\\c4\\window_90\\query_workload.csv": {
+    "sha256": "db8f93f5795f858a7101f048eed0529155c31e3c30985d247ef35efddf6c20fb",
+    "size_bytes": 95790,
+    "mtime_ns": 1795564690230097300
+  },
+  "results\\c4\\window_90\\validation_results.csv": {
+    "sha256": "ef35c9429bdc273bedf8d12886873b13d3c6b6a36595f828d01d011cf9cb636f",
+    "size_bytes": 139235,
+    "mtime_ns": 1795564691471819900
+  },
+  "src/aggregate.py": {
+    "sha256": "5d9544eee669e361d0314017c0a8a83aef263f045a37d8cc4f52659fa977ba29",
+    "size_bytes": 10548,
+    "mtime_ns": 1794926973660341600
+  },
+  "src/benchmark.py": {
+    "sha256": "d66760baa650e7b19dceb648119309a6689b288e752fb509aa86d9f2265148ec",
+    "size_bytes": 30067,
+    "mtime_ns": 1795564402067558400
+  },
+  "src/cache_service.py": {
+    "sha256": "5933b803b66e6023c4fef03ed59c8305c8e6d6d4471366c6773f99bbaabc6236",
+    "size_bytes": 10052,
+    "mtime_ns": 1794930629881940000
+  },
+  "src/freshness.py": {
+    "sha256": "5619ddcdcff8b5f8a9545b66a93f1aca3c0bb5f65a544b7c29b22b718173c294",
+    "size_bytes": 21522,
+    "mtime_ns": 1795571383596100900
+  },
+  "src/prepare.py": {
+    "sha256": "52f6dee9eb6c3d9bd7916655d56153e584064eb37d8489ed3de889ed41c7a495",
+    "size_bytes": 13018,
+    "mtime_ns": 1794928109423453100
+  },
+  "src/prepare_freshness.py": {
+    "sha256": "4c7960bc77b559c13cb1def76664306283ef507dcddb3a94c6a3d6b9c8171721",
+    "size_bytes": 21555,
+    "mtime_ns": 1795565495223465300
+  },
+  "src/queries.py": {
+    "sha256": "d21f2290c2c1d58197324d6fcebaa97578d947161e3af5852ade39a90772707a",
+    "size_bytes": 6239,
+    "mtime_ns": 1794885415941784500
+  },
+  "src/validate.py": {
+    "sha256": "e8e3bebc16621b82cefa0a784b0ec3335fa0e6f77c4ede65cc167070bf31ebae",
+    "size_bytes": 17521,
+    "mtime_ns": 1795561085376150100
+  },
+  "src/window_benchmark.py": {
+    "sha256": "e6d8f3cd53ad8cecfd14f02cc93e636149d97133a7a2e3ce75b9d9e65606d137",
+    "size_bytes": 15449,
+    "mtime_ns": 1795564402142366000
+  },
+  "tests/test_freshness.py": {
+    "sha256": "13a9fc5fa660242c042d6a5930cc4c8a6d76f797fefa07d2e1088eaf5a22c9cf",
+    "size_bytes": 11599,
+    "mtime_ns": 1795571173890127900
+  },
+  "tests/test_prepare_freshness.py": {
+    "sha256": "1dbe37e0979678b38594ac8c89776c0f077f5d51b482bbda4c265d2f4eb1af7c",
+    "size_bytes": 10710,
+    "mtime_ns": 1795565325687930200
+  }
+}

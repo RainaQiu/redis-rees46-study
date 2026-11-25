@@ -1,0 +1,62 @@
+{
+  "src/benchmark.py": {
+    "sha256": "2b99766a3ed19ac7117c2a9b4dac76faa6d1514e5ac5968bed59193321ba0073",
+    "size_bytes": 29756,
+    "mtime_ns": 1795561085378799800
+  },
+  "src/validate.py": {
+    "sha256": "e8e3bebc16621b82cefa0a784b0ec3335fa0e6f77c4ede65cc167070bf31ebae",
+    "size_bytes": 17521,
+    "mtime_ns": 1795561085376150100
+  },
+  "configs/experiment.yaml": {
+    "sha256": "cfca5f13684f4f3be49add4d5a8eef366d4cd8235d64e5c7e943492bda86d1a2",
+    "size_bytes": 1127,
+    "mtime_ns": 1794877921866104800
+  },
+  "tests/test_benchmark.py": {
+    "sha256": "2ef3fd3faeb53037956d11ff73034fbd73cbcc84dec35bbbcbcd61785f360d60",
+    "size_bytes": 13383,
+    "mtime_ns": 1795561020093621000
+  },
+  "results/benchmark_raw.csv": {
+    "sha256": "cc545a75a256ef15ee2309386f501633a307e8fa05b0971a6a224b65e9ea0707",
+    "size_bytes": 16416091,
+    "mtime_ns": 1794930716909491600
+  },
+  "results/benchmark_summary.csv": {
+    "sha256": "c83cc42685d023272886db96dce2de94a3f65ea90edf7e53c265b64f8e63df8c",
+    "size_bytes": 40365,
+    "mtime_ns": 1794930716909491600
+  },
+  "configs/query_workload.csv": {
+    "sha256": "7669bce6c202cf10aa7ad4f38499d33fc380fa5dff369143e60819ba4d694f2d",
+    "size_bytes": 96443,
+    "mtime_ns": 1794926467588417200
+  },
+  "configs/query_workload_c3b_full_coverage.csv": {
+    "sha256": "bd43d35cae5d92b7899887e453939f7217992c946fc5a2c3dca32e60ebb038b8",
+    "size_bytes": 96591,
+    "mtime_ns": 1795561197368162900
+  },
+  "results/c3b/formal/benchmark_raw.csv": {
+    "sha256": "c75b811cc4f7a33b2d51a1f2934c3cb744015ecfce2e47c1cab18631837a56cb",
+    "size_bytes": 24630594,
+    "mtime_ns": 1795563938359794600
+  },
+  "results/c3b/formal/benchmark_summary.csv": {
+    "sha256": "1cddce8b07f5cdbc81812cd0443673f102f1d6cc3eabe3709424cbd578c30a73",
+    "size_bytes": 64435,
+    "mtime_ns": 1795563938359794600
+  },
+  "results/c3b/formal/c3b_review.json": {
+    "sha256": "63e619df5a7c9d61e1d9135b532a276b9856f55b791add702922885102f6510b",
+    "size_bytes": 42501,
+    "mtime_ns": 1795563964495694400
+  },
+  "data/rees46_L.db": {
+    "sha256": "26e00aef1f846abf4a05406a9d2b7e1a8e7ddbe439a3681b043317d8f5a7f89a",
+    "size_bytes": 4398653440,
+    "mtime_ns": 1794929768068338500
+  }
+}

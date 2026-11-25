@@ -1,0 +1,7 @@
+Initial independent review: no Critical; two Important findings verified and fixed before official analysis.
+1. Warmup errors could be discarded before failure checks. Fixed: validate all supplied error/mismatch/warmup-error columns before latency filtering. New failed-warmup regression observed RED then GREEN.
+2. Claim units/selectors/formulas were incomplete or wrong (TTL stale rate seconds, mixed source files for original/path stats, generic ratio/agree calculations). Fixed: explicit per-metric source/operator/columns/parameters/unit recipes. New provenance contract regression RED then GREEN; actual697numeric/bool table cells have exact recipes.
+No second review dispatched; fixes verified by targeted12/12 and full58/58 tests plus dry real-data lineage check.
+Minor deferred: missing/nonfinite formal Cache Hit/MissP95 can be silently dropped by generic summarizer. Actual inputs independently checked finite and complete by preflight; current analysis unaffected.
+Minor deferred: generic CLI allows ancestor/descendant output trees. Actual required results/analysis and figures are disjoint and absent, explicitly checked before this run.
+Review was read-only; no tests, DB/Redis contacts, file edits or Task7 activity performed by reviewer. Post-run numeric/claim audit and image inspection still required.

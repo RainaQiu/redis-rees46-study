@@ -1,0 +1,14 @@
+{
+  "gate_6_passed": true,
+  "tests58_green_source_unchanged": true,
+  "all702_recipes_and697_numeric_cells_recomputed": true,
+  "all_units_selectors_and_operations_exact": true,
+  "six_CSV_one_summary_three_SVG_and_PDF_PNG_exist": true,
+  "three_figures_visually_verified": true,
+  "all_negative_unstable_results_preserved": true,
+  "LQ2_pairing_vs_marginal_median_discrepancy_explicit": true,
+  "workload_coverage_numbers_independently_recomputed": true,
+  "all_inputs_DBs_and_prior_results_unchanged": true,
+  "Task6_recorded_Task7_pending_FirstDraft_untouched": true,
+  "two_Important_review_findings_fixed_two_Minors_deferred": true
+}

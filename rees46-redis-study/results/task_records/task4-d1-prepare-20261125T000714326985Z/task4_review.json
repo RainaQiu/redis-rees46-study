@@ -1,0 +1,286 @@
+{
+  "task": 4,
+  "run_id": "task4-d1-prepare-20261125T000714326985Z",
+  "gate_4_passed": true,
+  "stop_triggered": false,
+  "counts": {
+    "t1_events": 4998564,
+    "t0_events": 4967526,
+    "heldout_events": 31038,
+    "t1_purchase": 310975,
+    "t0_purchase": 279937,
+    "heldout_purchase": 31038,
+    "heldout_fraction": 0.09980866629150253,
+    "nonpurchase_preserved": 4687589,
+    "q1_keys": 10,
+    "q2_keys": 10,
+    "mapping_rows": 863,
+    "unique_brands": 20,
+    "unique_start_dates": 20
+  },
+  "integrity": {
+    "T0": "ok",
+    "Heldout": "ok"
+  },
+  "source_identity_intersection": 0,
+  "all_payloads_match_original_M": true,
+  "hash_selected_set_exact": true,
+  "source_M_and_C3_C3b_C4_unchanged": true,
+  "all20_truths_and_maps_recomputed": true,
+  "key_proofs": [
+    {
+      "key_id": "d1-q1-01",
+      "query_type": "q1",
+      "brand": "relouis",
+      "start_date": "2020-01-09",
+      "end_date_exclusive": "2020-02-08",
+      "t0_sha256": "9a2aef2106d209141fa207bb6ce9b1a624f3758fd46139d92fb4b537bb5775da",
+      "t1_sha256": "3e87dbc0c759f0bebec5ef34931abc4311704dde072564e676117394f1315811",
+      "heldout_events": 3,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-02",
+      "query_type": "q1",
+      "brand": "airnails",
+      "start_date": "2019-10-16",
+      "end_date_exclusive": "2019-11-15",
+      "t0_sha256": "09fc2fd46cfc130f6d1cc595e99281cb01a878136926972bea0204a0dfc19b26",
+      "t1_sha256": "6a259f5f1c59ed3b7a86c9dfd4f08c0983dd49a08d04de01f83c8e08e46464c0",
+      "heldout_events": 46,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-03",
+      "query_type": "q1",
+      "brand": "zinger",
+      "start_date": "2020-01-04",
+      "end_date_exclusive": "2020-02-03",
+      "t0_sha256": "68572937998225d9772f426ae30202c0927773ed9b130ab49daf345bb96c71e1",
+      "t1_sha256": "43680de683e3a079f88c7ac3e0c993f7b608c98602771dfe82517a99835b2ebf",
+      "heldout_events": 63,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-04",
+      "query_type": "q1",
+      "brand": "bioaqua",
+      "start_date": "2019-12-08",
+      "end_date_exclusive": "2020-01-07",
+      "t0_sha256": "45e371c6f689d7ec7bc4389f50bdf7060ad193a4980c4a0a7318cd9168a78224",
+      "t1_sha256": "3df22a755ee48238671fd01c29a726faee379b998d95dbd950931c50e697cf1a",
+      "heldout_events": 4,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-05",
+      "query_type": "q1",
+      "brand": "nagaraku",
+      "start_date": "2019-12-14",
+      "end_date_exclusive": "2020-01-13",
+      "t0_sha256": "868c52451dab1a8f1dd2f33663c097b0cea0acc96ee89aea73839afdbf1c9819",
+      "t1_sha256": "0ba2e3c315475e0afc79d21ebd603094ce5626951568c365193fef410eb33c73",
+      "heldout_events": 23,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-06",
+      "query_type": "q1",
+      "brand": "severina",
+      "start_date": "2019-10-11",
+      "end_date_exclusive": "2019-11-10",
+      "t0_sha256": "19b42e01686b8794ee1b5946b7c1f3b42ae661cbe3aa2429d3bd786dcdcaed8e",
+      "t1_sha256": "5cc578ca3663ea13072510275f038b214225879d2097cc670725382e0d8ac958",
+      "heldout_events": 38,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-07",
+      "query_type": "q1",
+      "brand": "lowence",
+      "start_date": "2019-12-12",
+      "end_date_exclusive": "2020-01-11",
+      "t0_sha256": "bf55e1c489317d481c97d69e1fb834faf269fe3449e9af5b1e7e7c40120b3f99",
+      "t1_sha256": "415f67eee662e46ae7af7017763717f5ec048ba4e2ac16d692e31d1ee972734e",
+      "heldout_events": 1,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-08",
+      "query_type": "q1",
+      "brand": "sophin",
+      "start_date": "2019-12-15",
+      "end_date_exclusive": "2020-01-14",
+      "t0_sha256": "251b2584e5c51b0d511afe3fca6359a69c39de0eccfa4022787d4ff346b1f276",
+      "t1_sha256": "1a4aa57964bb4e170d1b1d870fa3d85f97f5c14e6959cb8b5cde9b682e52f58c",
+      "heldout_events": 3,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-09",
+      "query_type": "q1",
+      "brand": "beauugreen",
+      "start_date": "2019-12-05",
+      "end_date_exclusive": "2020-01-04",
+      "t0_sha256": "2817ab07f30ced218895b48c6241c7b04804710e73174b47e959a9123968945b",
+      "t1_sha256": "753a31075500a5507d441907f554cd79ea7abdb7919108b12c4c9c6edeb1c6ae",
+      "heldout_events": 1,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q1-10",
+      "query_type": "q1",
+      "brand": "levissime",
+      "start_date": "2019-10-19",
+      "end_date_exclusive": "2019-11-18",
+      "t0_sha256": "f2606108c52469a20339713126f90e39b4bbd89a085e3c4d2decf7df9d440589",
+      "t1_sha256": "fe9ad1c0dcbb4020f6e3650f7284025348dc166588ed548ae3c6a852d7807833",
+      "heldout_events": 11,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-01",
+      "query_type": "q2",
+      "brand": "shik",
+      "start_date": "2019-11-14",
+      "end_date_exclusive": "2019-12-14",
+      "t0_sha256": "25234d9a63b316613845ae0ec2adecee25db4d5dd8aeae54e773f5b6e3f55a94",
+      "t1_sha256": "24702f38522bc4172f49ec22dc2e341f9ded19d6b95f3b067b3e2b6798bfdc01",
+      "heldout_events": 10,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-02",
+      "query_type": "q2",
+      "brand": "masura",
+      "start_date": "2019-12-30",
+      "end_date_exclusive": "2020-01-29",
+      "t0_sha256": "9c01da7eaa8daadc90a5d80f4d6ec949865aca456a6f642d4dece68d57126512",
+      "t1_sha256": "2d5fcf8003cd1b134ca2eaf4e478161be7fdda1834768ca20b94c6e23e6368e0",
+      "heldout_events": 266,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-03",
+      "query_type": "q2",
+      "brand": "browxenna",
+      "start_date": "2019-11-24",
+      "end_date_exclusive": "2019-12-24",
+      "t0_sha256": "f4e50d4dd234c66a2dad1de6bdaf72b00cdc240b9980b9059ba4037badbc5dd7",
+      "t1_sha256": "9093fd1372af6c21d9b76980f2ef14c43718fdfbbbc4d84c7056e7914a316f19",
+      "heldout_events": 18,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-04",
+      "query_type": "q2",
+      "brand": "grattol",
+      "start_date": "2020-01-18",
+      "end_date_exclusive": "2020-02-17",
+      "t0_sha256": "1143c5d606aa51893cf14e84623d27e63fb6fe0723fbbd8403999d6594200aac",
+      "t1_sha256": "4b7ea4ef5a7facfc316473fe3a7bd7a93cca6e0d9bfc0a35f4fa6b4a54c34662",
+      "heldout_events": 262,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-05",
+      "query_type": "q2",
+      "brand": "lador",
+      "start_date": "2019-10-12",
+      "end_date_exclusive": "2019-11-11",
+      "t0_sha256": "164798a8c8842ca9efaaa81cd7780e6467aff1d483937670f3aa8fb76a2eb55c",
+      "t1_sha256": "6e84a783cf38c16dd82a0af8ea5ced8ad424ac1de244fdbd8ad4e2de99101b69",
+      "heldout_events": 3,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-06",
+      "query_type": "q2",
+      "brand": "freedecor",
+      "start_date": "2020-01-25",
+      "end_date_exclusive": "2020-02-24",
+      "t0_sha256": "c5b54914e4a1ee61a79b9f517783d01b361f30f9a1506b1cfb325f9dca4bf183",
+      "t1_sha256": "df6efcd77a11dc70dbaaef4e050d2860f8c7de8db09e18f254e6e292cafe9534",
+      "heldout_events": 90,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-07",
+      "query_type": "q2",
+      "brand": "kaaral",
+      "start_date": "2019-10-13",
+      "end_date_exclusive": "2019-11-12",
+      "t0_sha256": "2d4cf825ece5365eb2c9403c02bee674a6071179ab1967a97bfbdf7f9dd9f4a4",
+      "t1_sha256": "fdb531b447d7723760ca806c3b577ccb1f40fcd817646457dbc9c4d1ff0f2ebc",
+      "heldout_events": 8,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-08",
+      "query_type": "q2",
+      "brand": "max",
+      "start_date": "2019-12-02",
+      "end_date_exclusive": "2020-01-01",
+      "t0_sha256": "43329b37347c8ab8577e2f7b7aa955feecf170ededd7ccac60c0affb7372f490",
+      "t1_sha256": "ba90293cf52b8698ddd9b68407a981b01925231c01bb0b8fce1146b89ac3d4a8",
+      "heldout_events": 6,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-09",
+      "query_type": "q2",
+      "brand": "emil",
+      "start_date": "2019-10-25",
+      "end_date_exclusive": "2019-11-24",
+      "t0_sha256": "ffe02109292352e996210e0787cb033e55f0ad61fa463257ef4a92172e7e174b",
+      "t1_sha256": "a84e72befc52346900b20260b99fd9165a65deec47d7a9701a455f5b1f2cedb0",
+      "heldout_events": 6,
+      "recomputed": true
+    },
+    {
+      "key_id": "d1-q2-10",
+      "query_type": "q2",
+      "brand": "marathon",
+      "start_date": "2019-10-22",
+      "end_date_exclusive": "2019-11-21",
+      "t0_sha256": "46195b60d87bcc2952a94be79fc6d38a7f95745cc5fae66734a004eaf25f75a8",
+      "t1_sha256": "daf93af44653edf2e56311f77d489d66ddc35a1b11198210ae7bea336d9b7d37",
+      "heldout_events": 1,
+      "recomputed": true
+    }
+  ],
+  "disk_free_bytes_before": 211019317248,
+  "outputs": {
+    "data/refresh_M_T0.db": {
+      "sha256": "aebb8848a1598e220ca947e01f0061f312a799fe7b54facfbe3b00f6cb1cf08e",
+      "size_bytes": 1063518208,
+      "mtime_ns": 1795565704304206800
+    },
+    "data/refresh_M_heldout.db": {
+      "sha256": "70701cbc425623f22c69d69c63063bcae59274fb1d275e699c8994f0a00fb541",
+      "size_bytes": 6873088,
+      "mtime_ns": 1795565681162788300
+    },
+    "results/freshness_prepare_summary.json": {
+      "sha256": "5ad53721071165c3cd92307ed44cba3854acf508a7dbbc5405b0bdada1d7b884",
+      "size_bytes": 2735,
+      "mtime_ns": 1795565707362775600
+    },
+    "results/freshness_key_selection.json": {
+      "sha256": "2d804cfef93f7afc31184b6ef8f06795a714a96e4626c2c0d2fb4f43086e425c",
+      "size_bytes": 245089,
+      "mtime_ns": 1795565707362775600
+    },
+    "results/freshness_heldout_event_ids.csv": {
+      "sha256": "fba7b94ae667521696c69b37a7d529625634ee335b4f9ad99b45f6039826df2e",
+      "size_bytes": 1672634,
+      "mtime_ns": 1795565707350668200
+    },
+    "results/freshness_key_event_mapping.csv": {
+      "sha256": "09100cd68561711f9ac536c447633f0284b8d9c42142d15c71d20f599c535b0d",
+      "size_bytes": 77498,
+      "mtime_ns": 1795565707355362400
+    }
+  },
+  "next_task": "Task5 not executed; it must copy immutable T0 to a new working database and use these proven mappings."
+}

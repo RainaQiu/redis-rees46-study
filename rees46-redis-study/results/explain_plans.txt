@@ -1,0 +1,22 @@
+Scale: S
+Context: {"brand": "runail", "candidate_purchase_events": 2668, "end_date_exclusive": "2020-03-01", "start_date": "2019-10-01"}
+
+[Q1 Raw SQL]
+SELECT COUNT(*), COALESCE(SUM(price_cents), 0) FROM events_raw WHERE event_type = 'purchase' AND brand = ? AND event_date >= ? AND event_date < ?
+4 | 0 | 60 | SEARCH events_raw USING INDEX idx_events_raw_query (event_type=? AND brand=? AND event_date>? AND event_date<?)
+
+[Q1 Pre-aggregated SQL]
+SELECT COALESCE(SUM(purchase_event_count), 0), COALESCE(SUM(purchase_value_cents), 0) FROM daily_brand_metrics WHERE brand = ? AND event_date >= ? AND event_date < ?
+4 | 0 | 45 | SEARCH daily_brand_metrics USING INDEX idx_daily_brand_query (brand=? AND event_date>? AND event_date<?)
+
+[Q2 Raw SQL]
+SELECT product_id, COUNT(*), SUM(price_cents) AS purchase_value_cents FROM events_raw WHERE event_type = 'purchase' AND brand = ? AND event_date >= ? AND event_date < ? GROUP BY product_id ORDER BY purchase_value_cents DESC, product_id ASC LIMIT 20
+9 | 0 | 60 | SEARCH events_raw USING INDEX idx_events_raw_query (event_type=? AND brand=? AND event_date>? AND event_date<?)
+24 | 0 | 0 | USE TEMP B-TREE FOR GROUP BY
+69 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY
+
+[Q2 Pre-aggregated SQL]
+SELECT product_id, SUM(purchase_event_count), SUM(purchase_value_cents) AS purchase_value_cents FROM daily_brand_product_metrics WHERE brand = ? AND event_date >= ? AND event_date < ? GROUP BY product_id ORDER BY purchase_value_cents DESC, product_id ASC LIMIT 20
+9 | 0 | 48 | SEARCH daily_brand_product_metrics USING INDEX idx_daily_brand_product_query (brand=? AND event_date>? AND event_date<?)
+24 | 0 | 0 | USE TEMP B-TREE FOR GROUP BY
+71 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY

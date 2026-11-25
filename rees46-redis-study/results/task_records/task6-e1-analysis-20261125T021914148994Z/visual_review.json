@@ -1,0 +1,13 @@
+{
+  "all_three_official_png_previews_inspected": true,
+  "files": [
+    "p95_by_scale_query.png",
+    "q2_window_p95.png",
+    "freshness_correctness.png"
+  ],
+  "main_plot": "Two query panels, common log axis, distinct path colors/markers, all min-max ranges retained, marginal median vs paired estimator caveat visible.",
+  "c4_plot": "7/90-day groups and path ranges visible; supplemental L/Q2 and same brands/order labels present.",
+  "freshness_plot": "0/20 vs20/20 correctness shown on percentage axis; positive TTL and controlled serial scope clear.",
+  "labels_or_legends_obscure_data": false,
+  "material_clipping_or_overlap": false
+}

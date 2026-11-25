@@ -1,0 +1,18 @@
+{
+  "gate_6_passed": true,
+  "run_id": "e1-707d22988e2e4a87a6b99fbef05271c9",
+  "table_rows": {
+    "main_p95_table.csv": 18,
+    "c3_vs_c3b_sensitivity.csv": 6,
+    "c4_window_table.csv": 6,
+    "cache_backend_table.csv": 6,
+    "freshness_table.csv": 1,
+    "claims_evidence_map.csv": 702
+  },
+  "figures": [
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\figures\\p95_by_scale_query.svg",
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\figures\\q2_window_p95.svg",
+    "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\figures\\freshness_correctness.svg"
+  ],
+  "unstable_configurations": 9
+}

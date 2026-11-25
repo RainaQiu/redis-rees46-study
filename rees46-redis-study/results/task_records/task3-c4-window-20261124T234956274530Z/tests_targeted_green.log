@@ -1,0 +1,43 @@
+test_round_runner_rejects_invalid_query_types_before_opening_database (tests.test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database)
+Catches invalid/duplicate/empty restrictions silently entering the timing loop. ... ok
+test_both_windows_are_validated_before_any_timing (tests.test_window_benchmark.WindowBenchmarkTests.test_both_windows_are_validated_before_any_timing)
+C4 window 7: Q2 validation 3/3
+C4 window 90: Q2 validation 0/3
+Catches timing 7 days before discovering a broken 90-day Preagg result. ... ok
+test_common_brands_are_nonempty_in_both_windows_and_seeded (tests.test_window_benchmark.WindowBenchmarkTests.test_common_brands_are_nonempty_in_both_windows_and_seeded)
+Catches selecting long-only, end-exclusive, unknown or nondeterministic brands. ... ok
+test_insufficient_common_brands_stop_instead_of_supplementing (tests.test_window_benchmark.WindowBenchmarkTests.test_insufficient_common_brands_stop_instead_of_supplementing)
+Catches relaxing the requirement that all 30 brands exist in both windows. ... ok
+test_study_refuses_any_existing_output_before_writing_other_window (tests.test_window_benchmark.WindowBenchmarkTests.test_study_refuses_any_existing_output_before_writing_other_window)
+Catches a 90-day conflict after starting or overwriting the 7-day study. ... ok
+test_study_runs_only_q2_nine_summaries_each_and_cleans_redis (tests.test_window_benchmark.WindowBenchmarkTests.test_study_runs_only_q2_nine_summaries_each_and_cleans_redis)
+C4 window 7: Q2 validation 3/3
+C4 window 90: Q2 validation 3/3
+C4 window 7: L round 1 q2 raw completed
+C4 window 7: L round 1 q2 preagg completed
+C4 window 7: L round 1 q2 cache completed
+C4 window 7: L round 2 q2 preagg completed
+C4 window 7: L round 2 q2 cache completed
+C4 window 7: L round 2 q2 raw completed
+C4 window 7: L round 3 q2 cache completed
+C4 window 7: L round 3 q2 raw completed
+C4 window 7: L round 3 q2 preagg completed
+C4 window 90: L round 1 q2 raw completed
+C4 window 90: L round 1 q2 preagg completed
+C4 window 90: L round 1 q2 cache completed
+C4 window 90: L round 2 q2 preagg completed
+C4 window 90: L round 2 q2 cache completed
+C4 window 90: L round 2 q2 raw completed
+C4 window 90: L round 3 q2 cache completed
+C4 window 90: L round 3 q2 raw completed
+C4 window 90: L round 3 q2 preagg completed
+Catches running Q1, missing repeats, warm-cache timing, or leaking owned keys. ... ok
+test_workload_refuses_overwrite_and_out_of_coverage_dates (tests.test_window_benchmark.WindowBenchmarkTests.test_workload_refuses_overwrite_and_out_of_coverage_dates)
+Catches overwriting evidence or treating missing dates as full coverage. ... ok
+test_workloads_have_exact_dates_same_brand_order_and_traffic (tests.test_window_benchmark.WindowBenchmarkTests.test_workloads_have_exact_dates_same_brand_order_and_traffic)
+Catches date offsets and different Hot/Tail assignments across windows. ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 13.777s
+
+OK

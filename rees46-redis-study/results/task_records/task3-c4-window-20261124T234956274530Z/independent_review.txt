@@ -1,0 +1,6 @@
+Implementation review: ready for specified C4 command. No Critical or Important findings.
+Minor deferred: tests/test_window_benchmark.py common-brand test uses exactly30eligible brands and checks set/repeatability; seeded subset/order regression should be pinned with >30 candidates in future. Current source correctly sorts/shuffles with supplied seed.
+Confirmed date boundaries, shared brands/workload scheduler, both windows validated before timing, Q2-only reuse, output guards, and exact-key cleanup.
+Snapshot diff contains only intended query_types runner extension; validate.py and test_benchmark.py unchanged. Recorded tests targeted8/8 and full32/32 green.
+Declined to flag: configurable smaller fixture workload/counts (authorized command supplies required values); passed flag not full count certification (independent CSV acceptance scheduled); pre-existing runner behavior outside narrow extension (unchanged); real C4 conclusions (not available yet; review concerns implementation readiness).
+Review read-only; no Redis contact, experiment execution, tests, or file edits by reviewer.

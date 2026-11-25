@@ -1,0 +1,49 @@
+test_interpretation_follows_changed_data_instead_of_fixed_expected_directions (tests.test_analyze_results.AnalyzeResultsTests.test_interpretation_follows_changed_data_instead_of_fixed_expected_directions)
+Catches hardcoded only-L/Q2 benefit or assumed7slow/90fast conclusions. ... ERROR
+
+======================================================================
+ERROR: test_interpretation_follows_changed_data_instead_of_fixed_expected_directions (tests.test_analyze_results.AnalyzeResultsTests.test_interpretation_follows_changed_data_instead_of_fixed_expected_directions)
+Catches hardcoded only-L/Q2 benefit or assumed7slow/90fast conclusions.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\blocks.py", line 1115, in setitem
+    casted = np_can_hold_element(values.dtype, value)
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\dtypes\cast.py", line 1725, in np_can_hold_element
+    raise LossySetitemError
+pandas.errors.LossySetitemError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_analyze_results.py", line 125, in test_interpretation_follows_changed_data_instead_of_fixed_expected_directions
+    source.loc[source["query_path"] == "cache", "p95_ms"] = [0.5, 5, 50]
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 938, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 1953, in _setitem_with_indexer
+    self._setitem_with_indexer_split_path(indexer, value, name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 1997, in _setitem_with_indexer_split_path
+    self._setitem_single_column(ilocs[0], value, pi)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 2181, in _setitem_single_column
+    self.obj._mgr.column_setitem(loc, plane_indexer, value)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 1520, in column_setitem
+    new_mgr = col_mgr.setitem((idx,), value)
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 604, in setitem
+    return self.apply("setitem", indexer=indexer, value=value)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 442, in apply
+    applied = getattr(b, f)(**kwargs)
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\blocks.py", line 1118, in setitem
+    nb = self.coerce_to_target_dtype(value, raise_on_upcast=True)
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\blocks.py", line 468, in coerce_to_target_dtype
+    raise TypeError(f"Invalid value '{other}' for dtype '{self.values.dtype}'")
+TypeError: Invalid value '[0.5, 5, 50]' for dtype 'int64'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.079s
+
+FAILED (errors=1)

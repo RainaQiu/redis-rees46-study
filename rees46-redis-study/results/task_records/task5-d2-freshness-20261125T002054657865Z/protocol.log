@@ -1,0 +1,8 @@
+D2: T0a completed for 20 keys
+D2: T0b completed for 20 keys
+D2: T1 refresh committed
+D2: T2 completed for 20 keys
+D2: T3 precisely deleted 20 keys
+D2: T4a completed for 20 keys
+D2: T4b completed for 20 keys
+{"run_id": "d2-freshness-v1", "status": "passed", "gate_5_passed": true, "affected_key_count": 20, "stale_before": 20, "stale_after": 0, "deleted_keys_total": 20, "repopulation_miss_count_total": 20, "namespace_leftovers": 0}

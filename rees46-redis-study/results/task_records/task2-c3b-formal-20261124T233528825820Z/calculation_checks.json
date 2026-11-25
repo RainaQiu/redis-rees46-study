@@ -1,0 +1,14 @@
+{
+  "hand_checked_paired_changes_pct": [
+    100,
+    800,
+    -91,
+    300,
+    -50
+  ],
+  "expected_paired_median_pct": 100,
+  "observed_paired_median_pct": 100.0,
+  "ratio_of_medians_would_be_pct": 25,
+  "round_median_min_max_check_passed": true,
+  "paired_change_check_passed": true
+}

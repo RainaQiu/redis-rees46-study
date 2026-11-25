@@ -1,0 +1,22 @@
+{
+  "command": "python src/analyze_results.py --c3-original results/benchmark_summary.csv --c3b results/c3b/formal/benchmark_summary.csv --c4-root results/c4 --freshness results/freshness_results.csv --output-dir results/analysis --figure-dir figures",
+  "argv": [
+    "python",
+    "src/analyze_results.py",
+    "--c3-original",
+    "results/benchmark_summary.csv",
+    "--c3b",
+    "results/c3b/formal/benchmark_summary.csv",
+    "--c4-root",
+    "results/c4",
+    "--freshness",
+    "results/freshness_results.csv",
+    "--output-dir",
+    "results/analysis",
+    "--figure-dir",
+    "figures"
+  ],
+  "exit_code": 0,
+  "started_at_utc": "2026-11-25T02:42:17.452932+00:00",
+  "finished_at_utc": "2026-11-25T02:42:21.228507+00:00"
+}

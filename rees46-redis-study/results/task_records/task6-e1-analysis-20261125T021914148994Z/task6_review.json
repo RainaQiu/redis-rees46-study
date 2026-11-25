@@ -1,0 +1,109 @@
+{
+  "task": 6,
+  "run_id": "e1-707d22988e2e4a87a6b99fbef05271c9",
+  "record_run_id": "task6-e1-analysis-20261125T021914148994Z",
+  "gate_6_passed": true,
+  "stop_triggered": false,
+  "table_rows": {
+    "main_p95_table.csv": 18,
+    "c3_vs_c3b_sensitivity.csv": 6,
+    "c4_window_table.csv": 6,
+    "cache_backend_table.csv": 6,
+    "freshness_table.csv": 1,
+    "claims_evidence_map.csv": 702
+  },
+  "evidence_recipes_recomputed": 702,
+  "numeric_bool_cells_covered": 697,
+  "all_units_and_selectors_verified": true,
+  "formal_figures": 3,
+  "export_files": 9,
+  "all_figures_visually_inspected": true,
+  "inputs_and_prior_DB_results_unchanged": true,
+  "tests_passed": 58,
+  "cache_P95_faster_paired_median_combinations": 1,
+  "cache_P95_slower_combinations": 5,
+  "unstable_configurations_retained": 9,
+  "L_Q2_estimator_discrepancy_explicit": true,
+  "outputs": {
+    "results\\analysis\\analysis_summary.json": {
+      "sha256": "423b5b7302e158e73d1eb7676277e1accc8340756520916ee183e6089f44d746",
+      "size_bytes": 127495,
+      "mtime_ns": 1795574541043985400
+    },
+    "results\\analysis\\c3_vs_c3b_sensitivity.csv": {
+      "sha256": "ac579a9772d830873509597580530ae36f897c0893fb8877969cbb03843400e4",
+      "size_bytes": 15838,
+      "mtime_ns": 1795574538709311400
+    },
+    "results\\analysis\\c4_window_table.csv": {
+      "sha256": "5bd2122a7773813589a666d373385bb2a7c90293b51d524daa0d6df4c27f6ead",
+      "size_bytes": 3607,
+      "mtime_ns": 1795574538710312200
+    },
+    "results\\analysis\\cache_backend_table.csv": {
+      "sha256": "55693e23792020e338001c154e00729b5336257582389c71946ea83ef34768be",
+      "size_bytes": 2161,
+      "mtime_ns": 1795574538710312200
+    },
+    "results\\analysis\\claims_evidence_map.csv": {
+      "sha256": "5475501d04cf88adaa2ee09886aaa18e0992931e02cba3d91d685ee978629a45",
+      "size_bytes": 411132,
+      "mtime_ns": 1795574538716811300
+    },
+    "results\\analysis\\freshness_table.csv": {
+      "sha256": "8f04ef095741f51efacf933d3eb29050e242acf55348894a2d4ea33118825fb5",
+      "size_bytes": 279,
+      "mtime_ns": 1795574538711311000
+    },
+    "results\\analysis\\main_p95_table.csv": {
+      "sha256": "32d819b9efcd3a32343c344c5f66d7e5b9f63be5fb0fdfbcf5ceebc1ab04f64c",
+      "size_bytes": 11456,
+      "mtime_ns": 1795574538707311900
+    },
+    "figures\\freshness_correctness.pdf": {
+      "sha256": "ead6f82439039d8647b90ab34d33a18caed4c3f96776f61abb184888467702b0",
+      "size_bytes": 32888,
+      "mtime_ns": 1795574540704221500
+    },
+    "figures\\freshness_correctness.png": {
+      "sha256": "a25a6917008d99bcebda188e621e5750a572dc80c0e5d50b8a60b2e905180fa7",
+      "size_bytes": 72068,
+      "mtime_ns": 1795574540789779900
+    },
+    "figures\\freshness_correctness.svg": {
+      "sha256": "a5b447a68d17d0ce8cc95de57b0240564af8b3fea8031184a28ec18e86161f15",
+      "size_bytes": 7889,
+      "mtime_ns": 1795574540559203600
+    },
+    "figures\\p95_by_scale_query.pdf": {
+      "sha256": "e5d396cbee7e6bcf19bce2e9b941b0619f65c404025542d60e7dee4023c5f5cb",
+      "size_bytes": 51373,
+      "mtime_ns": 1795574539983075600
+    },
+    "figures\\p95_by_scale_query.png": {
+      "sha256": "c8bb575c24f46315d0dfbdd279e0be0217c89d86193f72cd0f51af0dae3a9273",
+      "size_bytes": 105647,
+      "mtime_ns": 1795574540146109600
+    },
+    "figures\\p95_by_scale_query.svg": {
+      "sha256": "2330d66bf2f0af8fbe1121e9d972f91a762cf9526968bf723154e1ad1329a366",
+      "size_bytes": 38528,
+      "mtime_ns": 1795574539464385900
+    },
+    "figures\\q2_window_p95.pdf": {
+      "sha256": "d2af1481ec0b8f9145c0e37e488f3fe98a64b1fae6739d5884a2d7a8a104f183",
+      "size_bytes": 48666,
+      "mtime_ns": 1795574540442201400
+    },
+    "figures\\q2_window_p95.png": {
+      "sha256": "238587e738b1a8d6c9917e6719e47e17e870f8cd59885fc6712ec23fea674c7b",
+      "size_bytes": 71819,
+      "mtime_ns": 1795574540540196700
+    },
+    "figures\\q2_window_p95.svg": {
+      "sha256": "6e7ddaf4f95158c3d1ecbca69ea2b9c55fbfe8295004d80645d871b0c1a9b56b",
+      "size_bytes": 16067,
+      "mtime_ns": 1795574540196640900
+    }
+  }
+}

@@ -1,0 +1,27 @@
+test_cli_refuses_existing_result_before_creating_any_database (tests.test_prepare_freshness.PrepareFreshnessTests.test_cli_refuses_existing_result_before_creating_any_database)
+Catches D1 starting a split when one of its four result files already exists. ... ok
+test_heldout_identity_matches_fixed_freshness_hash_domain (tests.test_prepare_freshness.PrepareFreshnessTests.test_heldout_identity_matches_fixed_freshness_hash_domain)
+Catches changed separators/domain/seed, process hash, or float-threshold drift. ... ok
+test_insufficient_changed_q2_stops_instead_of_weakening_top20_rule (tests.test_prepare_freshness.PrepareFreshnessTests.test_insufficient_changed_q2_stops_instead_of_weakening_top20_rule)
+Catches accepting a backend-only change to meet the requested Q2 quota. ... ok
+test_selection_rejects_window_past_full_coverage (tests.test_prepare_freshness.PrepareFreshnessTests.test_selection_rejects_window_past_full_coverage)
+Catches allowing freshness truth windows beyond the dataset end. ... ok
+test_selects_changed_q1_and_actual_changed_q2_and_maps_sources (tests.test_prepare_freshness.PrepareFreshnessTests.test_selects_changed_q1_and_actual_changed_q2_and_maps_sources)
+Catches choosing unchanged Top20 simply because a heldout purchase exists. ... ok
+test_snapshot_is_repeatable_disjoint_conservative_and_source_unchanged (tests.test_prepare_freshness.PrepareFreshnessTests.test_snapshot_is_repeatable_disjoint_conservative_and_source_unchanged)
+D1: copied read-only M to new T0 working snapshot
+D1: held out 20 / 200 purchase events
+D1: T0/Heldout identities disjoint and conserved; rebuilding T0 aggregates
+D1: immutable T0 and Heldout snapshot gates passed
+D1: copied read-only M to new T0 working snapshot
+D1: held out 20 / 200 purchase events
+D1: T0/Heldout identities disjoint and conserved; rebuilding T0 aggregates
+D1: immutable T0 and Heldout snapshot gates passed
+Catches missing/duplicated events, discarded non-purchases, bad schemas or M writes. ... ok
+test_snapshot_refuses_existing_database_or_orphan_sidecar_before_copying (tests.test_prepare_freshness.PrepareFreshnessTests.test_snapshot_refuses_existing_database_or_orphan_sidecar_before_copying)
+Catches replacing old outputs or using a sidecar with unknown provenance. ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.721s
+
+OK

@@ -1,0 +1,33 @@
+test_preferred_selection_filters_boundary_before_supplementing (tests.test_validate.ValidationTests.test_preferred_selection_filters_boundary_before_supplementing)
+Catches reusing out-of-bound preferred keys or overcounting candidates. ... ok
+test_preferred_selection_reuses_valid_s_keys_before_m_only_keys (tests.test_validate.ValidationTests.test_preferred_selection_reuses_valid_s_keys_before_m_only_keys)
+Catches ignoring the requested S/M common-key preference during M validation. ... ok
+test_select_validation_keys_is_seeded_distinct_and_diverse (tests.test_validate.ValidationTests.test_select_validation_keys_is_seeded_distinct_and_diverse)
+Catches nondeterministic, duplicate, or single-dimension key selection. ... ok
+test_selection_fails_when_full_coverage_keys_are_insufficient (tests.test_validate.ValidationTests.test_selection_fails_when_full_coverage_keys_are_insufficient)
+Catches falling back to keys past the data coverage boundary. ... ok
+test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date)
+Catches accepting malformed or nonexistent coverage dates. ... ok
+test_selection_respects_max_end_date_exclusive (tests.test_validate.ValidationTests.test_selection_respects_max_end_date_exclusive)
+Catches filtering after selection or rejecting the inclusive upper bound. ... ok
+test_validate_keys_compares_raw_preagg_and_cache_hit (tests.test_validate.ValidationTests.test_validate_keys_compares_raw_preagg_and_cache_hit)
+Catches value/order drift or a cache path that still calls SQLite on Hit. ... ok
+test_validation_cli_refuses_existing_selection_before_database_access (tests.test_validate.ValidationTests.test_validation_cli_refuses_existing_selection_before_database_access)
+Catches overwriting a saved selection while its companion CSV is absent. ... ok
+test_formal_rejects_workload_beyond_max_end_date (tests.test_benchmark.BenchmarkTests.test_formal_rejects_workload_beyond_max_end_date)
+Catches checking only the timed prefix or reaching output before rejecting dates. ... ok
+test_formal_uses_explicit_run_id (tests.test_benchmark.BenchmarkTests.test_formal_uses_explicit_run_id)
+Catches the formal CLI ignoring --run-id in output and Redis namespaces. ... ok
+test_smoke_refuses_existing_output_before_execution (tests.test_benchmark.BenchmarkTests.test_smoke_refuses_existing_output_before_execution)
+Catches overwriting a smoke evidence file or partially creating its companion. ... ok
+test_smoke_runs_six_fair_groups_and_records_correct_responses (tests.test_benchmark.BenchmarkTests.test_smoke_runs_six_fair_groups_and_records_correct_responses)
+Catches unequal sequences, missing groups, response drift, or unlogged errors. ... ok
+test_workload_is_repeatable_and_exactly_seventy_percent_hot (tests.test_benchmark.BenchmarkTests.test_workload_is_repeatable_and_exactly_seventy_percent_hot)
+Catches nondeterminism or a hot-key mix that drifts from the declared design. ... ok
+test_workload_refuses_existing_output (tests.test_benchmark.BenchmarkTests.test_workload_refuses_existing_output)
+Catches replacing immutable workload evidence on a repeated command. ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.931s
+
+OK

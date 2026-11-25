@@ -1,0 +1,6 @@
+source_file,source_rows,selected_rows,purchase_rows,negative_price_rows
+2019-Oct.csv,4102283,98860,5819,0
+2019-Nov.csv,4635837,112067,7849,0
+2019-Dec.csv,3533286,85069,5195,0
+2020-Jan.csv,4264752,102697,6281,0
+2020-Feb.csv,4156682,100600,5834,2

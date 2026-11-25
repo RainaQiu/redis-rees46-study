@@ -1,0 +1,1 @@
+Independent acceptance attempt1 failed before opening any DB: NameError: name sqlite3 is not defined, at readonly() sqlite3.connect in accept_task4.py. Root cause: missing import sqlite3 in audit-only helper. No formal D1 result was changed. Add the missing import and rerun acceptance, not the D1 experiment.

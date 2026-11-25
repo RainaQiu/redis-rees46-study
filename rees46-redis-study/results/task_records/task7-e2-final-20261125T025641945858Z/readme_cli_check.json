@@ -1,0 +1,98 @@
+[
+  {
+    "command": "python src/audit.py --data-dir ../dataset --results-dir results",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/sampling.py --config configs/experiment.yaml --data-dir ../dataset --rows-per-file 1000 --output results/sampling_validation.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/prepare.py --scale S",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/aggregate.py --scale S",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/validate.py --scale S --database data/rees46_S.db --namespace reproduce-b5-S --output results/validation_results.csv --selection-output results/validation_key_selection.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/prepare.py --scale M",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/aggregate.py --scale M",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/subset_check.py --smaller-database data/rees46_S.db --larger-database data/rees46_M.db --smaller-scale S --larger-scale M --output results/subset_S_M.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/validate.py --scale M --database data/rees46_M.db --preferred-selection results/validation_key_selection.json --namespace reproduce-b5-M --output results/validation_results_M.csv --selection-output results/validation_key_selection_M.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/prepare.py --scale L",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/aggregate.py --scale L",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/subset_check.py --smaller-database data/rees46_M.db --larger-database data/rees46_L.db --smaller-scale M --larger-scale L --output results/subset_M_L.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/validate.py --scale L --database data/rees46_L.db --preferred-selection results/validation_key_selection_M.json --namespace reproduce-b5-L --output results/validation_results_L.csv --selection-output results/validation_key_selection_L.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/benchmark.py --selection results/validation_key_selection.json --workload configs/query_workload.csv --request-count 100 --warmup-count 20 --run-id reproduce-b6-smoke --raw-output results/benchmark_smoke_S_raw.csv --summary-output results/benchmark_smoke_S_summary.csv",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/benchmark.py --formal --workload configs/query_workload.csv --request-count 1000 --warmup-count 20 --repeats 3 --run-id reproduce-c3 --output-dir results",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/validate.py --database data/rees46_S.db --scale S --seed 46046 --key-count 30 --window-days 30 --k 20 --max-end-date-exclusive 2020-03-01 --namespace reproduce-c3b-S --output results/c3b/validation/validation_results_c3b.csv --selection-output results/c3b/validation/validation_key_selection_c3b.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/validate.py --database data/rees46_M.db --scale M --preferred-selection results/c3b/validation/validation_key_selection_c3b.json --max-end-date-exclusive 2020-03-01 --namespace reproduce-c3b-M --output results/c3b/validation/validation_results_c3b_M.csv --selection-output results/c3b/validation/validation_key_selection_c3b_M.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/validate.py --database data/rees46_L.db --scale L --preferred-selection results/c3b/validation/validation_key_selection_c3b.json --max-end-date-exclusive 2020-03-01 --namespace reproduce-c3b-L --output results/c3b/validation/validation_results_c3b_L.csv --selection-output results/c3b/validation/validation_key_selection_c3b_L.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/benchmark.py --selection results/c3b/validation/validation_key_selection_c3b.json --workload configs/query_workload_c3b_full_coverage.csv --request-count 100 --warmup-count 20 --run-id reproduce-c3b-smoke --max-end-date-exclusive 2020-03-01 --raw-output results/c3b/smoke/benchmark_raw.csv --summary-output results/c3b/smoke/benchmark_summary.csv",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/benchmark.py --formal --workload configs/query_workload_c3b_full_coverage.csv --request-count 1000 --warmup-count 20 --repeats 5 --run-id c3b-full-coverage-v1 --max-end-date-exclusive 2020-03-01 --output-dir results/c3b/formal",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/window_benchmark.py --database data/rees46_L.db --seed 46046 --brand-count 30 --requests 1000 --warmup-count 20 --repeats 3 --run-id c4-98a1f5ff2dec4677bdeffb3f89f910e0 --output-root results/c4",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/prepare_freshness.py --source-database data/rees46_M.db --t0-database data/refresh_M_T0.db --heldout-database data/refresh_M_heldout.db --seed 46046 --heldout-fraction 0.10 --q1-count 10 --q2-count 10 --window-days 30 --max-end-date-exclusive 2020-03-01 --summary-output results/freshness_prepare_summary.json --selection-output results/freshness_key_selection.json --heldout-id-output results/freshness_heldout_event_ids.csv --mapping-output results/freshness_key_event_mapping.csv",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/freshness.py --t0-database data/refresh_M_T0.db --working-database data/refresh_M.db --heldout-database data/refresh_M_heldout.db --selection results/freshness_key_selection.json --namespace d2-freshness-v1 --run-id d2-freshness-v1 --output results/freshness_results.csv --summary-output results/freshness_summary.json",
+    "flags_valid": true
+  },
+  {
+    "command": "python src/analyze_results.py --c3-original results/benchmark_summary.csv --c3b results/c3b/formal/benchmark_summary.csv --c4-root results/c4 --freshness results/freshness_results.csv --output-dir results/analysis --figure-dir figures",
+    "flags_valid": true
+  }
+]

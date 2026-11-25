@@ -1,0 +1,26 @@
+{
+  "files_audited": 5,
+  "sample_rows_per_file": null,
+  "total_rows": 20692840,
+  "purchase_rows": 1287007,
+  "event_type_distribution": {
+    "cart": 5768333,
+    "purchase": 1287007,
+    "remove_from_cart": 3979679,
+    "view": 9657821
+  },
+  "missing_brand_rows": 8757117,
+  "missing_category_code_rows": 20339246,
+  "invalid_price_rows": 0,
+  "negative_price_rows": 131,
+  "price_more_than_two_decimals_rows": 0,
+  "invalid_event_time_rows": 0,
+  "malformed_rows": 0,
+  "duplicate_rows_within_chunk": 1109092,
+  "duplicate_check_scope": "Exact duplicates are counted within each 250,000-row chunk; cross-chunk duplicates are not detected.",
+  "date_range_utc": {
+    "min": "2019-10-01 00:00:00",
+    "max": "2020-02-29 23:59:59"
+  },
+  "price_rule": "Parse decimal text; convert to integer cents only when it has at most two decimal places; do not round silently."
+}

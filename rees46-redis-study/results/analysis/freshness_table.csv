@@ -1,0 +1,2 @@
+affected_key_count,stale_before,stale_after,ttl_only_stale_rate,post_invalidation_correctness,deleted_keys,repopulation_misses,t2_ttl_min,t2_ttl_max,t3_ttl_min,invalidation_time_ms,scope
+20,20,0,1,1,20,20,3580,3580,3580,32.252699999999997,controlled serial; affected keys only

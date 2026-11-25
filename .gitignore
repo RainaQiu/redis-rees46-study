@@ -1,0 +1,39 @@
+# Public source data and local database artifacts are rebuilt locally.
+/dataset/*
+!/dataset/README.md
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials, editor state, and Office lock files
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.idea/
+.vscode/
+~$*
+Thumbs.db
+.DS_Store
+
+# Temporary manuscript rendering and build intermediates
+/paper_tools/built_*.docx
+/paper_tools/*_render/
+/paper_tools/*_pages/
+

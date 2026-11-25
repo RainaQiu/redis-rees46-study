@@ -1,0 +1,23 @@
+{
+  "claims": 697,
+  "operations": [
+    "correctness_rate",
+    "count_false",
+    "count_unique",
+    "date_difference_days",
+    "max",
+    "max_min_gt",
+    "max_min_ratio",
+    "median",
+    "min",
+    "paired_directions_mixed",
+    "paired_median_direction_agreement",
+    "paired_pct",
+    "rowwise_fraction",
+    "rowwise_fraction_complement",
+    "stale_rate",
+    "sum",
+    "unique_value"
+  ],
+  "every_numeric_table_cell_has_explicit_recipe": true
+}

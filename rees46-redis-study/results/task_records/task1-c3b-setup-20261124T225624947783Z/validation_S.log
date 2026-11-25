@@ -1,0 +1,173 @@
+{
+  "scale": "S",
+  "seed": 46046,
+  "requested_key_count": 30,
+  "selected_key_count": 30,
+  "window_days": 30,
+  "max_end_date_exclusive": "2020-03-01",
+  "k": 20,
+  "preferred_selection": null,
+  "preferred_keys_selected": 0,
+  "rule": "Start with non-unknown brand/event_date rows having purchases in daily_brand_metrics; sort, seeded-shuffle, then greedily maximize new brand and start-date coverage before filling remaining distinct window_days keys. When max_end_date_exclusive is set, filter candidates by end_date <= the boundary before shuffle and selection, including preferred keys.",
+  "unique_brands": 30,
+  "unique_start_dates": 30,
+  "keys": [
+    {
+      "brand": "de.lux",
+      "start_date": "2019-10-06",
+      "end_date": "2019-11-05"
+    },
+    {
+      "brand": "domix",
+      "start_date": "2019-12-09",
+      "end_date": "2020-01-08"
+    },
+    {
+      "brand": "haruyama",
+      "start_date": "2019-12-14",
+      "end_date": "2020-01-13"
+    },
+    {
+      "brand": "farmstay",
+      "start_date": "2019-10-30",
+      "end_date": "2019-11-29"
+    },
+    {
+      "brand": "refectocil",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-02"
+    },
+    {
+      "brand": "concept",
+      "start_date": "2019-12-26",
+      "end_date": "2020-01-25"
+    },
+    {
+      "brand": "smart",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-01"
+    },
+    {
+      "brand": "runail",
+      "start_date": "2020-01-01",
+      "end_date": "2020-01-31"
+    },
+    {
+      "brand": "ingarden",
+      "start_date": "2019-10-19",
+      "end_date": "2019-11-18"
+    },
+    {
+      "brand": "f.o.x",
+      "start_date": "2019-12-16",
+      "end_date": "2020-01-15"
+    },
+    {
+      "brand": "polarus",
+      "start_date": "2019-11-29",
+      "end_date": "2019-12-29"
+    },
+    {
+      "brand": "staleks",
+      "start_date": "2019-12-20",
+      "end_date": "2020-01-19"
+    },
+    {
+      "brand": "kerasys",
+      "start_date": "2019-10-10",
+      "end_date": "2019-11-09"
+    },
+    {
+      "brand": "nagaraku",
+      "start_date": "2019-10-25",
+      "end_date": "2019-11-24"
+    },
+    {
+      "brand": "elskin",
+      "start_date": "2019-10-07",
+      "end_date": "2019-11-06"
+    },
+    {
+      "brand": "masura",
+      "start_date": "2019-10-03",
+      "end_date": "2019-11-02"
+    },
+    {
+      "brand": "orly",
+      "start_date": "2020-01-10",
+      "end_date": "2020-02-09"
+    },
+    {
+      "brand": "italwax",
+      "start_date": "2019-12-31",
+      "end_date": "2020-01-30"
+    },
+    {
+      "brand": "lianail",
+      "start_date": "2020-01-06",
+      "end_date": "2020-02-05"
+    },
+    {
+      "brand": "cosmoprofi",
+      "start_date": "2020-01-20",
+      "end_date": "2020-02-19"
+    },
+    {
+      "brand": "depilflax",
+      "start_date": "2019-12-04",
+      "end_date": "2020-01-03"
+    },
+    {
+      "brand": "uno",
+      "start_date": "2019-11-02",
+      "end_date": "2019-12-02"
+    },
+    {
+      "brand": "yoko",
+      "start_date": "2020-01-17",
+      "end_date": "2020-02-16"
+    },
+    {
+      "brand": "kapous",
+      "start_date": "2019-11-06",
+      "end_date": "2019-12-06"
+    },
+    {
+      "brand": "kinetics",
+      "start_date": "2019-11-17",
+      "end_date": "2019-12-17"
+    },
+    {
+      "brand": "jessnail",
+      "start_date": "2019-11-24",
+      "end_date": "2019-12-24"
+    },
+    {
+      "brand": "milv",
+      "start_date": "2019-10-11",
+      "end_date": "2019-11-10"
+    },
+    {
+      "brand": "lador",
+      "start_date": "2019-11-20",
+      "end_date": "2019-12-20"
+    },
+    {
+      "brand": "finish",
+      "start_date": "2019-11-21",
+      "end_date": "2019-12-21"
+    },
+    {
+      "brand": "benovy",
+      "start_date": "2020-01-28",
+      "end_date": "2020-02-27"
+    }
+  ],
+  "namespace": "c3b-validation-S",
+  "validation_rows": 60,
+  "q1_rows": 30,
+  "q2_rows": 30,
+  "passed_rows": 60,
+  "failed_rows": 0,
+  "results_csv": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\c3b\\validation\\validation_results_c3b_S.csv"
+}

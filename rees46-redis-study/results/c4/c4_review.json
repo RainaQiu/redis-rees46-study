@@ -1,0 +1,184 @@
+{
+  "task": 3,
+  "record_run_id": "task3-c4-window-20261124T234956274530Z",
+  "run_id": "c4-98a1f5ff2dec4677bdeffb3f89f910e0",
+  "gate_3_passed": true,
+  "stop_triggered": false,
+  "label": "L-only Q2-only supplemental",
+  "windows": {
+    "7": {
+      "start_date": "2020-02-23",
+      "end_date_exclusive": "2020-03-01",
+      "validation_rows": 30,
+      "validation_passed": 30,
+      "summary_rows": 9,
+      "raw_rows": 9180,
+      "timed_rows": 9000,
+      "warmup_rows": 180,
+      "errors": 0,
+      "response_mismatches": 0,
+      "cache_hits_each_repeat": 970,
+      "cache_cold_misses_each_repeat": 30,
+      "cache_backend_queries_each_repeat": 30
+    },
+    "90": {
+      "start_date": "2019-12-02",
+      "end_date_exclusive": "2020-03-01",
+      "validation_rows": 30,
+      "validation_passed": 30,
+      "summary_rows": 9,
+      "raw_rows": 9180,
+      "timed_rows": 9000,
+      "warmup_rows": 180,
+      "errors": 0,
+      "response_mismatches": 0,
+      "cache_hits_each_repeat": 970,
+      "cache_cold_misses_each_repeat": 30,
+      "cache_backend_queries_each_repeat": 30
+    }
+  },
+  "same_30_brands_and_order": true,
+  "same_traffic_identity_ignoring_dates": true,
+  "all_validation_before_any_timing": true,
+  "namespace_leftovers": 0,
+  "p95_round_statistics": [
+    {
+      "window_days": 7,
+      "scale": "L",
+      "query_type": "q2",
+      "query_path": "raw",
+      "round_p95_ms": [
+        1.0181699999999998,
+        0.7962649999999988,
+        1.0811799999999994
+      ],
+      "p95_median_ms": 1.0181699999999998,
+      "p95_min_ms": 0.7962649999999988,
+      "p95_max_ms": 1.0811799999999994
+    },
+    {
+      "window_days": 7,
+      "scale": "L",
+      "query_type": "q2",
+      "query_path": "preagg",
+      "round_p95_ms": [
+        0.6265649999999999,
+        0.729369999999999,
+        0.5365199999999999
+      ],
+      "p95_median_ms": 0.6265649999999999,
+      "p95_min_ms": 0.5365199999999999,
+      "p95_max_ms": 0.729369999999999
+    },
+    {
+      "window_days": 7,
+      "scale": "L",
+      "query_type": "q2",
+      "query_path": "cache",
+      "round_p95_ms": [
+        1.4842899999999992,
+        1.2994999999999997,
+        1.294039999999999
+      ],
+      "p95_median_ms": 1.2994999999999997,
+      "p95_min_ms": 1.294039999999999,
+      "p95_max_ms": 1.4842899999999992
+    },
+    {
+      "window_days": 90,
+      "scale": "L",
+      "query_type": "q2",
+      "query_path": "raw",
+      "round_p95_ms": [
+        26.07664499999997,
+        24.755065,
+        25.03034999999991
+      ],
+      "p95_median_ms": 25.03034999999991,
+      "p95_min_ms": 24.755065,
+      "p95_max_ms": 26.07664499999997
+    },
+    {
+      "window_days": 90,
+      "scale": "L",
+      "query_type": "q2",
+      "query_path": "preagg",
+      "round_p95_ms": [
+        4.425099999999994,
+        4.228724999999993,
+        4.1348199999999995
+      ],
+      "p95_median_ms": 4.228724999999993,
+      "p95_min_ms": 4.1348199999999995,
+      "p95_max_ms": 4.425099999999994
+    },
+    {
+      "window_days": 90,
+      "scale": "L",
+      "query_type": "q2",
+      "query_path": "cache",
+      "round_p95_ms": [
+        1.6691699999999994,
+        1.3536749999999997,
+        1.7775549999999993
+      ],
+      "p95_median_ms": 1.6691699999999994,
+      "p95_min_ms": 1.3536749999999997,
+      "p95_max_ms": 1.7775549999999993
+    }
+  ],
+  "original_C3_C3b_and_L_database_unchanged": true,
+  "next_task": "Task4 D1 has not started; it must check its own disk and snapshot targets.",
+  "outputs": {
+    "results\\c4\\common_brands.json": {
+      "sha256": "45b568f4fb6aa13b8ab5e36ea1cbabf4c0c30f11e67f086323e6999a60df101f",
+      "size_bytes": 701,
+      "mtime_ns": 1795564690076095100
+    },
+    "results\\c4\\study_summary.json": {
+      "sha256": "57ead1df40f8ac04838824cdf8e73417c7ee767183b0fb0ea709373b972778a4",
+      "size_bytes": 1339,
+      "mtime_ns": 1795564727474363200
+    },
+    "results\\c4\\window_7\\benchmark_raw.csv": {
+      "sha256": "6f971ef07b8ff12a60d4a1de6508dd09951482a561c53f0697c55b0e57c72605",
+      "size_bytes": 2791196,
+      "mtime_ns": 1795564696322333800
+    },
+    "results\\c4\\window_7\\benchmark_summary.csv": {
+      "sha256": "07d659a7601a2a93d669cf266159fab1d14d4e3ec80d6b1ea43856434ad95aa5",
+      "size_bytes": 7273,
+      "mtime_ns": 1795564696322333800
+    },
+    "results\\c4\\window_7\\query_workload.csv": {
+      "sha256": "c33063f3df8220c62161113f4a902fdc390f984b4e6700e3ed5ca635aaff0c51",
+      "size_bytes": 95790,
+      "mtime_ns": 1795564690193763200
+    },
+    "results\\c4\\window_7\\validation_results.csv": {
+      "sha256": "30f6f191555b4325d3a6282b15cfb5f03dfb67291ae18f1b59c7bdd7aaa547e0",
+      "size_bytes": 109484,
+      "mtime_ns": 1795564690528058900
+    },
+    "results\\c4\\window_90\\benchmark_raw.csv": {
+      "sha256": "fc8f7227ae3350b15caf75cb84c9b99df14dde838a5e3f4eba5982c020175918",
+      "size_bytes": 2812823,
+      "mtime_ns": 1795564727468866600
+    },
+    "results\\c4\\window_90\\benchmark_summary.csv": {
+      "sha256": "a08be4215b55d97acf2d44108c6cabbfcf6dbea0c147e61386d21b13564dab77",
+      "size_bytes": 7276,
+      "mtime_ns": 1795564727468866600
+    },
+    "results\\c4\\window_90\\query_workload.csv": {
+      "sha256": "db8f93f5795f858a7101f048eed0529155c31e3c30985d247ef35efddf6c20fb",
+      "size_bytes": 95790,
+      "mtime_ns": 1795564690230097300
+    },
+    "results\\c4\\window_90\\validation_results.csv": {
+      "sha256": "ef35c9429bdc273bedf8d12886873b13d3c6b6a36595f828d01d011cf9cb636f",
+      "size_bytes": 139235,
+      "mtime_ns": 1795564691471819900
+    }
+  }
+}

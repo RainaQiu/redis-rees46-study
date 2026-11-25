@@ -1,0 +1,142 @@
+test_m_explain_output_does_not_overwrite_s_evidence (test_aggregate.AggregateBuildTests.test_m_explain_output_does_not_overwrite_s_evidence)
+Catches replacing the saved S query plan when M aggregation is executed. ... ok
+test_purchase_aggregates_match_hand_checked_raw_values (test_aggregate.AggregateBuildTests.test_purchase_aggregates_match_hand_checked_raw_values)
+Catches aggregating non-purchase rows or grouping at the wrong grain. ... ok
+test_formal_rejects_workload_beyond_max_end_date (test_benchmark.BenchmarkTests.test_formal_rejects_workload_beyond_max_end_date)
+Catches checking only the timed prefix or reaching output before rejecting dates. ... ok
+test_formal_uses_explicit_run_id (test_benchmark.BenchmarkTests.test_formal_uses_explicit_run_id)
+Catches the formal CLI ignoring --run-id in output and Redis namespaces. ... ok
+test_smoke_refuses_existing_output_before_execution (test_benchmark.BenchmarkTests.test_smoke_refuses_existing_output_before_execution)
+Catches overwriting a smoke evidence file or partially creating its companion. ... ok
+test_smoke_runs_six_fair_groups_and_records_correct_responses (test_benchmark.BenchmarkTests.test_smoke_runs_six_fair_groups_and_records_correct_responses)
+Catches unequal sequences, missing groups, response drift, or unlogged errors. ... ok
+test_workload_is_repeatable_and_exactly_seventy_percent_hot (test_benchmark.BenchmarkTests.test_workload_is_repeatable_and_exactly_seventy_percent_hot)
+Catches nondeterminism or a hot-key mix that drifts from the declared design. ... ok
+test_workload_refuses_existing_output (test_benchmark.BenchmarkTests.test_workload_refuses_existing_output)
+Catches replacing immutable workload evidence on a repeated command. ... ok
+test_first_request_misses_and_second_request_hits_without_sql (test_cache_service.CacheAsideIntegrationTests.test_first_request_misses_and_second_request_hits_without_sql)
+Catches treating a hit as a backend query or returning a different JSON response. ... ok
+test_namespace_query_type_and_k_do_not_share_cache_entries (test_cache_service.CacheAsideIntegrationTests.test_namespace_query_type_and_k_do_not_share_cache_entries)
+Catches cache-key collisions across runs, query types, or Top-K parameters. ... ok
+test_cli_refuses_existing_result_before_copying_working_database (test_freshness.FreshnessTests.test_cli_refuses_existing_result_before_copying_working_database)
+Catches starting a run when its CSV or summary would overwrite evidence. ... ok
+test_copy_refuses_existing_working_database_and_orphan_sidecar (test_freshness.FreshnessTests.test_copy_refuses_existing_working_database_and_orphan_sidecar)
+Catches replacing an earlier working copy or an unknown WAL/SHM state. ... ok
+test_expired_ttl_stops_before_invalidation_and_preserves_invalid_evidence (test_freshness.FreshnessTests.test_expired_ttl_stops_before_invalidation_and_preserves_invalid_evidence)
+D2: T0a completed for 2 keys
+D2: T0b completed for 2 keys
+D2: T1 refresh committed
+Catches treating an expiry/repopulation as successful precise invalidation. ... ok
+test_occupied_namespace_is_not_deleted_or_refreshed (test_freshness.FreshnessTests.test_occupied_namespace_is_not_deleted_or_refreshed)
+Catches clearing keys from an occupied namespace without proven ownership. ... ok
+test_protocol_records_miss_hit_stale_valid_ttl_exact_del_and_fresh_repopulation (test_freshness.FreshnessTests.test_protocol_records_miss_hit_stale_valid_ttl_exact_del_and_fresh_repopulation)
+D2: T0a completed for 2 keys
+D2: T0b completed for 2 keys
+D2: T1 refresh committed
+D2: T2 completed for 2 keys
+D2: T3 precisely deleted 2 keys
+D2: T4a completed for 2 keys
+D2: T4b completed for 2 keys
+Catches TTL-only returning fresh data or wrong DEL/backend/refill behavior. ... ok
+test_refresh_failure_rolls_back_raw_brand_aggregate_and_state (test_freshness.FreshnessTests.test_refresh_failure_rolls_back_raw_brand_aggregate_and_state)
+Catches a partial refresh when the product aggregation update fails. ... ok
+test_refresh_single_transaction_merges_raw_and_both_aggregate_grains (test_freshness.FreshnessTests.test_refresh_single_transaction_merges_raw_and_both_aggregate_grains)
+Catches dropping events, missing new aggregate groups, or committing piecemeal. ... ok
+test_completed_database_requires_matching_scale_and_target (test_prepare.PrepareDatabaseTests.test_completed_database_requires_matching_scale_and_target)
+Catches accepting an S database copied or mislabeled as a completed M build. ... ok
+test_product_ids_are_stored_as_integers_and_sort_numerically (test_prepare.PrepareDatabaseTests.test_product_ids_are_stored_as_integers_and_sort_numerically)
+2019-Oct.csv: 2 selected / 2 source rows
+2019-Nov.csv: 2 selected / 2 source rows
+2019-Dec.csv: 2 selected / 2 source rows
+2020-Jan.csv: 2 selected / 2 source rows
+2020-Feb.csv: 2 selected / 2 source rows
+Catches storing numeric product IDs as TEXT, which breaks Q2 tie ordering. ... ok
+test_cli_refuses_existing_result_before_creating_any_database (test_prepare_freshness.PrepareFreshnessTests.test_cli_refuses_existing_result_before_creating_any_database)
+Catches D1 starting a split when one of its four result files already exists. ... ok
+test_heldout_identity_matches_fixed_freshness_hash_domain (test_prepare_freshness.PrepareFreshnessTests.test_heldout_identity_matches_fixed_freshness_hash_domain)
+Catches changed separators/domain/seed, process hash, or float-threshold drift. ... ok
+test_insufficient_changed_q2_stops_instead_of_weakening_top20_rule (test_prepare_freshness.PrepareFreshnessTests.test_insufficient_changed_q2_stops_instead_of_weakening_top20_rule)
+Catches accepting a backend-only change to meet the requested Q2 quota. ... ok
+test_selection_rejects_window_past_full_coverage (test_prepare_freshness.PrepareFreshnessTests.test_selection_rejects_window_past_full_coverage)
+Catches allowing freshness truth windows beyond the dataset end. ... ok
+test_selects_changed_q1_and_actual_changed_q2_and_maps_sources (test_prepare_freshness.PrepareFreshnessTests.test_selects_changed_q1_and_actual_changed_q2_and_maps_sources)
+Catches choosing unchanged Top20 simply because a heldout purchase exists. ... ok
+test_snapshot_is_repeatable_disjoint_conservative_and_source_unchanged (test_prepare_freshness.PrepareFreshnessTests.test_snapshot_is_repeatable_disjoint_conservative_and_source_unchanged)
+D1: copied read-only M to new T0 working snapshot
+D1: held out 20 / 200 purchase events
+D1: T0/Heldout identities disjoint and conserved; rebuilding T0 aggregates
+D1: immutable T0 and Heldout snapshot gates passed
+D1: copied read-only M to new T0 working snapshot
+D1: held out 20 / 200 purchase events
+D1: T0/Heldout identities disjoint and conserved; rebuilding T0 aggregates
+D1: immutable T0 and Heldout snapshot gates passed
+Catches missing/duplicated events, discarded non-purchases, bad schemas or M writes. ... ok
+test_snapshot_refuses_existing_database_or_orphan_sidecar_before_copying (test_prepare_freshness.PrepareFreshnessTests.test_snapshot_refuses_existing_database_or_orphan_sidecar_before_copying)
+Catches replacing old outputs or using a sidecar with unknown provenance. ... ok
+test_q1_raw_and_preagg_use_same_half_open_window (test_queries.QueryTests.test_q1_raw_and_preagg_use_same_half_open_window)
+Catches including end_date or allowing Raw and Preagg totals to diverge. ... ok
+test_q2_raw_and_preagg_apply_numeric_stable_tie_order (test_queries.QueryTests.test_q2_raw_and_preagg_apply_numeric_stable_tie_order)
+Catches unstable or lexical product ordering when purchase values tie. ... ok
+test_sql_paths_serialize_empty_and_nonempty_results_identically (test_queries.QueryTests.test_sql_paths_serialize_empty_and_nonempty_results_identically)
+Catches charging JSON work to only one SQL path or changing empty-result semantics. ... ok
+test_source_identity_anti_join_reports_missing_keys (test_subset_check.SubsetCheckTests.test_source_identity_anti_join_reports_missing_keys)
+Catches declaring nested samples from row counts without checking identities. ... ok
+test_preferred_selection_filters_boundary_before_supplementing (test_validate.ValidationTests.test_preferred_selection_filters_boundary_before_supplementing)
+Catches reusing out-of-bound preferred keys or overcounting candidates. ... ok
+test_preferred_selection_reuses_valid_s_keys_before_m_only_keys (test_validate.ValidationTests.test_preferred_selection_reuses_valid_s_keys_before_m_only_keys)
+Catches ignoring the requested S/M common-key preference during M validation. ... ok
+test_select_validation_keys_is_seeded_distinct_and_diverse (test_validate.ValidationTests.test_select_validation_keys_is_seeded_distinct_and_diverse)
+Catches nondeterministic, duplicate, or single-dimension key selection. ... ok
+test_selection_fails_when_full_coverage_keys_are_insufficient (test_validate.ValidationTests.test_selection_fails_when_full_coverage_keys_are_insufficient)
+Catches falling back to keys past the data coverage boundary. ... ok
+test_selection_rejects_invalid_max_end_date (test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date)
+Catches accepting malformed or nonexistent coverage dates. ... ok
+test_selection_respects_max_end_date_exclusive (test_validate.ValidationTests.test_selection_respects_max_end_date_exclusive)
+Catches filtering after selection or rejecting the inclusive upper bound. ... ok
+test_validate_keys_compares_raw_preagg_and_cache_hit (test_validate.ValidationTests.test_validate_keys_compares_raw_preagg_and_cache_hit)
+Catches value/order drift or a cache path that still calls SQLite on Hit. ... ok
+test_validation_cli_refuses_existing_selection_before_database_access (test_validate.ValidationTests.test_validation_cli_refuses_existing_selection_before_database_access)
+Catches overwriting a saved selection while its companion CSV is absent. ... ok
+test_round_runner_rejects_invalid_query_types_before_opening_database (test_window_benchmark.RoundQueryRestrictionTests.test_round_runner_rejects_invalid_query_types_before_opening_database)
+Catches invalid/duplicate/empty restrictions silently entering the timing loop. ... ok
+test_both_windows_are_validated_before_any_timing (test_window_benchmark.WindowBenchmarkTests.test_both_windows_are_validated_before_any_timing)
+C4 window 7: Q2 validation 3/3
+C4 window 90: Q2 validation 0/3
+Catches timing 7 days before discovering a broken 90-day Preagg result. ... ok
+test_common_brands_are_nonempty_in_both_windows_and_seeded (test_window_benchmark.WindowBenchmarkTests.test_common_brands_are_nonempty_in_both_windows_and_seeded)
+Catches selecting long-only, end-exclusive, unknown or nondeterministic brands. ... ok
+test_insufficient_common_brands_stop_instead_of_supplementing (test_window_benchmark.WindowBenchmarkTests.test_insufficient_common_brands_stop_instead_of_supplementing)
+Catches relaxing the requirement that all 30 brands exist in both windows. ... ok
+test_study_refuses_any_existing_output_before_writing_other_window (test_window_benchmark.WindowBenchmarkTests.test_study_refuses_any_existing_output_before_writing_other_window)
+Catches a 90-day conflict after starting or overwriting the 7-day study. ... ok
+test_study_runs_only_q2_nine_summaries_each_and_cleans_redis (test_window_benchmark.WindowBenchmarkTests.test_study_runs_only_q2_nine_summaries_each_and_cleans_redis)
+C4 window 7: Q2 validation 3/3
+C4 window 90: Q2 validation 3/3
+C4 window 7: L round 1 q2 raw completed
+C4 window 7: L round 1 q2 preagg completed
+C4 window 7: L round 1 q2 cache completed
+C4 window 7: L round 2 q2 preagg completed
+C4 window 7: L round 2 q2 cache completed
+C4 window 7: L round 2 q2 raw completed
+C4 window 7: L round 3 q2 cache completed
+C4 window 7: L round 3 q2 raw completed
+C4 window 7: L round 3 q2 preagg completed
+C4 window 90: L round 1 q2 raw completed
+C4 window 90: L round 1 q2 preagg completed
+C4 window 90: L round 1 q2 cache completed
+C4 window 90: L round 2 q2 preagg completed
+C4 window 90: L round 2 q2 cache completed
+C4 window 90: L round 2 q2 raw completed
+C4 window 90: L round 3 q2 cache completed
+C4 window 90: L round 3 q2 raw completed
+C4 window 90: L round 3 q2 preagg completed
+Catches running Q1, missing repeats, warm-cache timing, or leaking owned keys. ... ok
+test_workload_refuses_overwrite_and_out_of_coverage_dates (test_window_benchmark.WindowBenchmarkTests.test_workload_refuses_overwrite_and_out_of_coverage_dates)
+Catches overwriting evidence or treating missing dates as full coverage. ... ok
+test_workloads_have_exact_dates_same_brand_order_and_traffic (test_window_benchmark.WindowBenchmarkTests.test_workloads_have_exact_dates_same_brand_order_and_traffic)
+Catches date offsets and different Hot/Tail assignments across windows. ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 7.080s
+
+OK

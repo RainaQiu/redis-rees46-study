@@ -1,0 +1,13 @@
+D1: copied read-only M to new T0 working snapshot
+D1: held out 31038 / 310975 purchase events
+D1: T0/Heldout identities disjoint and conserved; rebuilding T0 aggregates
+D1: immutable T0 and Heldout snapshot gates passed
+{
+  "gate_4_passed": true,
+  "heldout_purchase_count": 31038,
+  "heldout_fraction_actual": 0.09980866629150253,
+  "keys": 20,
+  "q1": 10,
+  "q2": 10,
+  "mapping_rows": 863
+}

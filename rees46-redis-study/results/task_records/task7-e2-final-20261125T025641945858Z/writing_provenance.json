@@ -1,0 +1,17 @@
+{
+  "task": 7,
+  "workflow": "academic-paper: scoped Task7 manuscript drafting and citation compliance from completed experiment evidence",
+  "full_ARS_pipeline_invoked": false,
+  "user_authority": "Execute Task7; refer to academic-research-suite; move all guardrails into a separate Markdown; use concise, natural academic prose.",
+  "body_language": "Simplified Chinese, retained from the authorized existing manuscript",
+  "citation_style": "IEEE numbered references, retained from the existing course draft",
+  "output": "Chinese Markdown manuscript; no venue submission or publication",
+  "research_questions": ["Three-path latency/backend calls", "Scale/query/window effects", "TTL-only versus post-refresh invalidation"],
+  "outline": ["Abstract", "Introduction", "Background and Related Work", "Dataset and System Design", "Methodology", "Results", "Discussion", "Conclusion", "Data and Code", "References"],
+  "evidence_policy": "All performance and freshness figures derive from verified analysis CSVs; dataset counts derive from audit and database reports. Preserve paired-estimator definitions and measured variation in the body.",
+  "writing_policy": "Use direct claims, consistent technical terms, concise connected paragraphs. No pilot results, future-tense placeholders, operational warnings or reviewer-oriented defensive prose in manuscript.",
+  "guardrail_sidecar": "../Redis_REES46_Research_Guardrails_CN.md",
+  "declarations": "Unknown authorship/funding/conflict/institutional and course AI policy decisions retained as author-owned items in the sidecar; no fabricated attestations.",
+  "execution": "Current Codex session retained; no model switch, external model API, cross-model review or formal peer-review panel. A native read-only worker checks numerical/document/CLI consistency with shared conversation context.",
+  "no_new_experiments": true
+}

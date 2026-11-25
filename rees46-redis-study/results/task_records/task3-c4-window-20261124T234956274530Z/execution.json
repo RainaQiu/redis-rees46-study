@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "python",
+    "src/window_benchmark.py",
+    "--database",
+    "data/rees46_L.db",
+    "--end-date-exclusive",
+    "2020-03-01",
+    "--windows",
+    "7",
+    "90",
+    "--brand-count",
+    "30",
+    "--seed",
+    "46046",
+    "--requests",
+    "1000",
+    "--warmup-count",
+    "20",
+    "--repeats",
+    "3",
+    "--output-root",
+    "results/c4"
+  ],
+  "command": "python src/window_benchmark.py --database data/rees46_L.db --end-date-exclusive 2020-03-01 --windows 7 90 --brand-count 30 --seed 46046 --requests 1000 --warmup-count 20 --repeats 3 --output-root results/c4",
+  "exit_code": 0,
+  "started_at_utc": "2026-11-24T23:58:09.348708+00:00",
+  "finished_at_utc": "2026-11-24T23:58:47.537297+00:00"
+}

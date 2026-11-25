@@ -1,0 +1,17 @@
+test_interpretation_follows_changed_data_instead_of_fixed_expected_directions (tests.test_analyze_results.AnalyzeResultsTests.test_interpretation_follows_changed_data_instead_of_fixed_expected_directions)
+Catches hardcoded only-L/Q2 benefit or assumed7slow/90fast conclusions. ... ERROR
+
+======================================================================
+ERROR: test_interpretation_follows_changed_data_instead_of_fixed_expected_directions (tests.test_analyze_results.AnalyzeResultsTests.test_interpretation_follows_changed_data_instead_of_fixed_expected_directions)
+Catches hardcoded only-L/Q2 benefit or assumed7slow/90fast conclusions.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_analyze_results.py", line 132, in test_interpretation_follows_changed_data_instead_of_fixed_expected_directions
+    result = analyze_results._interpretation(analyze_results.summarize_round_p95(frame), pairs,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'analyze_results' has no attribute '_interpretation'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.022s
+
+FAILED (errors=1)

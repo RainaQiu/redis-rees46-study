@@ -1,0 +1,8 @@
+Defaulting to user installation because normal site-packages is not writeable
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='127.0.0.1', port=9674): Failed to establish a new connection: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�")': /simple/matplotlib/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='127.0.0.1', port=9674): Failed to establish a new connection: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�")': /simple/matplotlib/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='127.0.0.1', port=9674): Failed to establish a new connection: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�")': /simple/matplotlib/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='127.0.0.1', port=9674): Failed to establish a new connection: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�")': /simple/matplotlib/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='127.0.0.1', port=9674): Failed to establish a new connection: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�")': /simple/matplotlib/
+ERROR: Could not find a version that satisfies the requirement matplotlib>=3.10 (from versions: none)
+ERROR: No matching distribution found for matplotlib>=3.10

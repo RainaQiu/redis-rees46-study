@@ -1,0 +1,55 @@
+{
+  "accepted_at_utc": "2026-11-25T03:07:34.995081+00:00",
+  "gates_0_to_6": {
+    "0": {
+      "path": "results\\preflight\\task0-preflight-20261124T2253083578804Z\\task0_report.json",
+      "sha256": "2cf97df467eb434ad4110a7f519dc36329c1dc687a1cf591772c8eba17b77a83",
+      "passed": true
+    },
+    "1": {
+      "path": "results\\task_records\\task1-c3b-setup-20261124T225624947783Z\\task1_review.json",
+      "sha256": "55da7bd45b894c6a2d655cd086879e8a02f1b9cad18161a81dd4dda82927da35",
+      "passed": true
+    },
+    "2": {
+      "path": "results\\c3b\\formal\\c3b_review.json",
+      "sha256": "63e619df5a7c9d61e1d9135b532a276b9856f55b791add702922885102f6510b",
+      "passed": true
+    },
+    "3": {
+      "path": "results\\c4\\c4_review.json",
+      "sha256": "184e62c006cd5a67bed37c69680042105c568225dda18f3b19656a42bc5a70e9",
+      "passed": true
+    },
+    "4": {
+      "path": "results\\task_records\\task4-d1-prepare-20261125T000714326985Z\\task4_review.json",
+      "sha256": "26c480567f179ad70362c12e22c62a8d3521ee23a3e9d620bb3381814aa7d918",
+      "passed": true
+    },
+    "5": {
+      "path": "results\\task_records\\task5-d2-freshness-20261125T002054657865Z\\task5_review.json",
+      "sha256": "7aaf3ee503dc25ca5cc2bdb98559045aaf643c79a69caaa50674337f0c5536f4",
+      "passed": true
+    },
+    "6": {
+      "path": "results\\task_records\\task6-e1-analysis-20261125T021914148994Z\\task6_review.json",
+      "sha256": "9e4799043a91388e1016b0bd682c9eddd55a3efab400e6c319dc43032b42aa18",
+      "passed": true
+    }
+  },
+  "gate_7_passed": true,
+  "basis": [
+    "58 tests",
+    "formal counts and zero errors/mismatches",
+    "six DB integrity and totals",
+    "165 Redis namespace patterns empty",
+    "README CLI/input/output/resource/RQ map checked",
+    "true stage status",
+    "verified draft data and citations"
+  ],
+  "manuscript_target_unchanged_before_all_gates": true,
+  "draft_before_sha256": "dcded0afce7cce01a8192c61d14aafde1b77e129bc7eb53d6870b8157ba574d7",
+  "approved_staged_draft_sha256": "dd0adf3c122c8c52be29380ed4e5066af9662bb80857914654fd7de5387be38e",
+  "technical_report_sha256": "ec0565e979ac78997022e83d7252354445b031c6617043d88acfc1e9fb74d343",
+  "README_sha256_at_gate": "0b68003fc8b61e76047bda68a645afd7e0beea78a08bb13624421e0c6b529438"
+}

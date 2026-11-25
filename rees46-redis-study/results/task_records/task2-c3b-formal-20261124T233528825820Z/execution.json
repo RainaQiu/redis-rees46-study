@@ -1,0 +1,26 @@
+{
+  "command": "python src/benchmark.py --formal --workload configs/query_workload_c3b_full_coverage.csv --request-count 1000 --warmup-count 20 --repeats 5 --run-id c3b-full-coverage-v1 --max-end-date-exclusive 2020-03-01 --output-dir results/c3b/formal",
+  "argv": [
+    "python",
+    "src/benchmark.py",
+    "--formal",
+    "--workload",
+    "configs/query_workload_c3b_full_coverage.csv",
+    "--request-count",
+    "1000",
+    "--warmup-count",
+    "20",
+    "--repeats",
+    "5",
+    "--run-id",
+    "c3b-full-coverage-v1",
+    "--max-end-date-exclusive",
+    "2020-03-01",
+    "--output-dir",
+    "results/c3b/formal"
+  ],
+  "started_at_utc": "2026-11-24T23:40:21.626808+00:00",
+  "finished_at_utc": "2026-11-24T23:45:38.407323+00:00",
+  "exit_code": 0,
+  "benchmark_run_id": "c3b-full-coverage-v1"
+}

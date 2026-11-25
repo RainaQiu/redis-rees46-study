@@ -1,0 +1,14 @@
+{
+  "task": 1,
+  "gate_1_passed": true,
+  "checks": {
+    "original_C3_unchanged": true,
+    "full_suite_24_passed": true,
+    "S_M_L_same_keys_all_60_passed": true,
+    "bounded_workload_verified": true,
+    "Redis_PONG_no_run_leftovers": true,
+    "Task1_recorded_Task2_pending": true,
+    "independent_review_approved": true
+  },
+  "actual_max_end_date_exclusive": "2020-02-27"
+}

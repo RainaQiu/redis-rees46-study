@@ -1,0 +1,28 @@
+{
+  "command": "python src/freshness.py --t0-database data/refresh_M_T0.db --working-database data/refresh_M.db --heldout-database data/refresh_M_heldout.db --selection results/freshness_key_selection.json --config configs/experiment.yaml --namespace d2-freshness-v1 --run-id d2-freshness-v1 --output results/freshness_results.csv --summary-output results/freshness_summary.json",
+  "argv": [
+    "python",
+    "src/freshness.py",
+    "--t0-database",
+    "data/refresh_M_T0.db",
+    "--working-database",
+    "data/refresh_M.db",
+    "--heldout-database",
+    "data/refresh_M_heldout.db",
+    "--selection",
+    "results/freshness_key_selection.json",
+    "--config",
+    "configs/experiment.yaml",
+    "--namespace",
+    "d2-freshness-v1",
+    "--run-id",
+    "d2-freshness-v1",
+    "--output",
+    "results/freshness_results.csv",
+    "--summary-output",
+    "results/freshness_summary.json"
+  ],
+  "exit_code": 0,
+  "started_at_utc": "2026-11-25T01:52:40.229805+00:00",
+  "finished_at_utc": "2026-11-25T01:54:16.594800+00:00"
+}

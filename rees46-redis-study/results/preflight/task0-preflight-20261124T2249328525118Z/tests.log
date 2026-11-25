@@ -1,0 +1,165 @@
+2019-Oct.csv: 2 selected / 2 source rows
+2019-Nov.csv: 2 selected / 2 source rows
+2019-Dec.csv: 2 selected / 2 source rows
+2020-Jan.csv: 2 selected / 2 source rows
+2020-Feb.csv: 2 selected / 2 source rows
+test_m_explain_output_does_not_overwrite_s_evidence (test_aggregate.AggregateBuildTests.test_m_explain_output_does_not_overwrite_s_evidence)
+Catches replacing the saved S query plan when M aggregation is executed. ... ok
+test_purchase_aggregates_match_hand_checked_raw_values (test_aggregate.AggregateBuildTests.test_purchase_aggregates_match_hand_checked_raw_values)
+Catches aggregating non-purchase rows or grouping at the wrong grain. ... ok
+test_smoke_runs_six_fair_groups_and_records_correct_responses (test_benchmark.BenchmarkTests.test_smoke_runs_six_fair_groups_and_records_correct_responses)
+Catches unequal sequences, missing groups, response drift, or unlogged errors. ... ERROR
+test_workload_is_repeatable_and_exactly_seventy_percent_hot (test_benchmark.BenchmarkTests.test_workload_is_repeatable_and_exactly_seventy_percent_hot)
+Catches nondeterminism or a hot-key mix that drifts from the declared design. ... ok
+setUpClass (test_cache_service.CacheAsideIntegrationTests) ... ERROR
+test_completed_database_requires_matching_scale_and_target (test_prepare.PrepareDatabaseTests.test_completed_database_requires_matching_scale_and_target)
+Catches accepting an S database copied or mislabeled as a completed M build. ... ok
+test_product_ids_are_stored_as_integers_and_sort_numerically (test_prepare.PrepareDatabaseTests.test_product_ids_are_stored_as_integers_and_sort_numerically)
+Catches storing numeric product IDs as TEXT, which breaks Q2 tie ordering. ... ok
+test_q1_raw_and_preagg_use_same_half_open_window (test_queries.QueryTests.test_q1_raw_and_preagg_use_same_half_open_window)
+Catches including end_date or allowing Raw and Preagg totals to diverge. ... ok
+test_q2_raw_and_preagg_apply_numeric_stable_tie_order (test_queries.QueryTests.test_q2_raw_and_preagg_apply_numeric_stable_tie_order)
+Catches unstable or lexical product ordering when purchase values tie. ... ok
+test_sql_paths_serialize_empty_and_nonempty_results_identically (test_queries.QueryTests.test_sql_paths_serialize_empty_and_nonempty_results_identically)
+Catches charging JSON work to only one SQL path or changing empty-result semantics. ... ok
+test_source_identity_anti_join_reports_missing_keys (test_subset_check.SubsetCheckTests.test_source_identity_anti_join_reports_missing_keys)
+Catches declaring nested samples from row counts without checking identities. ... ok
+test_preferred_selection_reuses_valid_s_keys_before_m_only_keys (test_validate.ValidationTests.test_preferred_selection_reuses_valid_s_keys_before_m_only_keys)
+Catches ignoring the requested S/M common-key preference during M validation. ... ok
+test_select_validation_keys_is_seeded_distinct_and_diverse (test_validate.ValidationTests.test_select_validation_keys_is_seeded_distinct_and_diverse)
+Catches nondeterministic, duplicate, or single-dimension key selection. ... ok
+test_validate_keys_compares_raw_preagg_and_cache_hit (test_validate.ValidationTests.test_validate_keys_compares_raw_preagg_and_cache_hit)
+Catches value/order drift or a cache path that still calls SQLite on Hit. ... ERROR
+
+======================================================================
+ERROR: test_smoke_runs_six_fair_groups_and_records_correct_responses (test_benchmark.BenchmarkTests.test_smoke_runs_six_fair_groups_and_records_correct_responses)
+Catches unequal sequences, missing groups, response drift, or unlogged errors.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 357, in connect
+    sock = self.retry.call_with_retry(
+        lambda: self._connect(), lambda error: self.disconnect(error)
+    )
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\retry.py", line 62, in call_with_retry
+    return do()
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 358, in <lambda>
+    lambda: self._connect(), lambda error: self.disconnect(error)
+            ~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 730, in _connect
+    raise err
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 718, in _connect
+    sock.connect(socket_address)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+ConnectionRefusedError: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_benchmark.py", line 134, in test_smoke_runs_six_fair_groups_and_records_correct_responses
+    redis_client.ping()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\commands\core.py", line 1212, in ping
+    return self.execute_command("PING", **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\client.py", line 559, in execute_command
+    return self._execute_command(*args, **options)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\client.py", line 565, in _execute_command
+    conn = self.connection or pool.get_connection(command_name, **options)
+                              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 1422, in get_connection
+    connection.connect()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 363, in connect
+    raise ConnectionError(self._error_message(e))
+redis.exceptions.ConnectionError: Error 10061 connecting to 127.0.0.1:6379. ����Ŀ�����������ܾ����޷����ӡ�.
+
+======================================================================
+ERROR: setUpClass (test_cache_service.CacheAsideIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 357, in connect
+    sock = self.retry.call_with_retry(
+        lambda: self._connect(), lambda error: self.disconnect(error)
+    )
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\retry.py", line 62, in call_with_retry
+    return do()
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 358, in <lambda>
+    lambda: self._connect(), lambda error: self.disconnect(error)
+            ~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 730, in _connect
+    raise err
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 718, in _connect
+    sock.connect(socket_address)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+ConnectionRefusedError: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_cache_service.py", line 22, in setUpClass
+    if not cls.redis_client.ping():
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\commands\core.py", line 1212, in ping
+    return self.execute_command("PING", **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\client.py", line 559, in execute_command
+    return self._execute_command(*args, **options)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\client.py", line 565, in _execute_command
+    conn = self.connection or pool.get_connection(command_name, **options)
+                              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 1422, in get_connection
+    connection.connect()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 363, in connect
+    raise ConnectionError(self._error_message(e))
+redis.exceptions.ConnectionError: Error 10061 connecting to 127.0.0.1:6379. ����Ŀ�����������ܾ����޷����ӡ�.
+
+======================================================================
+ERROR: test_validate_keys_compares_raw_preagg_and_cache_hit (test_validate.ValidationTests.test_validate_keys_compares_raw_preagg_and_cache_hit)
+Catches value/order drift or a cache path that still calls SQLite on Hit.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 357, in connect
+    sock = self.retry.call_with_retry(
+        lambda: self._connect(), lambda error: self.disconnect(error)
+    )
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\retry.py", line 62, in call_with_retry
+    return do()
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 358, in <lambda>
+    lambda: self._connect(), lambda error: self.disconnect(error)
+            ~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 730, in _connect
+    raise err
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 718, in _connect
+    sock.connect(socket_address)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+ConnectionRefusedError: [WinError 10061] ����Ŀ�����������ܾ����޷����ӡ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 139, in test_validate_keys_compares_raw_preagg_and_cache_hit
+    redis_client.ping()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\commands\core.py", line 1212, in ping
+    return self.execute_command("PING", **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\client.py", line 559, in execute_command
+    return self._execute_command(*args, **options)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\client.py", line 565, in _execute_command
+    conn = self.connection or pool.get_connection(command_name, **options)
+                              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 1422, in get_connection
+    connection.connect()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Raina\AppData\Roaming\Python\Python314\site-packages\redis\connection.py", line 363, in connect
+    raise ConnectionError(self._error_message(e))
+redis.exceptions.ConnectionError: Error 10061 connecting to 127.0.0.1:6379. ����Ŀ�����������ܾ����޷����ӡ�.
+
+----------------------------------------------------------------------
+Ran 13 tests in 7.109s
+
+FAILED (errors=3)

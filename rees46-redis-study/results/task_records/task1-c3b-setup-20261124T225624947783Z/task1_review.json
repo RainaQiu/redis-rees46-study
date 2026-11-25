@@ -1,0 +1,240 @@
+{
+  "task": 1,
+  "run_id": "task1-c3b-setup-20261124T225624947783Z",
+  "smoke_run_id": "c3b-workload-smoke",
+  "gate_1_passed": true,
+  "stop_triggered": false,
+  "validation": {
+    "S": {
+      "keys": 30,
+      "rows": 60,
+      "passed": 60,
+      "failed": 0,
+      "preferred_keys_reused": 0
+    },
+    "M": {
+      "keys": 30,
+      "rows": 60,
+      "passed": 60,
+      "failed": 0,
+      "preferred_keys_reused": 30
+    },
+    "L": {
+      "keys": 30,
+      "rows": 60,
+      "passed": 60,
+      "failed": 0,
+      "preferred_keys_reused": 30
+    }
+  },
+  "redis_leftovers": {
+    "S": 0,
+    "M": 0,
+    "L": 0,
+    "smoke": 0
+  },
+  "workload": {
+    "rows": 1000,
+    "unique_keys": 30,
+    "hot_keys": 6,
+    "blocks": [
+      {
+        "tail": 30,
+        "hot": 70
+      },
+      {
+        "hot": 70,
+        "tail": 30
+      },
+      {
+        "hot": 70,
+        "tail": 30
+      },
+      {
+        "hot": 70,
+        "tail": 30
+      },
+      {
+        "tail": 30,
+        "hot": 70
+      },
+      {
+        "tail": 30,
+        "hot": 70
+      },
+      {
+        "hot": 70,
+        "tail": 30
+      },
+      {
+        "hot": 70,
+        "tail": 30
+      },
+      {
+        "hot": 70,
+        "tail": 30
+      },
+      {
+        "tail": 30,
+        "hot": 70
+      }
+    ],
+    "window_days": 30,
+    "max_end_date_exclusive_constraint": "2020-03-01",
+    "actual_max_end_date_exclusive": "2020-02-27"
+  },
+  "smoke": {
+    "summary_rows": 6,
+    "raw_rows": 720,
+    "timed_rows": 600,
+    "warmup_rows": 120,
+    "errors": 0,
+    "response_mismatches": 0,
+    "workload_sequence_sha256": "e69d34732d10eb985b5bfbf6f6bf15853832b4d476f7ba4571f3539088221d62",
+    "cache_groups": [
+      {
+        "query_type": "q1",
+        "cache_hits": "82",
+        "cache_misses": "18",
+        "backend_queries": "18"
+      },
+      {
+        "query_type": "q2",
+        "cache_hits": "82",
+        "cache_misses": "18",
+        "backend_queries": "18"
+      }
+    ]
+  },
+  "original_c3_sha256_unchanged": {
+    "results/benchmark_raw.csv": "cc545a75a256ef15ee2309386f501633a307e8fa05b0971a6a224b65e9ea0707",
+    "results/benchmark_summary.csv": "c83cc42685d023272886db96dce2de94a3f65ea90edf7e53c265b64f8e63df8c",
+    "configs/query_workload.csv": "7669bce6c202cf10aa7ad4f38499d33fc380fa5dff369143e60819ba4d694f2d"
+  },
+  "commands": [
+    {
+      "label": "validation_S",
+      "argv": [
+        "python",
+        "src/validate.py",
+        "--database",
+        "data/rees46_S.db",
+        "--scale",
+        "S",
+        "--seed",
+        "46046",
+        "--key-count",
+        "30",
+        "--window-days",
+        "30",
+        "--max-end-date-exclusive",
+        "2020-03-01",
+        "--namespace",
+        "c3b-validation-S",
+        "--output",
+        "results\\c3b\\validation\\validation_results_c3b_S.csv",
+        "--selection-output",
+        "results\\c3b\\validation\\validation_key_selection_c3b.json"
+      ],
+      "command": "python src/validate.py --database data/rees46_S.db --scale S --seed 46046 --key-count 30 --window-days 30 --max-end-date-exclusive 2020-03-01 --namespace c3b-validation-S --output results\\c3b\\validation\\validation_results_c3b_S.csv --selection-output results\\c3b\\validation\\validation_key_selection_c3b.json",
+      "exit_code": 0,
+      "log": "results\\task_records\\task1-c3b-setup-20261124T225624947783Z\\validation_S.log"
+    },
+    {
+      "label": "validation_M",
+      "argv": [
+        "python",
+        "src/validate.py",
+        "--database",
+        "data/rees46_M.db",
+        "--scale",
+        "M",
+        "--seed",
+        "46046",
+        "--key-count",
+        "30",
+        "--window-days",
+        "30",
+        "--max-end-date-exclusive",
+        "2020-03-01",
+        "--namespace",
+        "c3b-validation-M",
+        "--output",
+        "results\\c3b\\validation\\validation_results_c3b_M.csv",
+        "--selection-output",
+        "results\\c3b\\validation\\validation_key_selection_c3b_M.json",
+        "--preferred-selection",
+        "results\\c3b\\validation\\validation_key_selection_c3b.json"
+      ],
+      "command": "python src/validate.py --database data/rees46_M.db --scale M --seed 46046 --key-count 30 --window-days 30 --max-end-date-exclusive 2020-03-01 --namespace c3b-validation-M --output results\\c3b\\validation\\validation_results_c3b_M.csv --selection-output results\\c3b\\validation\\validation_key_selection_c3b_M.json --preferred-selection results\\c3b\\validation\\validation_key_selection_c3b.json",
+      "exit_code": 0,
+      "log": "results\\task_records\\task1-c3b-setup-20261124T225624947783Z\\validation_M.log"
+    },
+    {
+      "label": "validation_L",
+      "argv": [
+        "python",
+        "src/validate.py",
+        "--database",
+        "data/rees46_L.db",
+        "--scale",
+        "L",
+        "--seed",
+        "46046",
+        "--key-count",
+        "30",
+        "--window-days",
+        "30",
+        "--max-end-date-exclusive",
+        "2020-03-01",
+        "--namespace",
+        "c3b-validation-L",
+        "--output",
+        "results\\c3b\\validation\\validation_results_c3b_L.csv",
+        "--selection-output",
+        "results\\c3b\\validation\\validation_key_selection_c3b_L.json",
+        "--preferred-selection",
+        "results\\c3b\\validation\\validation_key_selection_c3b.json"
+      ],
+      "command": "python src/validate.py --database data/rees46_L.db --scale L --seed 46046 --key-count 30 --window-days 30 --max-end-date-exclusive 2020-03-01 --namespace c3b-validation-L --output results\\c3b\\validation\\validation_results_c3b_L.csv --selection-output results\\c3b\\validation\\validation_key_selection_c3b_L.json --preferred-selection results\\c3b\\validation\\validation_key_selection_c3b.json",
+      "exit_code": 0,
+      "log": "results\\task_records\\task1-c3b-setup-20261124T225624947783Z\\validation_L.log"
+    },
+    {
+      "label": "workload_smoke",
+      "argv": [
+        "python",
+        "src/benchmark.py",
+        "--selection",
+        "results\\c3b\\validation\\validation_key_selection_c3b.json",
+        "--workload",
+        "configs\\query_workload_c3b_full_coverage.csv",
+        "--seed",
+        "46046",
+        "--total-workload-requests",
+        "1000",
+        "--request-count",
+        "100",
+        "--warmup-count",
+        "20",
+        "--run-id",
+        "c3b-workload-smoke",
+        "--max-end-date-exclusive",
+        "2020-03-01",
+        "--raw-output",
+        "results/c3b/validation/workload_smoke_raw.csv",
+        "--summary-output",
+        "results/c3b/validation/workload_smoke_summary.csv"
+      ],
+      "command": "python src/benchmark.py --selection results\\c3b\\validation\\validation_key_selection_c3b.json --workload configs\\query_workload_c3b_full_coverage.csv --seed 46046 --total-workload-requests 1000 --request-count 100 --warmup-count 20 --run-id c3b-workload-smoke --max-end-date-exclusive 2020-03-01 --raw-output results/c3b/validation/workload_smoke_raw.csv --summary-output results/c3b/validation/workload_smoke_summary.csv",
+      "exit_code": 0,
+      "log": "results\\task_records\\task1-c3b-setup-20261124T225624947783Z\\workload_smoke.log"
+    }
+  ],
+  "rulings": [
+    "Filter before the existing seeded shuffle as specified. The actual selected maximum is 2020-02-27, within the <=2020-03-01 constraint; do not force inclusion of a boundary key or change the selection rule to match the plan's anticipated maximum.",
+    "No-bound valid-input selection/workload semantics are retained. Outputs now refuse overwriting as required by global constraints; repeatability tests use distinct destinations.",
+    "Task 1 only; no full formal matrix or Task 2 outputs. Formal CLI unit test uses tiny temporary fixture databases."
+  ],
+  "next_task_dependencies": "Gate 1 satisfied; Task 2 must perform its own integrity/build metadata/Redis/output preflight."
+}

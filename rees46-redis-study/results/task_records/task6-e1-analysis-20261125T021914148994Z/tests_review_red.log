@@ -1,0 +1,67 @@
+test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering)
+Catches hiding failed warmup evidence while excluding it from percentile values. ... 
+  test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering) (column='errors')
+Catches hiding failed warmup evidence while excluding it from percentile values. ... ERROR
+  test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering) (column='response_mismatches')
+Catches hiding failed warmup evidence while excluding it from percentile values. ... ERROR
+  test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering) (column='warmup_errors')
+Catches hiding failed warmup evidence while excluding it from percentile values. ... ERROR
+test_claims_describe_exact_units_sources_selectors_and_operations (tests.test_analyze_results.AnalyzeResultsTests.test_claims_describe_exact_units_sources_selectors_and_operations)
+Catches wrong TTL-rate units and ambiguous original/corrected percentile lineage. ... FAIL
+
+======================================================================
+ERROR: test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering) (column='errors')
+Catches hiding failed warmup evidence while excluding it from percentile values.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_analyze_results.py", line 112, in test_failed_warmup_rows_are_rejected_before_latency_filtering
+    analyze_results.generate_figures({"source_summaries": [pd.concat([timed, warmup])]}, output)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\src\analyze_results.py", line 175, in generate_figures
+    summarize_freshness(tables["freshness_source"])
+                        ~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'freshness_source'
+
+======================================================================
+ERROR: test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering) (column='response_mismatches')
+Catches hiding failed warmup evidence while excluding it from percentile values.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_analyze_results.py", line 112, in test_failed_warmup_rows_are_rejected_before_latency_filtering
+    analyze_results.generate_figures({"source_summaries": [pd.concat([timed, warmup])]}, output)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\src\analyze_results.py", line 175, in generate_figures
+    summarize_freshness(tables["freshness_source"])
+                        ~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'freshness_source'
+
+======================================================================
+ERROR: test_failed_warmup_rows_are_rejected_before_latency_filtering (tests.test_analyze_results.AnalyzeResultsTests.test_failed_warmup_rows_are_rejected_before_latency_filtering) (column='warmup_errors')
+Catches hiding failed warmup evidence while excluding it from percentile values.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_analyze_results.py", line 112, in test_failed_warmup_rows_are_rejected_before_latency_filtering
+    analyze_results.generate_figures({"source_summaries": [pd.concat([timed, warmup])]}, output)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\src\analyze_results.py", line 175, in generate_figures
+    summarize_freshness(tables["freshness_source"])
+                        ~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'freshness_source'
+
+======================================================================
+FAIL: test_claims_describe_exact_units_sources_selectors_and_operations (tests.test_analyze_results.AnalyzeResultsTests.test_claims_describe_exact_units_sources_selectors_and_operations)
+Catches wrong TTL-rate units and ambiguous original/corrected percentile lineage.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_analyze_results.py", line 128, in test_claims_describe_exact_units_sources_selectors_and_operations
+    self.assertEqual(rate["unit"], "fraction")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'seconds' != 'fraction'
+- seconds
++ fraction
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.086s
+
+FAILED (failures=1, errors=3)

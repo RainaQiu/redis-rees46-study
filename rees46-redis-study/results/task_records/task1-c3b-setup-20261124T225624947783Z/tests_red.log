@@ -1,0 +1,147 @@
+test_preferred_selection_filters_boundary_before_supplementing (tests.test_validate.ValidationTests.test_preferred_selection_filters_boundary_before_supplementing)
+Catches reusing out-of-bound preferred keys or overcounting candidates. ... ERROR
+test_preferred_selection_reuses_valid_s_keys_before_m_only_keys (tests.test_validate.ValidationTests.test_preferred_selection_reuses_valid_s_keys_before_m_only_keys)
+Catches ignoring the requested S/M common-key preference during M validation. ... ok
+test_select_validation_keys_is_seeded_distinct_and_diverse (tests.test_validate.ValidationTests.test_select_validation_keys_is_seeded_distinct_and_diverse)
+Catches nondeterministic, duplicate, or single-dimension key selection. ... ok
+test_selection_fails_when_full_coverage_keys_are_insufficient (tests.test_validate.ValidationTests.test_selection_fails_when_full_coverage_keys_are_insufficient)
+Catches falling back to keys past the data coverage boundary. ... ERROR
+test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date)
+Catches accepting malformed or nonexistent coverage dates. ... 
+  test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date) (invalid='2020-02-30')
+Catches accepting malformed or nonexistent coverage dates. ... ERROR
+  test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date) (invalid='20200301')
+Catches accepting malformed or nonexistent coverage dates. ... ERROR
+  test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date) (invalid='2020-3-1')
+Catches accepting malformed or nonexistent coverage dates. ... ERROR
+test_selection_respects_max_end_date_exclusive (tests.test_validate.ValidationTests.test_selection_respects_max_end_date_exclusive)
+Catches filtering after selection or rejecting the inclusive upper bound. ... ERROR
+test_validate_keys_compares_raw_preagg_and_cache_hit (tests.test_validate.ValidationTests.test_validate_keys_compares_raw_preagg_and_cache_hit)
+Catches value/order drift or a cache path that still calls SQLite on Hit. ... ok
+test_formal_rejects_workload_beyond_max_end_date (tests.test_benchmark.BenchmarkTests.test_formal_rejects_workload_beyond_max_end_date)
+Catches checking only the timed prefix or reaching output before rejecting dates. ... ERROR
+test_formal_uses_explicit_run_id (tests.test_benchmark.BenchmarkTests.test_formal_uses_explicit_run_id)
+Catches the formal CLI ignoring --run-id in output and Redis namespaces. ... FAIL
+test_smoke_refuses_existing_output_before_execution (tests.test_benchmark.BenchmarkTests.test_smoke_refuses_existing_output_before_execution)
+Catches overwriting a smoke evidence file or partially creating its companion. ... FAIL
+test_smoke_runs_six_fair_groups_and_records_correct_responses (tests.test_benchmark.BenchmarkTests.test_smoke_runs_six_fair_groups_and_records_correct_responses)
+Catches unequal sequences, missing groups, response drift, or unlogged errors. ... ok
+test_workload_is_repeatable_and_exactly_seventy_percent_hot (tests.test_benchmark.BenchmarkTests.test_workload_is_repeatable_and_exactly_seventy_percent_hot)
+Catches nondeterminism or a hot-key mix that drifts from the declared design. ... ok
+
+======================================================================
+ERROR: test_preferred_selection_filters_boundary_before_supplementing (tests.test_validate.ValidationTests.test_preferred_selection_filters_boundary_before_supplementing)
+Catches reusing out-of-bound preferred keys or overcounting candidates.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 121, in test_preferred_selection_filters_boundary_before_supplementing
+    selected, reused = validate.select_validation_keys_with_preferred(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        conn, 46046, 8, 30, preferred,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        max_end_date_exclusive="2020-02-07",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: select_validation_keys_with_preferred() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+ERROR: test_selection_fails_when_full_coverage_keys_are_insufficient (tests.test_validate.ValidationTests.test_selection_fails_when_full_coverage_keys_are_insufficient)
+Catches falling back to keys past the data coverage boundary.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 105, in test_selection_fails_when_full_coverage_keys_are_insufficient
+    validate.select_validation_keys(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        conn, 46046, 9, max_end_date_exclusive="2020-02-07"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: select_validation_keys() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+ERROR: test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date) (invalid='2020-02-30')
+Catches accepting malformed or nonexistent coverage dates.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 135, in test_selection_rejects_invalid_max_end_date
+    validate.select_validation_keys(conn, 46046, 1, max_end_date_exclusive=invalid)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: select_validation_keys() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+ERROR: test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date) (invalid='20200301')
+Catches accepting malformed or nonexistent coverage dates.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 135, in test_selection_rejects_invalid_max_end_date
+    validate.select_validation_keys(conn, 46046, 1, max_end_date_exclusive=invalid)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: select_validation_keys() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+ERROR: test_selection_rejects_invalid_max_end_date (tests.test_validate.ValidationTests.test_selection_rejects_invalid_max_end_date) (invalid='2020-3-1')
+Catches accepting malformed or nonexistent coverage dates.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 135, in test_selection_rejects_invalid_max_end_date
+    validate.select_validation_keys(conn, 46046, 1, max_end_date_exclusive=invalid)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: select_validation_keys() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+ERROR: test_selection_respects_max_end_date_exclusive (tests.test_validate.ValidationTests.test_selection_respects_max_end_date_exclusive)
+Catches filtering after selection or rejecting the inclusive upper bound.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_validate.py", line 83, in test_selection_respects_max_end_date_exclusive
+    selected = validate.select_validation_keys(
+        conn, 46046, 8, max_end_date_exclusive="2020-02-07"
+    )
+TypeError: select_validation_keys() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+ERROR: test_formal_rejects_workload_beyond_max_end_date (tests.test_benchmark.BenchmarkTests.test_formal_rejects_workload_beyond_max_end_date)
+Catches checking only the timed prefix or reaching output before rejecting dates.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_benchmark.py", line 113, in test_formal_rejects_workload_beyond_max_end_date
+    benchmark.run_formal_benchmark(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        {}, workload, None, {}, "bounded", 1, 1, 3,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        root / "raw.csv", root / "summary.csv",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        max_end_date_exclusive="2020-03-01",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: run_formal_benchmark() got an unexpected keyword argument 'max_end_date_exclusive'
+
+======================================================================
+FAIL: test_formal_uses_explicit_run_id (tests.test_benchmark.BenchmarkTests.test_formal_uses_explicit_run_id)
+Catches the formal CLI ignoring --run-id in output and Redis namespaces.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_benchmark.py", line 150, in test_formal_uses_explicit_run_id
+    self.assertEqual({row["run_id"] for row in summaries}, {run_id})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'c3-5dc9279c2a73467ea6b56c705f37a151'
+Items in the second set but not the first:
+'test-c3b-8ec3d2112c5344c68cb8ca97592bb195'
+
+======================================================================
+FAIL: test_smoke_refuses_existing_output_before_execution (tests.test_benchmark.BenchmarkTests.test_smoke_refuses_existing_output_before_execution)
+Catches overwriting a smoke evidence file or partially creating its companion.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Course_MISM\Nosql\Project\Redis_REES46_Experiment\rees46-redis-study\tests\test_benchmark.py", line 166, in test_smoke_refuses_existing_output_before_execution
+    with self.assertRaises(FileExistsError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: FileExistsError not raised
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.834s
+
+FAILED (failures=2, errors=7)

@@ -1,0 +1,63 @@
+{
+  "run_id": "c4-98a1f5ff2dec4677bdeffb3f89f910e0",
+  "study": "C4 L-only Q2-only supplemental",
+  "seed": 46046,
+  "repeats": 3,
+  "warmup_count": 20,
+  "brands": [
+    "litaline",
+    "cettua",
+    "koelf",
+    "trind",
+    "dermal",
+    "concept",
+    "irisk",
+    "kinetics",
+    "lakme",
+    "airnails",
+    "beautix",
+    "bioaqua",
+    "rorec",
+    "bluesky",
+    "rosi",
+    "sophin",
+    "polarus",
+    "matreshka",
+    "barex",
+    "masura",
+    "nagaraku",
+    "aura",
+    "happyfons",
+    "keune",
+    "coocla",
+    "nitrimax",
+    "marathon",
+    "zeitun",
+    "kiss",
+    "matrix"
+  ],
+  "cross_window_sequence_sha256": "dbd136017570d55b74378ed4b533fcda6edab3e873e19c061cd7469170762ca9",
+  "ttl_seconds": 300,
+  "windows": {
+    "7": {
+      "start_date": "2020-02-23",
+      "end_date_exclusive": "2020-03-01",
+      "validation_rows": 30,
+      "validation_passed": 30,
+      "timed_requests_per_group": 1000,
+      "raw_rows": 9180,
+      "summary_rows": 9
+    },
+    "90": {
+      "start_date": "2019-12-02",
+      "end_date_exclusive": "2020-03-01",
+      "validation_rows": 30,
+      "validation_passed": 30,
+      "timed_requests_per_group": 1000,
+      "raw_rows": 9180,
+      "summary_rows": 9
+    }
+  },
+  "passed": true,
+  "namespace_leftovers": 0
+}

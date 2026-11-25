@@ -1,0 +1,134 @@
+{
+  "acronyms_final.json": {
+    "sha256": "55d53f311f72b566dd8ec05f4f76d76a8cf2843db5268a72d7aaee5ae0bfa387",
+    "bytes": 1677
+  },
+  "acronyms_final.md": {
+    "sha256": "eb6db074a340f549debe6b78ab85e91fc6daf4f99f832ea172649259998eaf75",
+    "bytes": 88
+  },
+  "acronyms_initial.json": {
+    "sha256": "b08a2c397b1f6ae644770265bb7908b6c60116c90b1b43e2d4b2093d6a541ce9",
+    "bytes": 3608
+  },
+  "acronym_allowlist_rationale.json": {
+    "sha256": "1ada9b77a42141fad82f921fd6c0e129357ec2aef4c5b4f6f46846a616b2c41e",
+    "bytes": 514
+  },
+  "audit_initial_failure.json": {
+    "sha256": "898d57c22b7511800d164538f5ee0439d6b446fb17a44f278a9d8dd525a6df32",
+    "bytes": 256
+  },
+  "before_manifest.json": {
+    "sha256": "c0316f839b54cdff0095c9b61f739c4a5f42b67c9f5cd2897ba03f849ccb7c92",
+    "bytes": 52014
+  },
+  "check_documents.py": {
+    "sha256": "442f39fd75b215ef430b23701a278c2e95347fca3a0a23d5551879d8f7975c51",
+    "bytes": 3332
+  },
+  "citation_verification.json": {
+    "sha256": "9644d2a61f064b43b15f6704e6542978b44e82b0c02cacbb994af778ab763025",
+    "bytes": 1948
+  },
+  "complete_handoff.py": {
+    "sha256": "503d510e2c12930696aa2bb1db810d546f2e3e1407f4a8364322365ae92f5095",
+    "bytes": 8125
+  },
+  "database_checks.json": {
+    "sha256": "a56e5c22ee0abbb0378b7f295d40a70c549361ae034426e7abfb0aacad6158ca",
+    "bytes": 1622
+  },
+  "deliverable_hashes.json": {
+    "sha256": "daeca66a48c8fecd2d3075baa2d0a651ad60ce41ef9200f98996567e34d0e164",
+    "bytes": 1078
+  },
+  "document_checks.json": {
+    "sha256": "a01a278c28f7e67e69d97fc8b096a180a607ec628d88abb2f2c3c8323e2db237",
+    "bytes": 445
+  },
+  "document_consistency_review.md": {
+    "sha256": "03356ef83cc51e409fcdfd61292e0abf8b91eae360676873c1cfc9304992338f",
+    "bytes": 1209
+  },
+  "final_audit.py": {
+    "sha256": "4235f25164f395156f80dfcbd8043322cc9203d2a5c7361ae8c8f1f0cdca0f75",
+    "bytes": 5694
+  },
+  "final_verification.json": {
+    "sha256": "e59f15231c09649492672e0f6cb22a9430399361f0b1a9c3422414b57823d84b",
+    "bytes": 263
+  },
+  "gate7_before_manuscript_handoff.json": {
+    "sha256": "c59ee0484a0dc2af493ad03ee14c55749c3e819bd70eebc8219d5041ac144a0d",
+    "bytes": 2339
+  },
+  "README.md": {
+    "sha256": "83a2c482a454e8312841a5b1c8c238d40a1ec68b6da3abf18c35ca459997acb9",
+    "bytes": 7996
+  },
+  "readme_cli_check.json": {
+    "sha256": "f83277a9c949e2af3439fb365fec01ff29b9b137e9ad557e97f74a82b23bdf13",
+    "bytes": 6046
+  },
+  "Redis_Cache_Aside_Cosmetics_First_Draft_CN_v3.md": {
+    "sha256": "dcded0afce7cce01a8192c61d14aafde1b77e129bc7eb53d6870b8157ba574d7",
+    "bytes": 34504
+  },
+  "redis_namespace_checks.json": {
+    "sha256": "1d865e07c6caf63ea7e70a8d141ae08187c4b30b2b1c2256a6e4750b08f40cae",
+    "bytes": 10281
+  },
+  "Redis_REES46_Experiment_Plan_Addendum_CN.md": {
+    "sha256": "b2f17231aa769d05c365d3c3d229e5989d3eef2c833dfd62aaded8812e71e040",
+    "bytes": 50666
+  },
+  "Redis_REES46_Luna_Task_Breakdown_CN.md": {
+    "sha256": "121cddd92e3929afecb796aaaf4db884ca8379af1d8085b45dd58c0f10a355ef",
+    "bytes": 22977
+  },
+  "task7_completion.md": {
+    "sha256": "4611443df8bea570dafa9995ff33dd42fd6a7ccb25b2ebe1c35317ab1faea2e8",
+    "bytes": 5644
+  },
+  "task7_review.json": {
+    "sha256": "7971c0e4ad6f96775901d10297d997f6da91fb00265f67a647c9772c7b18ed5b",
+    "bytes": 1829
+  },
+  "technical_acceptance.json": {
+    "sha256": "ec0565e979ac78997022e83d7252354445b031c6617043d88acfc1e9fb74d343",
+    "bytes": 3260
+  },
+  "tests_full.log": {
+    "sha256": "e6192277845cfc6b72e63cef143898a300f93f452ad0f528dbab79b917d26ff1",
+    "bytes": 16007
+  },
+  "writing_provenance.json": {
+    "sha256": "032b38facd606c3ca3a5d8444a1a91190f1abc38c8a3f1e031edc4250121cb9a",
+    "bytes": 1875
+  },
+  "after\\README.md": {
+    "sha256": "6455d4132002086df4bde2c6678f2b6a222e46773717ffd3d994abc8146b6915",
+    "bytes": 23484
+  },
+  "after\\Redis_Cache_Aside_Cosmetics_First_Draft_CN_v3.md": {
+    "sha256": "dd0adf3c122c8c52be29380ed4e5066af9662bb80857914654fd7de5387be38e",
+    "bytes": 18059
+  },
+  "after\\Redis_REES46_Experiment_Plan_Addendum_CN.md": {
+    "sha256": "a3671628cc253711ce5db986fce3c27bbd1b9d7b9a907e568d29c067131a6af0",
+    "bytes": 53665
+  },
+  "after\\Redis_REES46_Luna_Task_Breakdown_CN.md": {
+    "sha256": "d369988358d5f05a365109c41c76589e831ebb91b577dc9083dde4455c503f36",
+    "bytes": 24772
+  },
+  "after\\Redis_REES46_Research_Guardrails_CN.md": {
+    "sha256": "8234e8b6257dcb945a01f2ba6f01c27e2ba85507710d343b0de36adfab28ed24",
+    "bytes": 6678
+  },
+  "phase4_task7\\draft.md": {
+    "sha256": "dd0adf3c122c8c52be29380ed4e5066af9662bb80857914654fd7de5387be38e",
+    "bytes": 18059
+  }
+}

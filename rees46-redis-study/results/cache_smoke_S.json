@@ -1,0 +1,312 @@
+{
+  "namespace": "b4-smoke-8899b024d948459fbe6e2a0f39b6f208",
+  "ttl_seconds": 300,
+  "connection_pool_class": "ConnectionPool",
+  "service_totals": {
+    "requests": 4,
+    "cache_hits": 2,
+    "cache_misses": 2,
+    "backend_queries": 2
+  },
+  "executions": [
+    {
+      "cache_key": "rees46:b4-smoke-8899b024d948459fbe6e2a0f39b6f208:S:q1:1fc02bfe9712f881fb51254d2027b8163b1c641a4fc07087bc83de2f85f0524f",
+      "query_type": "q1",
+      "cache_hit": false,
+      "backend_queries": 1,
+      "sql_execution_ms": 1.4239,
+      "end_to_end_ms": 3.5849,
+      "parameters": {
+        "query_type": "q1",
+        "brand_input": "runail",
+        "brand_normalized": "runail",
+        "start_date_input": "2019-12-01",
+        "end_date_input": "2020-01-01",
+        "start_date": "2019-12-01",
+        "end_date": "2020-01-01",
+        "k_input": 20,
+        "k": null
+      },
+      "response": {
+        "purchase_event_count": 468,
+        "purchase_value_cents": 132927
+      },
+      "cache_miss": true
+    },
+    {
+      "cache_key": "rees46:b4-smoke-8899b024d948459fbe6e2a0f39b6f208:S:q1:1fc02bfe9712f881fb51254d2027b8163b1c641a4fc07087bc83de2f85f0524f",
+      "query_type": "q1",
+      "cache_hit": true,
+      "backend_queries": 0,
+      "sql_execution_ms": 0.0,
+      "end_to_end_ms": 1.1061,
+      "parameters": {
+        "query_type": "q1",
+        "brand_input": "runail",
+        "brand_normalized": "runail",
+        "start_date_input": "2019-12-01",
+        "end_date_input": "2020-01-01",
+        "start_date": "2019-12-01",
+        "end_date": "2020-01-01",
+        "k_input": 20,
+        "k": null
+      },
+      "response": {
+        "purchase_event_count": 468,
+        "purchase_value_cents": 132927
+      },
+      "cache_miss": false
+    },
+    {
+      "cache_key": "rees46:b4-smoke-8899b024d948459fbe6e2a0f39b6f208:S:q2:2af5e92d45a0f00d742171095a3c3f776ed1fd259d6b996a56736b5889acfe17",
+      "query_type": "q2",
+      "cache_hit": false,
+      "backend_queries": 1,
+      "sql_execution_ms": 0.9042,
+      "end_to_end_ms": 2.5918,
+      "parameters": {
+        "query_type": "q2",
+        "brand_input": "runail",
+        "brand_normalized": "runail",
+        "start_date_input": "2019-12-01",
+        "end_date_input": "2020-01-01",
+        "start_date": "2019-12-01",
+        "end_date": "2020-01-01",
+        "k_input": 20,
+        "k": 20
+      },
+      "response": [
+        {
+          "product_id": 5856186,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 7540
+        },
+        {
+          "product_id": 5746011,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 6984
+        },
+        {
+          "product_id": 5728072,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 5858
+        },
+        {
+          "product_id": 5024,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 2732
+        },
+        {
+          "product_id": 5749720,
+          "purchase_event_count": 6,
+          "purchase_value_cents": 2664
+        },
+        {
+          "product_id": 5856191,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 2444
+        },
+        {
+          "product_id": 5774349,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 2396
+        },
+        {
+          "product_id": 5405,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 2365
+        },
+        {
+          "product_id": 5807101,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 2064
+        },
+        {
+          "product_id": 5170,
+          "purchase_event_count": 5,
+          "purchase_value_cents": 2025
+        },
+        {
+          "product_id": 5022,
+          "purchase_event_count": 4,
+          "purchase_value_cents": 1936
+        },
+        {
+          "product_id": 5857007,
+          "purchase_event_count": 6,
+          "purchase_value_cents": 1902
+        },
+        {
+          "product_id": 6941,
+          "purchase_event_count": 4,
+          "purchase_value_cents": 1884
+        },
+        {
+          "product_id": 5723529,
+          "purchase_event_count": 5,
+          "purchase_value_cents": 1470
+        },
+        {
+          "product_id": 5386,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 1366
+        },
+        {
+          "product_id": 5814529,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 1254
+        },
+        {
+          "product_id": 4497,
+          "purchase_event_count": 4,
+          "purchase_value_cents": 1244
+        },
+        {
+          "product_id": 5774340,
+          "purchase_event_count": 3,
+          "purchase_value_cents": 1239
+        },
+        {
+          "product_id": 5699801,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 1222
+        },
+        {
+          "product_id": 5041,
+          "purchase_event_count": 3,
+          "purchase_value_cents": 1215
+        }
+      ],
+      "cache_miss": true
+    },
+    {
+      "cache_key": "rees46:b4-smoke-8899b024d948459fbe6e2a0f39b6f208:S:q2:2af5e92d45a0f00d742171095a3c3f776ed1fd259d6b996a56736b5889acfe17",
+      "query_type": "q2",
+      "cache_hit": true,
+      "backend_queries": 0,
+      "sql_execution_ms": 0.0,
+      "end_to_end_ms": 0.902,
+      "parameters": {
+        "query_type": "q2",
+        "brand_input": "runail",
+        "brand_normalized": "runail",
+        "start_date_input": "2019-12-01",
+        "end_date_input": "2020-01-01",
+        "start_date": "2019-12-01",
+        "end_date": "2020-01-01",
+        "k_input": 20,
+        "k": 20
+      },
+      "response": [
+        {
+          "product_id": 5856186,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 7540
+        },
+        {
+          "product_id": 5746011,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 6984
+        },
+        {
+          "product_id": 5728072,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 5858
+        },
+        {
+          "product_id": 5024,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 2732
+        },
+        {
+          "product_id": 5749720,
+          "purchase_event_count": 6,
+          "purchase_value_cents": 2664
+        },
+        {
+          "product_id": 5856191,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 2444
+        },
+        {
+          "product_id": 5774349,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 2396
+        },
+        {
+          "product_id": 5405,
+          "purchase_event_count": 1,
+          "purchase_value_cents": 2365
+        },
+        {
+          "product_id": 5807101,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 2064
+        },
+        {
+          "product_id": 5170,
+          "purchase_event_count": 5,
+          "purchase_value_cents": 2025
+        },
+        {
+          "product_id": 5022,
+          "purchase_event_count": 4,
+          "purchase_value_cents": 1936
+        },
+        {
+          "product_id": 5857007,
+          "purchase_event_count": 6,
+          "purchase_value_cents": 1902
+        },
+        {
+          "product_id": 6941,
+          "purchase_event_count": 4,
+          "purchase_value_cents": 1884
+        },
+        {
+          "product_id": 5723529,
+          "purchase_event_count": 5,
+          "purchase_value_cents": 1470
+        },
+        {
+          "product_id": 5386,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 1366
+        },
+        {
+          "product_id": 5814529,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 1254
+        },
+        {
+          "product_id": 4497,
+          "purchase_event_count": 4,
+          "purchase_value_cents": 1244
+        },
+        {
+          "product_id": 5774340,
+          "purchase_event_count": 3,
+          "purchase_value_cents": 1239
+        },
+        {
+          "product_id": 5699801,
+          "purchase_event_count": 2,
+          "purchase_value_cents": 1222
+        },
+        {
+          "product_id": 5041,
+          "purchase_event_count": 3,
+          "purchase_value_cents": 1215
+        }
+      ],
+      "cache_miss": false
+    }
+  ],
+  "checks": {
+    "first_requests_miss": true,
+    "second_requests_hit": true,
+    "hits_avoid_sql": true,
+    "q1_bytes_equal": true,
+    "q2_bytes_equal": true
+  }
+}

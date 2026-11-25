@@ -1,0 +1,21 @@
+C4 window 7: Q2 validation 30/30
+C4 window 90: Q2 validation 30/30
+C4 window 7: L round 1 q2 raw completed
+C4 window 7: L round 1 q2 preagg completed
+C4 window 7: L round 1 q2 cache completed
+C4 window 7: L round 2 q2 preagg completed
+C4 window 7: L round 2 q2 cache completed
+C4 window 7: L round 2 q2 raw completed
+C4 window 7: L round 3 q2 cache completed
+C4 window 7: L round 3 q2 raw completed
+C4 window 7: L round 3 q2 preagg completed
+C4 window 90: L round 1 q2 raw completed
+C4 window 90: L round 1 q2 preagg completed
+C4 window 90: L round 1 q2 cache completed
+C4 window 90: L round 2 q2 preagg completed
+C4 window 90: L round 2 q2 cache completed
+C4 window 90: L round 2 q2 raw completed
+C4 window 90: L round 3 q2 cache completed
+C4 window 90: L round 3 q2 raw completed
+C4 window 90: L round 3 q2 preagg completed
+{"passed": true, "output_root": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\results\\c4"}

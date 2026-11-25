@@ -1,0 +1,98 @@
+{
+  "database": "D:\\Course_MISM\\Nosql\\Project\\Redis_REES46_Experiment\\rees46-redis-study\\data\\rees46_L.db",
+  "integrity_check": "ok",
+  "raw_purchase_event_count": 1287007,
+  "raw_purchase_value_cents": 634800487,
+  "daily_brand_event_count": 1287007,
+  "daily_brand_value_cents": 634800487,
+  "daily_brand_product_event_count": 1287007,
+  "daily_brand_product_value_cents": 634800487,
+  "daily_brand_rows": 21863,
+  "daily_brand_product_rows": 737673,
+  "indexes": [
+    "idx_daily_brand_product_query",
+    "idx_daily_brand_query",
+    "idx_events_raw_query"
+  ],
+  "database_size_bytes": 4398653440,
+  "explain_context": {
+    "brand": "runail",
+    "start_date": "2019-10-01",
+    "end_date_exclusive": "2020-03-01",
+    "candidate_purchase_events": 111408
+  },
+  "query_plans": [
+    {
+      "name": "Q1 Raw SQL",
+      "sql": "SELECT COUNT(*), COALESCE(SUM(price_cents), 0) FROM events_raw WHERE event_type = 'purchase' AND brand = ? AND event_date >= ? AND event_date < ?",
+      "plan": [
+        [
+          4,
+          0,
+          107,
+          "SEARCH events_raw USING INDEX idx_events_raw_query (event_type=? AND brand=? AND event_date>? AND event_date<?)"
+        ]
+      ]
+    },
+    {
+      "name": "Q1 Pre-aggregated SQL",
+      "sql": "SELECT COALESCE(SUM(purchase_event_count), 0), COALESCE(SUM(purchase_value_cents), 0) FROM daily_brand_metrics WHERE brand = ? AND event_date >= ? AND event_date < ?",
+      "plan": [
+        [
+          4,
+          0,
+          46,
+          "SEARCH daily_brand_metrics USING INDEX idx_daily_brand_query (brand=? AND event_date>? AND event_date<?)"
+        ]
+      ]
+    },
+    {
+      "name": "Q2 Raw SQL",
+      "sql": "SELECT product_id, COUNT(*), SUM(price_cents) AS purchase_value_cents FROM events_raw WHERE event_type = 'purchase' AND brand = ? AND event_date >= ? AND event_date < ? GROUP BY product_id ORDER BY purchase_value_cents DESC, product_id ASC LIMIT 20",
+      "plan": [
+        [
+          9,
+          0,
+          107,
+          "SEARCH events_raw USING INDEX idx_events_raw_query (event_type=? AND brand=? AND event_date>? AND event_date<?)"
+        ],
+        [
+          24,
+          0,
+          0,
+          "USE TEMP B-TREE FOR GROUP BY"
+        ],
+        [
+          69,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ]
+    },
+    {
+      "name": "Q2 Pre-aggregated SQL",
+      "sql": "SELECT product_id, SUM(purchase_event_count), SUM(purchase_value_cents) AS purchase_value_cents FROM daily_brand_product_metrics WHERE brand = ? AND event_date >= ? AND event_date < ? GROUP BY product_id ORDER BY purchase_value_cents DESC, product_id ASC LIMIT 20",
+      "plan": [
+        [
+          9,
+          0,
+          82,
+          "SEARCH daily_brand_product_metrics USING INDEX idx_daily_brand_product_query (brand=? AND event_date>? AND event_date<?)"
+        ],
+        [
+          24,
+          0,
+          0,
+          "USE TEMP B-TREE FOR GROUP BY"
+        ],
+        [
+          71,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ]
+    }
+  ]
+}
